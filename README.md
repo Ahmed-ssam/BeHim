@@ -8,7 +8,7 @@ visual inspiration into principles, encodes those principles as a structured
 posters and art direction that are coherent and deliberately designed, not
 generic.
 
-> **Status: 0.1.0-dev, experimental, not yet released.** It works end to end
+> **Status: 0.1.0, experimental.** It works end to end
 > on the maintainer's machine (Windows, Python 3.15). It has not yet been run
 > on macOS, Linux or Python 3.10. Its behaviour evals are written but have not
 > been run. See [Limitations](#limitations).
@@ -252,7 +252,7 @@ Details: [docs/ADAPTERS.md](docs/ADAPTERS.md).
 
 Honest about what isn't done or proven:
 
-- **Experimental (0.1.0-dev).** Not yet released, and the formats may change before 1.0.
+- **Experimental (0.1.0).** The formats may change before 1.0.
 - **Tested on one machine.** Windows 11 with Python 3.15. macOS, Linux and
   Python 3.10 haven't been tested yet, though a test enforces 3.10-compatible
   syntax.

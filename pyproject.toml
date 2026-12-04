@@ -1,6 +1,6 @@
 [project]
 name = "behim"
-version = "0.1.0.dev0"
+version = "0.1.0"
 description = "BeHim! Universal Style Intelligence Engine: a Claude Code skill and plugin for style analysis, Style DNA and original design work."
 readme = "README.md"
 requires-python = ">=3.10"

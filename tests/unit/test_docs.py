@@ -170,7 +170,7 @@ class DocsTests(unittest.TestCase):
 
     def test_changelog_version_matches_the_plugin(self):
         plugin = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
-        self.assertIn(f"## [Unreleased] — {plugin['version']}", (ROOT / "CHANGELOG.md").read_text(encoding="utf-8"))
+        self.assertIn(f"## [{plugin['version']}] — ", (ROOT / "CHANGELOG.md").read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

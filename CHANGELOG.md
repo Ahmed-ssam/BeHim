@@ -5,9 +5,9 @@ All notable changes to BeHim are recorded here. The format follows
 [Semantic Versioning](https://semver.org/). Until 1.0, any `0.x` release may
 change formats.
 
-## [Unreleased] — 0.1.0-dev
+## [0.1.0] — 2026-12-04
 
-First version, not yet released. Experimental.
+First public release. Experimental.
 
 ### Added
 - **Skill** (`skills/behim/SKILL.md`): a 9-stage workflow with a hard approval

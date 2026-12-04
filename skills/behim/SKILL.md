@@ -13,7 +13,7 @@ description: >-
 license: Apache-2.0
 compatibility: Designed for Claude Code. Helper scripts need Python 3.10+ (standard library only).
 metadata:
-  version: "0.1.0-dev"
+  version: "0.1.0"
   author: "Ahmed Elmasry Essam"
 ---
 
