@@ -2,13 +2,6 @@
 
 <div align="center">
 
-![Claude Code](https://img.shields.io/badge/Claude%20Code-skill%20%2B%20plugin-FE7B11?style=flat-square&labelColor=050512)
-![Version](https://img.shields.io/badge/version-0.1.0%20experimental-A452FB?style=flat-square&labelColor=050512)
-![Python](https://img.shields.io/badge/Python-3.10%2B%2C%20stdlib%20only-FEF3E4?style=flat-square&labelColor=050512)
-![Library](https://img.shields.io/badge/library-32%20styles-FE7B11?style=flat-square&labelColor=050512)
-![License](https://img.shields.io/badge/license-Apache--2.0-A452FB?style=flat-square&labelColor=050512)
-[![validate](https://github.com/Ahmed-ssam/BeHim/actions/workflows/validate.yml/badge.svg)](https://github.com/Ahmed-ssam/BeHim/actions/workflows/validate.yml)
-
 <a href="docs/INSTALLATION.md"><img src="assets/btn-install.svg" alt="Install BeHim" height="56"></a>
 <a href="docs/USAGE.md"><img src="assets/btn-usage.svg" alt="Usage guide" height="56"></a>
 <a href="examples/README.md"><img src="assets/btn-examples.svg" alt="Worked examples" height="56"></a>
