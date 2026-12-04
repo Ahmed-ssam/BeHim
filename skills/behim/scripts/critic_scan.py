@@ -2,7 +2,7 @@
 """Static critic scan for web output: the Visual Critic's mechanical first pass.
 
 Usage:
-    python critic_scan.py page.html [more.html|styles.css ...] [--dna style-dna.json] [--json]
+    python critic_scan.py page.html [more.html|styles.css ...] [--dna style-dna.json] [--brief brief.txt] [--json]
 
 Local stylesheets linked from the HTML (<link rel="stylesheet" href="...">) and
 <style> blocks are read automatically. Remote URLs are never fetched.
@@ -14,7 +14,11 @@ with a DNA reason, or reject it):
   C  CSS function: removed focus outlines, motion without reduced-motion,
      layout-property or 'all' transitions, infinite animation, too many font
      families, justified text, tiny type
-  H  honesty: placeholder Latin, unverifiable numbers, ratings, testimonials
+  H  honesty: placeholder Latin, unverifiable numbers, ratings, testimonials,
+     and claims about the client's product or terms that copy often invents
+     (H04: "no card needed", guarantees, integrations, compliance, uptime).
+     With --brief (the user's request saved as text), H04 skips claims the
+     brief also makes; without it, every such claim is flagged for checking
   G  generic patterns (translation.md blocklist): purple-blue gradients,
      gradient text, emoji icons, uniform radius, framework-default greys,
      glass blur, blurred blobs, three-icon-card grids, hype copy
@@ -62,6 +66,22 @@ HYPE_RE = re.compile(r"\b(unlock|supercharge|seamless(?:ly)?|revolutioni[sz]e|ne
                      r"skyrocket|10x)\b", re.I)
 LOREM_RE = re.compile(r"\blorem ipsum\b|\bdolor sit amet\b", re.I)
 VAGUE_LINKS = {"click here", "here", "read more", "learn more", "more", "this", "link"}
+# Claims about the client's product or terms that copy often invents (H04). Each is flagged unless the
+# brief makes the same claim or the text marks it as a placeholder to confirm.
+PRODUCT_CLAIMS = [(label, [re.compile(p, re.I) for p in patterns]) for label, patterns in (
+    ("payment terms", (r"\bno (?:credit )?card\b", r"\bcard (?:is )?not (?:required|needed)\b",
+                       r"\bwithout a (?:credit )?card\b")),
+    ("cancellation terms", (r"\bcancel (?:at )?any ?time\b", r"\bno (?:contracts?|commitment|lock-in)\b")),
+    ("guarantee", (r"\bmoney[- ]back\b", r"\bguarantee[sd]?\b", r"\brisk[- ]free\b")),
+    ("pricing promise", (r"\bfree forever\b", r"\bbefore (?:your|the) trial ends\b", r"\bno hidden (?:fees|costs)\b")),
+    ("security or compliance", (r"\bSOC ?2\b", r"\bISO ?27001\b", r"\bGDPR[- ](?:compliant|ready)\b", r"\bHIPAA\b",
+                                r"\bend-to-end encrypt\w*", r"\bbank[- ](?:grade|level)\b")),
+    ("uptime or support", (r"\b\d{2}(?:\.\d+)?\s*% uptime\b", r"\b24/7\b", r"\bround[- ]the[- ]clock\b")),
+    ("integration", (r"\bintegrates? with\b", r"\bimports? (?:from|your)\b", r"\bexports? (?:as|to)\b",
+                     r"\bsyncs? with\b")),
+    ("set-up time", (r"\bset ?up in (?:minutes|\d+)\b", r"\bin (?:under )?\d+ minutes\b")),
+)]
+CONFIRM_RE = re.compile(r"\[(?:confirm|to confirm|tbc|placeholder)\b", re.I)
 
 
 def finding(rule, severity, dimension, file, line, message, fix):
@@ -161,7 +181,7 @@ def accessible_name(node: Node, ids: dict[str, Node]) -> str:
     return name
 
 
-def scan_html(path: Path, text: str) -> tuple[list[dict], list[tuple[str, int, Path]]]:
+def scan_html(path: Path, text: str, brief: str | None = None) -> tuple[list[dict], list[tuple[str, int, Path]]]:
     tb = TreeBuilder()
     tb.feed(text)
     root = tb.root
@@ -254,6 +274,17 @@ def scan_html(path: Path, text: str) -> tuple[list[dict], list[tuple[str, int, P
             if STARS_RE.search(t):
                 out.append(finding("H02", "M", "honesty", f, n.line, "star rating with no source",
                                    "remove, or cite the real rating source"))
+            if CONFIRM_RE.search(t):
+                continue
+            for label, patterns in PRODUCT_CLAIMS:
+                for rx in patterns:
+                    m = rx.search(t)
+                    if not m or (brief is not None and rx.search(brief)):
+                        continue  # the brief makes the same claim
+                    where = "not in the brief" if brief is not None else "check that the brief says so"
+                    out.append(finding("H04", "M", "honesty", f, n.line, f'{label} claim "{m.group(0)}": {where}',
+                                       "keep it only if the user gave this fact; otherwise remove it or mark it "
+                                       "[confirm: ...] on the page"))
     for n in nodes:
         if n.tag in ("blockquote", "figure") or "testimonial" in n.attrs.get("class", "").lower():
             if TESTIMONIAL_RE.search(n.all_text()):
@@ -507,15 +538,21 @@ def scan_dna_fidelity(chunks, dna_path: str) -> list[dict]:
 
 # ------------------------------------------------------------------ main
 
-def scan(paths: list[str], dna: str | None = None) -> list[dict]:
+def scan(paths: list[str], dna: str | None = None, brief: str | None = None) -> list[dict]:
     findings: list[dict] = []
+    brief_text = None
+    if brief:
+        bp = Path(brief)
+        if not bp.is_file():
+            raise InputError(f"{bp}: brief file not found")
+        brief_text = bp.read_text(encoding="utf-8", errors="replace")
     css_chunks = []
     files: list[Path] = []
     for p in map(Path, paths):
         text = read_text(p)
         files.append(p)
         if p.suffix.lower() in (".html", ".htm"):
-            fs, chunks = scan_html(p, text)
+            fs, chunks = scan_html(p, text, brief_text)
             findings += fs
             css_chunks += chunks
         elif p.suffix.lower() == ".css":
@@ -547,10 +584,11 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Static critic scan of HTML/CSS (evidence, not a verdict).")
     ap.add_argument("files", nargs="+", help=".html/.htm/.css files")
     ap.add_argument("--dna", help="Style DNA or library profile, to flag off-palette colours")
+    ap.add_argument("--brief", help="the user's brief as a text file, so H04 skips product claims it makes")
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args(argv)
     try:
-        found = scan(args.files, args.dna)
+        found = scan(args.files, args.dna, args.brief)
     except InputError as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2

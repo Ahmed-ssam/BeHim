@@ -45,7 +45,9 @@ Out of scope:
 
 - **Scripts:** Python standard library only. No network access, no
   `subprocess` or shell calls, no `eval`/`exec`, no pickle. JSON input only,
-  with size limits on images and JSON.
+  with size limits on images and JSON. The one exception in the repository is
+  the maintainer tool `tools/build_catalogue.py`, which queries Wikidata to
+  rebuild the catalogue. It is not shipped with the skill.
 - **SVG:** `svg_check.py` refuses DOCTYPE and ENTITY declarations, and flags
   scripts, `<foreignObject>`, event handlers and `javascript:` URLs.
 - **Custom profiles:** `profile_tool.py` accepts only kebab-case ids and never

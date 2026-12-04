@@ -1,0 +1,277 @@
+{
+  "schema_version": "1.0.0",
+  "id": "arts-and-crafts",
+  "name": "Arts and Crafts",
+  "aliases": [
+    "Arts and Crafts movement"
+  ],
+  "kind": "graphic_movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1880,
+    "end": 1920,
+    "approximate": true,
+    "label": "c.1880-1920 in Europe and North America (Wikipedia); Morris & Co. founded 1861 (Tate); the name dates from 1887 (V&A, Wikipedia)"
+  },
+  "summary": "British-led design reform movement (c.1880-1920): hand craft, honest materials and simple, functional design, with plant forms as flat pattern and medieval art as a model.",
+  "tags": [
+    "handcraft",
+    "nature",
+    "flat-pattern",
+    "medieval",
+    "truth-to-materials",
+    "design-reform",
+    "british",
+    "victorian"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "good",
+    "graphic": "good",
+    "print": "strong",
+    "illustration": "good"
+  },
+  "relations": {
+    "related": [
+      "art-nouveau",
+      "william-morris"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04",
+    "notes": "Three sources: Tate and V&A read in full, Wikipedia read verbatim to its Socialism section. All agree on the ideals; colour rests on one Wikipedia sentence, and typography is not covered."
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "arts-and-crafts",
+    "name": "Arts and Crafts",
+    "version": "1.0.0",
+    "summary": "British-led design reform movement (c.1880-1920): hand craft, honest materials and simple, functional design, with plant forms as flat pattern and medieval art as a model.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-vam",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "saturation": {
+          "value": "high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "Morris's designs used 'bold forms and strong colours'"
+          }
+        }
+      },
+      "composition": {
+        "depth": {
+          "value": "flat",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate",
+            "note": "'plant forms treated as flat pattern'"
+          }
+        },
+        "balance": {
+          "value": "all_over",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-tate",
+            "note": "wallpaper and textile repeats"
+          }
+        },
+        "rhythm": {
+          "value": "regular",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-tate",
+            "note": "repeating patterns"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "organic",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "patterns 'based on flora and fauna'"
+          }
+        },
+        "repetition": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-tate"
+          }
+        },
+        "complexity": {
+          "value": "moderate",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "note": "'simple functional design' (Tate) alongside dense plant patterns"
+          }
+        }
+      },
+      "texture": {
+        "craft": {
+          "value": "handcrafted",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-vam",
+            "note": "revived hand techniques: enamelling, embroidery, calligraphy; ceramics, textiles, metalwork, furniture"
+          }
+        },
+        "surface": {
+          "value": "rough_material",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "some products 'deliberately left unfinished' to show the beauty of the materials"
+          }
+        },
+        "intensity": {
+          "value": "moderate",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Design raised to the level of art, for the widest possible audience",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Simple, functional design without excess ornament or imitation of past styles",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Plant forms and nature treated as flat, repeating pattern",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Truth to material, structure and function: let the material show",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Designing and making stay together: work without division of labour",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-vam"
+        }
+      },
+      {
+        "statement": "Medieval art as the model for simpler, better design",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-vam"
+        }
+      }
+    ],
+    "avoid": [
+      "copying specific Morris & Co. wallpaper or textile designs",
+      "fake hand-made texture used as decoration",
+      "Victorian excess ornament and imitation of past styles",
+      "small text over dense pattern"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "draw new patterns from observed plants rather than redrawing historic ones",
+        "show real materials and process; don't simulate them as surface decoration"
+      ]
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Three sources agree on the ideals, nature motifs and hand craft; colour rests on one sentence; typography and book design are not covered."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Arts and Crafts - Tate art term",
+        "url": "https://www.tate.org.uk/art/art-terms/a/arts-and-crafts",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-vam",
+        "type": "web_page",
+        "title": "Arts and Crafts: an introduction - Victoria and Albert Museum (last updated 4 December 2026)",
+        "url": "https://www.vam.ac.uk/articles/arts-and-crafts-an-introduction",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Arts and Crafts movement - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Arts_and_Crafts_movement",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced",
+        "notes": "first ~40,000 characters read verbatim; the model-summarised remainder is not relied on"
+      }
+    ]
+  }
+}

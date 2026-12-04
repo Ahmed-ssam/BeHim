@@ -1,0 +1,363 @@
+{
+  "schema_version": "1.0.0",
+  "id": "psychedelic-art",
+  "name": "Psychedelic Art",
+  "aliases": [
+    "Psychedelia",
+    "Psychedelic poster art"
+  ],
+  "kind": "graphic_movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1966,
+    "end": 1972,
+    "approximate": true,
+    "label": "flourished c.1966-1972 (Wikipedia); the 1960s, San Francisco (Tate); revived in the 2000s"
+  },
+  "summary": "1960s counterculture art and posters from San Francisco (c.1966-1972): saturated, clashing colour, swirling and kaleidoscopic patterns, distortion, and ornate, warped hand lettering.",
+  "tags": [
+    "psychedelic",
+    "1960s",
+    "counterculture",
+    "posters",
+    "swirling",
+    "saturated",
+    "hand-lettering",
+    "symmetry"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "limited",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "strong"
+  },
+  "relations": {
+    "influenced_by": [
+      "art-nouveau",
+      "dada",
+      "pop-art"
+    ],
+    "related": [
+      "op-art",
+      "surrealism"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04",
+    "notes": "Two sources: Tate read in full (short entry), Wikipedia read verbatim for its lead, origins and 1960s sections. Lettering and symmetry come from Wikipedia only, which carries a citations warning. The V&A page returned 404."
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "psychedelic-art",
+    "name": "Psychedelic Art",
+    "version": "1.0.0",
+    "summary": "1960s counterculture art and posters from San Francisco (c.1966-1972): saturated, clashing colour, swirling and kaleidoscopic patterns, distortion, and ornate, warped hand lettering.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "saturation": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "'richly saturated colors in glaring contrast'; Tate: 'Day-glo and anti-naturalistic'"
+          }
+        },
+        "contrast": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "'bright and/or highly contrasting colors'"
+          }
+        },
+        "harmony": {
+          "value": [
+            "polychromatic"
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-tate"
+          }
+        }
+      },
+      "composition": {
+        "balance": {
+          "value": "symmetrical",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "'strongly symmetrical composition'"
+          }
+        },
+        "rhythm": {
+          "value": "flowing",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-tate",
+            "note": "'swirling patterns'"
+          }
+        },
+        "density": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "depth": {
+          "value": "layered_collage",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-wikipedia",
+            "note": "'morphing of objects, themes, and/or collages'"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "organic",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-tate",
+            "note": "'swirling patterns'"
+          }
+        },
+        "primitives": {
+          "value": [
+            "spiral",
+            "circle",
+            "whiplash_curve"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "spirals and concentric circles are documented; whiplash curves are BeHim's link to the documented Art Nouveau influence"
+          }
+        },
+        "curvature": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "repetition": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "kaleidoscopic, fractal or paisley patterns"
+          }
+        },
+        "complexity": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "typography": {
+        "applicable": true,
+        "classification": {
+          "value": [
+            "hand_lettered",
+            "decorative"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "'elaborately ornate lettering'; hand-lettering"
+          }
+        },
+        "expressiveness": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "warping and transposition of positive and negative spaces"
+          }
+        },
+        "orientation": {
+          "value": "on_path",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "note": "lettering warped to fill shapes"
+          }
+        }
+      },
+      "texture": {
+        "craft": {
+          "value": "handcrafted",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "hand-drawn posters and lettering; light shows of oil and dye on overhead projectors"
+          }
+        }
+      },
+      "motion": {
+        "applicable": true,
+        "character": {
+          "value": "fluid_organic",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-wikipedia",
+            "note": "light shows 'pulsed in rhythm to the music'"
+          }
+        },
+        "reduced_motion": {
+          "value": "static_equivalent",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Saturated, anti-naturalistic colour in glaring contrast",
+        "category": "color",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Swirling, kaleidoscopic, fractal or paisley patterns, with spirals and concentric circles",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Ornate hand lettering, warped to fill shapes, swapping positive and negative space",
+        "category": "typography",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Strong symmetry and morphing forms",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "medium",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Images refer to altered states of consciousness",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Borrows from Art Nouveau, Victoriana, Dada and Pop Art",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "copying specific concert posters or the lettering of Griffin, Mouse and Kelley, Moscoso or Wilson",
+      "drug references the client hasn't asked for",
+      "warped, illegible lettering for essential information such as dates, prices and buttons",
+      "flashing or pulsing animation: photosensitivity risk; respect reduced motion",
+      "vibrating colour pairs behind body text"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "draw new lettering for each piece instead of tracing period alphabets",
+        "keep a plain, legible version of all essential information next to the ornate display"
+      ]
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Tate and Wikipedia agree on San Francisco, saturated colour and swirling patterns; lettering and symmetry rest on Wikipedia, which is flagged for missing citations."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Psychedelic art - Tate art term",
+        "url": "https://www.tate.org.uk/art/art-terms/p/psychedelic-art",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Psychedelic art - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Psychedelic_art",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced",
+        "notes": "first ~40,000 characters read verbatim; the model-summarised remainder is not relied on"
+      }
+    ]
+  }
+}

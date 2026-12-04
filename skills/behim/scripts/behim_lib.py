@@ -26,6 +26,7 @@ SKILL_DIR = Path(__file__).resolve().parent.parent
 SCHEMA_DIR = SKILL_DIR / "schemas"
 LIBRARY_DIR = SKILL_DIR / "library"
 INDEX_PATH = LIBRARY_DIR / "index.json"
+CATALOGUE_PATH = LIBRARY_DIR / "catalogue.json"
 
 SUPPORTED_SCHEMA_MAJOR = 1
 LIBRARY_CATEGORIES = ("movements", "graphic-movements", "digital-styles", "creators", "techniques")

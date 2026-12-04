@@ -153,3 +153,27 @@ Status values: **Proposed** (needs owner approval), **Assumed** (non-blocking de
   - Every condition gets the same two fixed replies, so the owner can't steer one condition more than another.
 - **Why:** the owner won't pay for API or eval runs (D-016), and the eval prompts include cases with no visual output. A pilot that someone can run and rate blind gives real evidence, without claiming more than one rater and fifteen outputs can show.
 - **Trade-offs:** one run per condition, usually one rater, briefs written by BeHim's author, and static checks that are BeHim's own scripts. `results.md` states these caveats every time.
+
+### D-020 · What counts as approval, and whose facts copy may state
+- **Date:** 2026-12-04 · **Status:** Accepted (owner-confirmed: "Stop and fix BeHim")
+- **Context:** in the first visual-pilot brief, BeHim built straight away when the brief said "deliver `index.html`". Its page also invented product facts ("No card needed", pricing "before your trial ends"). The plain-Claude page invented the first one too. The page from the generic-instructions condition (B) invented neither.
+- **Decision:**
+  - A request for a finished file is not approval of a direction. BeHim presents the direction and stops. It skips the stop only when the user says the direction is already approved, or explicitly asks not to be checked with first, and then it says so and states the direction before the work.
+  - Rule 2 (evidence over invention) covers the client's facts: copy states only what the user gave. Anything else is left out or marked `[confirm: …]` on the page, and sample data is labelled as illustrative. The checklists treat a fact the brief doesn't give as blocking.
+  - `critic_scan.py` flags common invented product claims (H04). With `--brief`, it skips claims the brief also makes.
+- **Why:** the README promises a hard gate, and BeHim's honesty rules are only worth something if they hold for the copy as well as the research.
+- **Trade-offs:** BeHim now asks one more question when a brief asks for a finished file, so it is slower for users who wanted a one-shot result. H04 matches phrases, so it can miss reworded claims and flag ones the brief makes in other words. The critic still reads the copy against the brief.
+- **Not settled by this decision:** in the same brief, all three conditions produced the same design concept, so BeHim made no visible design difference there. These fixes don't change that. What BeHim should add beyond plain Claude is an open question.
+
+### D-021 · A two-layer library: researched profiles plus a Wikidata catalogue
+- **Date:** 2026-12-04 · **Status:** Accepted (owner asked for a "massive style library"; the two-layer plan was proposed earlier and chosen as "Bigger style library")
+- **Context:** the library had 32 researched profiles. Writing hundreds more without research would produce guesses, which BeHim's own rules forbid. But BeHim also couldn't find or name most styles a user might mention.
+- **Decision:**
+  - Keep profiles as the only layer BeHim designs from, with the same quality gate.
+  - Add `library/catalogue.json`: 1,591 visual styles known by name, built from Wikidata (CC0) by `tools/build_catalogue.py`, with dates, places, related styles, associated artists and links. No Style DNA.
+  - `search_library.py` lists catalogue matches as "catalogue leads" after the profiles, and `--show` gives an entry's links as a start for research. SKILL.md says a lead is not evidence: BeHim reads sources and builds the DNA from them, or marks traits `expert_inference` / `low` without sources, and tells the user the style has no researched profile.
+  - The selection rules (classes, notability floor, type filter, hand-checked exclusions) live in the tool. The committed file is a reviewed snapshot; refreshing it is a maintainer action.
+  - The catalogue builder is the only code in the repository that uses the network. It is in `tools/`, not shipped with the skill; the skill's scripts still make no network requests.
+  - New profiles are researched from catalogue leads in batches (batch 5: five profiles).
+- **Why:** breadth without fabrication. BeHim can recognise and place about 1,600 styles and say honestly that most are unresearched, while the profiles stay small enough to research properly. Search reads the file, so the context cost doesn't grow with it.
+- **Trade-offs:** the skill folder grows by about 0.5 MB. Wikidata's coverage is uneven: strong on art history, weak on digital design and typography. Entries were filtered, not reviewed one by one, so odd descriptions remain. The default endpoint is QLever's mirror, because the official query service was rate-limiting during the build. A bigger library doesn't address the open question in D-020: it widens what BeHim can name, not how different its designs look.

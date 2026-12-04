@@ -88,9 +88,10 @@ All run locally, without Claude, from the installed skill's `scripts/` folder:
 
 ```bash
 python search_library.py "organic editorial ornament" --medium web --limit 5
+python search_library.py --show ukiyo-e
 python contrast_check.py "#595959" "#FFFFFF"
 python svg_check.py logo.svg --logo
-python critic_scan.py index.html styles.css --dna style-dna.json
+python critic_scan.py index.html styles.css --dna style-dna.json --brief brief.txt
 python report_check.py EVALUATION.md
 ```
 

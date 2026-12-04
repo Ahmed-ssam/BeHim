@@ -47,7 +47,7 @@ Prefix each with `python "${CLAUDE_SKILL_DIR}/scripts/…"`:
 | `compare_palette.py --dna dna.json OUTPUT…` | Off-palette colours and unused swatches in CSS, HTML or SVG files or images |
 | `contrast_check.py FG BG` · `--pairs file.json` | WCAG contrast ratios, not rounded |
 | `svg_check.py FILE.svg [--logo]` | Safety, accessibility and logo-readiness lint |
-| `critic_scan.py PAGE.html [--dna dna.json]` | The critic's static first pass over HTML and CSS: markup accessibility, motion safety, honesty, generic patterns, DNA fidelity |
+| `critic_scan.py PAGE.html [--dna dna.json] [--brief brief.txt]` | The critic's static first pass over HTML and CSS: markup accessibility, motion safety, honesty (including product claims the brief doesn't make), generic patterns, DNA fidelity |
 | `report_check.py EVALUATION.md` | Flags report wording that claims more than the recorded methods support |
 
 These are evidence for the critic, not verdicts. A lint pass doesn't replace

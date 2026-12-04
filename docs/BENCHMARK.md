@@ -13,7 +13,7 @@ really happened. Anything not yet run is marked **not run**.
 | Context cost | How much context does the skill add, per workflow? | `tools/context_cost.py`, `claude --plugin-dir . plugin details behim` | free | measured (§4) |
 | Behaviour evals | Does the skill fire when it should, and does it change the answer for the better? | `claude plugin eval .` on `evals/` (with- and without-plugin arms) | real usage | **not run**: owner decision, no paid runs (§3) |
 | Benchmark A/B/C | Is BeHim's output better than no skill, and better than generic "make it good" instructions? | Human-rated, blinded (§5) | real usage plus human time | **not run** |
-| Visual blind pilot | The same question, on five visual briefs, run on the owner's own plan | `tools/blind_test.py`, human-rated, blinded (§6) | plan usage (15 sessions) plus human time | **not run** (kit ready) |
+| Visual blind pilot | The same question, on five visual briefs, run on the owner's own plan | `tools/blind_test.py`, human-rated, blinded (§6) | plan usage (15 sessions) plus human time | **started, paused** after brief 1 (§6) |
 
 ## 2. The eval suite (`evals/`)
 
@@ -96,8 +96,8 @@ Two independent estimates agree on the always-on cost:
 
 | Source | Always on (every session) | When the skill fires (`SKILL.md`) |
 |---|---|---|
-| `claude --plugin-dir . plugin details behim` (Claude Code 2.1.334) | ~166 tokens | ~2k tokens |
-| `tools/context_cost.py` (characters ÷ 4) | ~164 tokens | ~2,237 tokens (8,946 characters) |
+| `claude --plugin-dir . plugin details behim` (Claude Code 2.1.334) | ~166 tokens | ~2.3k tokens |
+| `tools/context_cost.py` (characters ÷ 4) | ~164 tokens | ~2,565 tokens (10,261 characters) |
 
 Per workflow, counting the files SKILL.md and the engines tell the agent to
 read. These are estimates (characters ÷ 4), not tokenizer counts. Script
@@ -105,20 +105,21 @@ output, the user's files and the conversation are not included.
 
 | Workflow | Files read | Characters | Tokens (est.) |
 |---|---|---|---|
-| Analyze one library style (stages 1–5) | 5 | 29,863 | ~7,466 |
-| Blend two library styles (stages 1–5) | 8 | 41,037 | ~10,259 |
-| Approved style → landing page, critique, report (stages 6–9) | 13 | 64,653 | ~16,163 |
-| Approved style → logo, critique, report (stages 6–9) | 13 | 55,392 | ~13,848 |
-| Creator-inspired art-direction brief (all stages) | 14 | 61,844 | ~15,461 |
+| Analyze one library style (stages 1–5) | 5 | 31,192 | ~7,798 |
+| Blend two library styles (stages 1–5) | 8 | 42,366 | ~10,592 |
+| Approved style → landing page, critique, report (stages 6–9) | 13 | 66,895 | ~16,724 |
+| Approved style → logo, critique, report (stages 6–9) | 13 | 57,385 | ~14,346 |
+| Creator-inspired art-direction brief (all stages) | 14 | 63,615 | ~15,904 |
 
 What this means:
 - **Idle cost is small.** About 165 tokens per session for the skill
   listing, whether or not BeHim is used.
-- **The heaviest workflow is about 16k tokens** of instructions, loaded
-  progressively, never the whole skill at once. The full skill folder is about
-  270k characters; the library alone is about 90k characters of notes, plus
-  JSON. Progressive retrieval (search the index, open only the hits) keeps it
-  out of context.
+- **The heaviest workflow is about 17k tokens** of instructions, loaded
+  progressively, never the whole skill at once. The skill folder holds about
+  208k characters of Markdown, 112k of it library research notes, plus profile
+  JSON and the ~500k-character catalogue. Progressive retrieval keeps them out
+  of context: scripts search the index and the catalogue, and the agent opens
+  only the hits.
 - **Budgets.** `tests/unit/test_context_cost.py` fails if a workflow grows
   more than about 20% past these numbers. Raising a budget should be a
   recorded decision.
@@ -183,7 +184,7 @@ agreement). The author of BeHim wrote the briefs. The model's behaviour
 changes between versions. The B text is one choice of "generic
 instructions" among many.
 
-## 6. Visual blind pilot (kit ready; not run)
+## 6. Visual blind pilot (started; paused after brief 1)
 
 A smaller, visual-only version of §5 that the owner can run without paid API
 usage. Several §5 briefs (eval cases 01, 07 and 13) don't ask for a finished
@@ -215,7 +216,27 @@ Tool: `tools/blind_test.py`. Step by step: [BLIND_TEST](BLIND_TEST.md).
 
 ### Results
 
-**Not run.** When it is, record the date, the model, the Claude Code version,
+**Not completed; no ratings exist.** On 2026-12-04 the owner ran brief 1
+(Plinth landing page) in all three conditions, with Opus 5.5 at medium effort
+in the Claude Code desktop app and BeHim 0.1.0 at commit d565f33, and then
+stopped the pilot. The owner saw the outputs, so they can't be rated blind
+by the owner, and they haven't been rated. What was observed, unrated:
+
+- All three pages took the same concept, an architect's drawing sheet, with
+  nearly the same paper, ink and red palette. BeHim made no visible design
+  difference on this brief. The brief itself asked for a non-generic design
+  rooted in a tradition, so it was a weak test of BeHim.
+- BeHim skipped its approval gate: it treated "deliver `index.html`" as
+  approval.
+- The A and C pages invented product facts ("No card needed"; C also
+  promised pricing "before your trial ends"). The B page invented none and
+  labelled its sample data "Illustration only". `critic_scan.py` rule H04,
+  added afterwards, flags 4 such claims on A, 0 on B and 7 on C.
+
+The two failures were fixed (D-020, CHANGELOG). A resumed pilot needs a new
+kit, so that condition C tests the fixed version.
+
+When the pilot is completed, record the date, the model, the Claude Code version,
 the BeHim version and commit (from the kit's `kit.json`), who rated, and the
 number of sessions that wrote no file. Put the kit's `results.md` and the raw
 `ratings.json` next to the summary. With 15 outputs and one rater, describe

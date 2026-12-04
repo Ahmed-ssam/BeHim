@@ -1,6 +1,6 @@
 {
  "index_version": 1,
- "count": 32,
+ "count": 37,
  "profiles": [
   {
    "id": "abstract-expressionism",
@@ -165,6 +165,46 @@
    },
    "status": "reviewed",
    "path": "movements/art-nouveau.json"
+  },
+  {
+   "id": "arts-and-crafts",
+   "name": "Arts and Crafts",
+   "aliases": [
+    "Arts and Crafts movement"
+   ],
+   "kind": "graphic_movement",
+   "era": {
+    "start": 1880,
+    "end": 1920,
+    "approximate": true,
+    "label": "c.1880-1920 in Europe and North America (Wikipedia); Morris & Co. founded 1861 (Tate); the name dates from 1887 (V&A, Wikipedia)"
+   },
+   "summary": "British-led design reform movement (c.1880-1920): hand craft, honest materials and simple, functional design, with plant forms as flat pattern and medieval art as a model.",
+   "tags": [
+    "handcraft",
+    "nature",
+    "flat-pattern",
+    "medieval",
+    "truth-to-materials",
+    "design-reform",
+    "british",
+    "victorian"
+   ],
+   "mediums": {
+    "web": "good",
+    "brand": "good",
+    "graphic": "good",
+    "print": "strong",
+    "illustration": "good"
+   },
+   "relations": {
+    "related": [
+     "art-nouveau",
+     "william-morris"
+    ]
+   },
+   "status": "reviewed",
+   "path": "graphic-movements/arts-and-crafts.json"
   },
   {
    "id": "baroque",
@@ -475,6 +515,56 @@
    },
    "status": "reviewed",
    "path": "movements/cubism.json"
+  },
+  {
+   "id": "dada",
+   "name": "Dada",
+   "aliases": [
+    "Dadaism"
+   ],
+   "kind": "movement",
+   "era": {
+    "start": 1916,
+    "end": null,
+    "approximate": true,
+    "label": "founded in Zurich in 1916; became the basis of Surrealism in Paris after the First World War (Tate)"
+   },
+   "summary": "Anti-war, anti-art movement founded in Zurich in 1916 and spread to Berlin, Paris and New York: nonsense, chance, collage, photomontage, assemblage and readymades against traditional values in art.",
+   "tags": [
+    "anti-art",
+    "collage",
+    "photomontage",
+    "chance",
+    "readymade",
+    "absurd",
+    "avant-garde",
+    "1910s"
+   ],
+   "mediums": {
+    "web": "good",
+    "brand": "limited",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "good"
+   },
+   "relations": {
+    "contrasts_with": [
+     "expressionism"
+    ],
+    "influenced": [
+     "surrealism",
+     "pop-art"
+    ],
+    "influenced_by": [
+     "cubism",
+     "futurism"
+    ],
+    "uses_technique": [
+     "collage"
+    ]
+   },
+   "status": "reviewed",
+   "path": "movements/dada.json"
   },
   {
    "id": "de-stijl",
@@ -899,6 +989,52 @@
    "path": "digital-styles/neobrutalism.json"
   },
   {
+   "id": "op-art",
+   "name": "Op Art",
+   "aliases": [
+    "Optical art",
+    "Perceptual art"
+   ],
+   "kind": "movement",
+   "era": {
+    "start": 1960,
+    "end": 1970,
+    "approximate": true,
+    "label": "a major development of 1960s painting (Tate); term coined 1964; earlier examples from 1938 (Wikipedia)"
+   },
+   "summary": "Abstract art of the 1960s built on purely geometric forms, often black and white, that makes the eye see movement, flashing, vibration, swelling or warping.",
+   "tags": [
+    "optical",
+    "geometric",
+    "black-and-white",
+    "abstract",
+    "perception",
+    "stripes",
+    "1960s"
+   ],
+   "mediums": {
+    "web": "good",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "good"
+   },
+   "relations": {
+    "influenced_by": [
+     "bauhaus",
+     "constructivism",
+     "cubism",
+     "futurism",
+     "dada"
+    ],
+    "related": [
+     "minimalism"
+    ]
+   },
+   "status": "reviewed",
+   "path": "movements/op-art.json"
+  },
+  {
    "id": "piet-mondrian",
    "name": "Piet Mondrian",
    "aliases": [],
@@ -1013,6 +1149,52 @@
    },
    "status": "reviewed",
    "path": "graphic-movements/postmodern-design.json"
+  },
+  {
+   "id": "psychedelic-art",
+   "name": "Psychedelic Art",
+   "aliases": [
+    "Psychedelia",
+    "Psychedelic poster art"
+   ],
+   "kind": "graphic_movement",
+   "era": {
+    "start": 1966,
+    "end": 1972,
+    "approximate": true,
+    "label": "flourished c.1966-1972 (Wikipedia); the 1960s, San Francisco (Tate); revived in the 2000s"
+   },
+   "summary": "1960s counterculture art and posters from San Francisco (c.1966-1972): saturated, clashing colour, swirling and kaleidoscopic patterns, distortion, and ornate, warped hand lettering.",
+   "tags": [
+    "psychedelic",
+    "1960s",
+    "counterculture",
+    "posters",
+    "swirling",
+    "saturated",
+    "hand-lettering",
+    "symmetry"
+   ],
+   "mediums": {
+    "web": "good",
+    "brand": "limited",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "strong"
+   },
+   "relations": {
+    "influenced_by": [
+     "art-nouveau",
+     "dada",
+     "pop-art"
+    ],
+    "related": [
+     "op-art",
+     "surrealism"
+    ]
+   },
+   "status": "reviewed",
+   "path": "graphic-movements/psychedelic-art.json"
   },
   {
    "id": "renaissance",
@@ -1215,6 +1397,47 @@
    },
    "status": "reviewed",
    "path": "graphic-movements/swiss-international-style.json"
+  },
+  {
+   "id": "ukiyo-e",
+   "name": "Ukiyo-e",
+   "aliases": [
+    "Pictures of the floating world",
+    "Japanese woodblock prints",
+    "Nishiki-e"
+   ],
+   "kind": "movement",
+   "era": {
+    "start": 1670,
+    "end": 1900,
+    "approximate": true,
+    "label": "17th-19th centuries, earliest works in the 1670s (Wikipedia); the V&A dates the full-colour style to 1765 and its popularity to the late Meiji period"
+   },
+   "summary": "Japanese woodblock prints and paintings of the 'floating world' (17th-19th c.): strong outlines, colour laid in areas from separate blocks, beauties, actors and landscapes; central to Japonisme.",
+   "tags": [
+    "japanese",
+    "woodblock",
+    "printmaking",
+    "outline",
+    "flat-color",
+    "edo",
+    "landscape",
+    "japonisme"
+   ],
+   "mediums": {
+    "web": "good",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "strong"
+   },
+   "relations": {
+    "influenced": [
+     "impressionism"
+    ]
+   },
+   "status": "reviewed",
+   "path": "movements/ukiyo-e.json"
   },
   {
    "id": "william-morris",

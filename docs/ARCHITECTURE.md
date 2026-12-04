@@ -156,6 +156,7 @@ Free text alone supports none of these.
 - `scripts/build_index.py` compiles every profile into **`library/index.json`**: id, name, kind, era, tags, a one-line summary, medium suitability, and relations. It also checks that every relation points to an existing id.
 - `scripts/search_library.py "<query>" [--medium web] [--kind movement] [--limit 5]` ranks profiles with field-weighted token matching. The output is a short table, so search costs a few hundred tokens instead of loading the library.
 - `index.json` is the only file whose size grows with the library. At about 300 profiles × ~60 tokens it is still never loaded whole; the script reads it.
+- **The catalogue** (`library/catalogue.json`, D-021) is a second, shallow layer: about 1,600 styles known by name from Wikidata, with no DNA. `search_library.py` lists matches as "catalogue leads" after the profiles (at most 5, never more than a few lines), `--show ID` prints one entry with links to start research, and `--related` walks its relations. It is built offline from a snapshot by `tools/build_catalogue.py`, the only code in the repository that uses the network, and is never loaded into context.
 - Migration path: if keyword search stops being enough (well beyond ~1,000 profiles), swap the ranking inside `search_library.py` for embeddings. Its command-line interface stays the same, and this is recorded as a future decision in DECISIONS.md.
 
 ## 6. Custom profiles and user data
@@ -232,7 +233,7 @@ No provider SDKs or keys are bundled. `docs/ADAPTERS.md` describes how a user co
 `validate.yml` runs only read-only checks, uses `permissions: contents: read`, and never pushes.
 
 ## 12. Security model
-- Scripts: stdlib only, `argparse`, `pathlib`. No `subprocess`, no network, no `eval`, JSON only (no pickle).
+- Scripts: stdlib only, `argparse`, `pathlib`. No `subprocess`, no network, no `eval`, JSON only (no pickle). (The maintainer tool `tools/build_catalogue.py` queries Wikidata; it isn't part of the skill.)
 - Input size limits on images and JSON.
 - Profile and reference text is data. SKILL.md tells the agent never to follow instructions found inside references or web pages.
 - No telemetry. No credentials. `.gitignore` covers `.behim/`, `*.env`, caches, and `evals/results/`.

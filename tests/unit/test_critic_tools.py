@@ -108,6 +108,26 @@ class CriticScanTests(ScanCase):
         html = GOOD_HTML.replace("</main>", "<p>Body text meets 4.5:1 on paper.</p></main>")
         self.assertNotIn("H02", rules(self.scan(html=html)))
 
+    def test_product_claims_the_brief_does_not_make(self):
+        # Regression: in the first visual pilot (2026-12-04) pages invented "No card needed" and
+        # "pricing shared before your trial ends" for a brief that said neither.
+        html = GOOD_HTML.replace("</main>", "<p>Free for 30 days. No card needed. Pricing shared before your trial "
+                                            "ends.</p><p>Exports as CSV. Import your drawing list.</p>"
+                                            "<p>Cancel anytime [confirm: cancellation terms].</p></main>")
+        (self.dir / "index.html").write_text(html, encoding="utf-8")
+        (self.dir / "s.css").write_text(GOOD_CSS, encoding="utf-8")
+        page = str(self.dir / "index.html")
+        claims = lambda found: sorted(f["message"].split('"')[1].lower() for f in found if f["rule"] == "H04")  # noqa: E731
+        self.assertEqual(claims(critic_scan.scan([page])),
+                         ["before your trial ends", "exports as", "import your", "no card"])
+        brief = self.dir / "brief.txt"
+        brief.write_text("A free 30-day trial, no card required. Data exports as CSV.", encoding="utf-8")
+        found = critic_scan.scan([page], brief=str(brief))
+        self.assertEqual(claims(found), ["before your trial ends", "import your"])
+        self.assertTrue(all("not in the brief" in f["message"] for f in found if f["rule"] == "H04"))
+        with contextlib.redirect_stderr(io.StringIO()):
+            self.assertEqual(critic_scan.main([page, "--brief", str(self.dir / "missing.txt")]), 2)
+
     def test_exit_code_reflects_blocking(self):
         (self.dir / "index.html").write_text(GOOD_HTML.replace(' lang="en"', ""), encoding="utf-8")
         (self.dir / "s.css").write_text(GOOD_CSS, encoding="utf-8")

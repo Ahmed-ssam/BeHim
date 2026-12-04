@@ -201,7 +201,7 @@ on Windows or `~/.claude/skills/behim` on macOS and Linux.
    python "$HOME\.claude\skills\behim\scripts\validate_library.py"
    ```
 
-   Expected: `32 valid profile(s), 0 error(s), 0 warning(s)`.
+   Expected: `37 valid profile(s), 0 error(s), 0 warning(s)`.
 
    ```powershell
    python "$HOME\.claude\skills\behim\scripts\search_library.py" "geometric primary colours" --limit 3

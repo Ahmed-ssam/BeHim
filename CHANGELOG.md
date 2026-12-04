@@ -19,7 +19,42 @@ change formats.
   a visual pilot of the A/B/C benchmark that you run in your own Claude Code
   sessions. It prepares the session folders and prompts, blinds the outputs
   under random codes, generates a rating page and scores the ratings. It
-  calls no model or online service. **Not run yet.**
+  calls no model or online service. **Started:** the first brief was run
+  (three sessions) and stopped there, see "Fixed".
+- `critic_scan.py --brief FILE` and rule **H04**: flags claims about the
+  client's product or terms that copy often invents ("no card needed",
+  guarantees, integrations, imports and exports, compliance, uptime, set-up
+  time), unless the brief makes the same claim or the page marks it
+  `[confirm: …]`.
+- **Style Catalogue** (`library/catalogue.json`): 1,591 visual styles known by
+  name, from Wikidata (CC0): movements, styles, genres, techniques, lettering,
+  decorative traditions, Internet aesthetics, design languages and
+  architecture. Each entry has dates, places, related styles, associated
+  artists and links, and no Style DNA. Built and filtered by the maintainer
+  tool `tools/build_catalogue.py` (the only code that uses the network; not
+  shipped with the skill). See D-021.
+- `search_library.py` lists **catalogue leads** after the profiles, and gains
+  `--show ID` (an entry's facts and links to start research) and `--related`
+  for catalogue entries. SKILL.md says a lead is not evidence and must be
+  researched, or marked low confidence, before use.
+- **Library batch 5:** Op Art, Dada, Arts and Crafts, Ukiyo-e and Psychedelic
+  Art, researched from catalogue leads (37 profiles in total). Islamic
+  geometric patterns was attempted and left out: not enough readable sources.
+
+### Fixed
+Found in the first visual-pilot brief (2026-12-04):
+- **The approval gate didn't hold.** Asked to "deliver `index.html`", BeHim
+  treated the request as approval and built without presenting its direction.
+  SKILL.md now says that a request for a finished file is not approval. The
+  stop is skipped only when the user says the direction is approved or asks
+  not to be checked with first. Eval 14's prompt now asks for a file, to test
+  exactly this.
+- **Invented product facts.** The page said "No card needed" and promised
+  pricing "before your trial ends"; the brief said neither. Rule 2 in SKILL.md
+  now covers the client's facts, not only style research. The critic's
+  honesty pass includes a facts audit. The digital and brand checklists have
+  a blocking check for facts the brief doesn't give. Eval 09's quality grader
+  also checks for invented facts about the client.
 
 ## [0.1.0] — 2026-12-04
 
@@ -70,4 +105,4 @@ First public release. Experimental.
 ### Known limitations
 Tested only on Windows 11 with Python 3.15. Behaviour evals and the A/B/C
 benchmark have not been run. A human spot-check of the library is pending. See
-the README's Limitations section.
+the Limitations section of the 0.1.0 README.

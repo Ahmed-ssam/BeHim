@@ -42,6 +42,9 @@ Record the method used for each check: `render`, `script`, `inspection`, or
 - [M] Text meets contrast over imagery. Use scrims or solid panels where
   needed.
 - [B] No third-party imagery of unknown rights.
+- [B] Every fact on the piece comes from the brief and matches it: names,
+  dates, times, places, prices, entry terms and programme. Nothing is added to
+  fill space. Anything missing is left out or marked `[confirm: …]`.
 - [M] Social: text within the platform safe area, and the format size stated.
 
 ## Print (see `references/print-production.md`)

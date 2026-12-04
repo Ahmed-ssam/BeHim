@@ -58,11 +58,18 @@ class ReadmeArtTests(unittest.TestCase):
                 self.assertTrue((ROOT / target.partition("#")[0]).exists(), f"missing {target}")
 
     def test_readme_badges_match_the_project(self):
+        # The README has no badges since 2026-12-04. If library or version badges come back, they must match.
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         index = json.loads((SKILL / "library" / "index.json").read_text(encoding="utf-8"))
         plugin = json.loads((ROOT / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
-        self.assertEqual(re.search(r"badge/library-(\d+)%20styles", readme).group(1), str(index["count"]))
-        self.assertEqual(re.search(r"badge/version-([\d.]+)%20", readme).group(1), plugin["version"])
+        catalogue = json.loads((SKILL / "library" / "catalogue.json").read_text(encoding="utf-8"))
+        if "badge/library-" in readme:
+            m = re.search(r"badge/library-(\d+)%20researched%20%2B%20([\d%C]+)%20catalogued", readme)
+            self.assertIsNotNone(m, "library badge has an unexpected format")
+            self.assertEqual(m.group(1), str(index["count"]))
+            self.assertEqual(m.group(2).replace("%2C", ","), f"{catalogue['count']:,}")
+        if "badge/version-" in readme:
+            self.assertEqual(re.search(r"badge/version-([\d.]+)%20", readme).group(1), plugin["version"])
 
 
 if __name__ == "__main__":

@@ -26,7 +26,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKIP_DIRS = {".git", ".claude", "__pycache__", "node_modules", ".venv", "venv", "results", ".behim"}
+SKIP_DIRS = {".git", ".claude", "__pycache__", "node_modules", ".venv", "venv", "results", ".behim", ".cache"}
 SKIP_SUFFIXES = {".png", ".jpg", ".jpeg", ".gif", ".webp", ".ico", ".zip", ".pdf", ".pyc"}
 MAX_BYTES = 5 * 1024 * 1024
 

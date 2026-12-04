@@ -19,7 +19,9 @@ ROOT_FILES = ["README.md", "LICENSE", "NOTICE", "CHANGELOG.md", "SECURITY.md", "
 DOCS = ["INSTALLATION", "USAGE", "ENGINES", "EVALUATION", "BENCHMARK", "RIGHTS", "FAQ", "CONTRIBUTING",
         "ARCHITECTURE", "STYLE_DNA_SPECIFICATION", "STYLE_LIBRARY_GUIDE", "ADAPTERS", "IMPLEMENTATION_ROADMAP", "RELEASE",
         "BLIND_TEST"]
-# The README topics the project requirements ask for (16.2), and a heading or phrase that covers each.
+# README topics and a heading or phrase that covers each. The project requirements (16.2) also listed
+# limitations, privacy, roadmap, licence and maintainer; the owner removed those sections from the README
+# on 2026-12-04, and they live in docs/, SECURITY.md, LICENSE and CONTRIBUTING.md.
 README_TOPICS = {
     # The name is the README's level-1 heading: the banner image, whose alt text starts with it.
     "name": r'^<h1 align="center"><img src="assets/banner\.svg" alt="BeHim! Universal Style Intelligence Engine\.',
@@ -27,9 +29,7 @@ README_TOPICS = {
     "overview": r"open-source \*\*Agent Skill", "problem": r"^## The problem", "philosophy": r"^## Core philosophy",
     "disciplines": r"^## What it covers", "architecture": r"^## How it works", "features": r"^## Features",
     "library": r"^## The Style Library", "dna": r"^## Style DNA", "installation": r"^## Installation",
-    "usage": r"^## Usage", "configuration": r"^## Configuration", "limitations": r"^## Limitations",
-    "privacy": r"^## Privacy and security", "roadmap": r"^## Roadmap", "license": r"^## License",
-    "maintainer": r"Created and maintained by Ahmed Elmasry Essam",
+    "usage": r"^## Usage", "configuration": r"^## Configuration",
 }
 KIND_LABEL = {"movement": "Art movements", "graphic_movement": "Graphic movements", "digital_style": "Digital styles",
               "technique": "Techniques", "creator": "Creators"}
@@ -120,6 +120,13 @@ class DocsTests(unittest.TestCase):
         for p in index["profiles"]:
             with self.subTest(profile=p["id"]):
                 self.assertIn(p["name"].lower(), listed, f"README library table is missing {p['name']}")
+
+    def test_readme_catalogue_count_matches_the_file(self):
+        catalogue = json.loads((SKILL / "library" / "catalogue.json").read_text(encoding="utf-8"))
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        count = f"{catalogue['count']:,}"
+        self.assertIn(f"catalogue of {count} more", readme)
+        self.assertIn(f"lists {count} more visual styles", readme)
 
     def test_readme_lists_every_script(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")

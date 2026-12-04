@@ -38,7 +38,7 @@ a location, evidence, a method, a concrete fix and a status.
 - `report_check.py` lints the report before delivery.
 
 **Bundled checking scripts:** `critic_scan.py` (static HTML and CSS: accessibility,
-generic patterns, DNA fidelity), `contrast_check.py`, `compare_palette.py`,
+generic patterns, DNA fidelity, and product claims the brief doesn't back), `contrast_check.py`, `compare_palette.py`,
 `svg_check.py`, `analyze_palette.py`, `report_check.py`. They produce
 evidence, not verdicts.
 
@@ -78,7 +78,8 @@ and an A/B/C benchmark protocol. Both use paid model usage and **have not
 been run**. See [BENCHMARK](BENCHMARK.md). A smaller visual pilot of the
 benchmark runs in your own Claude Code sessions instead, with a kit that
 handles the prompts, blinding, rating and scoring:
-[BLIND_TEST](BLIND_TEST.md). It hasn't been run yet either.
+[BLIND_TEST](BLIND_TEST.md). It was started and paused after its first
+brief; see BENCHMARK §6 for what that showed.
 
 ## 4. Not verified yet
 

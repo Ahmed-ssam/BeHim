@@ -25,6 +25,12 @@ Record *how* each item was checked: `script`, `screenshot`, `code review` or
   Apply the swap test in `core/critic.md`.
 - [M] No invented statistics, testimonials, client logos or ratings. Real
   figures need a source; placeholders are labelled as placeholders.
+- [B] Every claim about the client comes from the brief: prices, trial and
+  payment terms ("no card needed"), features, integrations, imports and
+  exports, data handling, dates, places and people. Anything else is removed or
+  marked `[confirm: …]` on the page. Sample data in mock-ups is labelled as
+  illustrative. Check with `critic_scan.py --brief` (rule H04) and by reading
+  the copy against the brief.
 
 ## Accessibility (see `references/accessibility.md`)
 - [B] Text contrast is 4.5:1 or more (large text 3:1). Verify with
@@ -58,8 +64,9 @@ Record *how* each item was checked: `script`, `screenshot`, `code review` or
 
 ## How to run these checks
 Follow `core/critic.md`. Start with the scripts:
-`scripts/critic_scan.py index.html --dna <dna.json>` (markup, CSS, honesty and
-generic patterns), `scripts/contrast_check.py --pairs` and
+`scripts/critic_scan.py index.html --dna <dna.json> --brief <brief.txt>`
+(markup, CSS, honesty, product claims the brief doesn't back, and generic
+patterns), `scripts/contrast_check.py --pairs` and
 `scripts/compare_palette.py`. Then inspect screenshots at 320px first, then
 768 and 1280px.
 

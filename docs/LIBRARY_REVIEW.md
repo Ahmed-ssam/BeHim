@@ -90,3 +90,39 @@ Coverage by kind: 15 movements, 4 graphic movements, 5 digital styles, 5 techniq
 **Open follow-ups:**
 - Human spot-check of all 32 reviewed profiles before any is marked `published`.
 - An independent (non-Wikipedia) source for swiss-international-style.
+
+## Style Catalogue: 2026-12-04 (1,591 entries, not research)
+
+`catalogue.json` was built with `tools/build_catalogue.py` from Wikidata (CC0), through QLever's Wikidata mirror, because the official query service was rate-limiting and timing out. The selection rules are in the tool and in [STYLE_LIBRARY_GUIDE](STYLE_LIBRARY_GUIDE.md#the-style-catalogue).
+
+Review done for this snapshot:
+- The first selection (Wikidata's subclass tree) pulled in literary, musical and fashion items and individual prints. It was replaced by direct class membership.
+- Wikidata's generic "style" class was dropped. It mixed martial-arts schools, cuisine and dynasties with a few design styles.
+- A type filter drops 17 cultures, periods, states and non-visual genres from the broad classes. Its first version was too strict (it removed calligraphy, watercolour, lithography and vaporwave), so it was narrowed and vaporwave was kept by hand.
+- 48 remaining items were excluded by hand after reading their Wikidata descriptions: music 11, literature 10, theatre, film or performance 10, philosophy or general concepts 8, not a visual style 8, too general 1. The reasons are in `EXCLUDE` in the tool.
+- 26 entries are linked to researched profiles (`PROFILE_LINKS`). Glassmorphism was deliberately **not** linked to Wikidata's "Liquid Glass" (Apple's 2025 design language), nor Postmodern Design to the broader "Postmodernism".
+
+Not reviewed: the 1,591 entries one by one. Descriptions are Wikidata's own and are sometimes terse or odd. Entries are leads, not evidence.
+
+## Batch 5: 2026-12-04 (5 new profiles, from catalogue leads)
+
+Chosen from the catalogue for design relevance. A fetch pass read each page and reported only what it said. Tate and V&A pages were read in full; Wikipedia pages verbatim for about the first 40,000 characters, with the summarised remainder not relied on.
+
+| Profile | Status | Sources read | Notes |
+|---|---|---|---|
+| op-art | reviewed | Tate, Wikipedia | Tate gives the frame (geometric forms, perception); black and white, wavy lines and the list of effects rest on Wikipedia. Sources disagree on the start (1960s vs early 20th century) |
+| dada | reviewed | Tate, Wikipedia | Colour and typography are not covered by the parts read, so the DNA has neither. The famous typographic posters appear only in Wikipedia's summarised part |
+| arts-and-crafts | reviewed | Tate, V&A, Wikipedia | All agree on ideals, nature motifs and hand craft. Colour rests on one sentence; typography is not covered. Sources disagree on the start date and on flat decoration |
+| ukiyo-e | reviewed | Wikipedia (featured article), V&A | Wikipedia's production and style sections came back only as a summary, so composition traits are low confidence or left out. Sources disagree on dates. Met essay: 429 |
+| psychedelic-art | reviewed | Tate, Wikipedia | Lettering and symmetry rest on Wikipedia, which carries a citations warning. V&A page: 404 |
+
+**Attempted and not added:** Islamic geometric patterns. The Met essay returned 429, the V&A URL tried returned 404, and Wikipedia's article body came back only as a summary. That is one source family at best, below the gate, so no profile was written.
+
+**Library total:** 37 profiles, all reviewed (0 drafts), plus 1,591 catalogue entries.
+Coverage by kind: 18 movements, 6 graphic movements, 5 digital styles, 5 techniques, 3 historical creators.
+
+**Open follow-ups:**
+- Human spot-check of all 37 reviewed profiles before any is marked `published`.
+- An independent (non-Wikipedia) source for swiss-international-style.
+- Islamic geometric patterns: retry the Met essay, or find another museum or scholarly source.
+- A typography source for Dada and for Arts and Crafts (Kelmscott Press), then add type traits.

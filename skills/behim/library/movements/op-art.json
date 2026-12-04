@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.0.0",
+  "id": "op-art",
+  "name": "Op Art",
+  "aliases": [
+    "Optical art",
+    "Perceptual art"
+  ],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1960,
+    "end": 1970,
+    "approximate": true,
+    "label": "a major development of 1960s painting (Tate); term coined 1964; earlier examples from 1938 (Wikipedia)"
+  },
+  "summary": "Abstract art of the 1960s built on purely geometric forms, often black and white, that makes the eye see movement, flashing, vibration, swelling or warping.",
+  "tags": [
+    "optical",
+    "geometric",
+    "black-and-white",
+    "abstract",
+    "perception",
+    "stripes",
+    "1960s"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "good"
+  },
+  "relations": {
+    "influenced_by": [
+      "bauhaus",
+      "constructivism",
+      "cubism",
+      "futurism",
+      "dada"
+    ],
+    "related": [
+      "minimalism"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04",
+    "notes": "Two sources: Tate read in full, Wikipedia read verbatim up to the bibliography. Tate gives the frame (geometric forms, perception); black and white, wavy lines and the list of effects come from Wikipedia only."
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "op-art",
+    "name": "Op Art",
+    "version": "1.0.0",
+    "summary": "Abstract art of the 1960s built on purely geometric forms, often black and white, that makes the eye see movement, flashing, vibration, swelling or warping.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "harmony": {
+          "value": [
+            "achromatic"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "'often ... black and white, or shades of gray'; a colour strand followed from 1965 (Riley, Stanczak, Anuszkiewicz)"
+          }
+        },
+        "contrast": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "black-and-white figure-ground relationship"
+          }
+        },
+        "palette": {
+          "swatches": [
+            {
+              "hex": "#0B0B0B",
+              "role": "dominant",
+              "name": "black"
+            },
+            {
+              "hex": "#F7F7F5",
+              "role": "background",
+              "name": "white"
+            },
+            {
+              "hex": "#8A8A8A",
+              "role": "neutral",
+              "name": "grey"
+            }
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "note": "representative values for the documented black, white and greys; not measured from artworks"
+          }
+        }
+      },
+      "composition": {
+        "balance": {
+          "value": "all_over",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "patterns cover the whole surface"
+          }
+        },
+        "rhythm": {
+          "value": "progressive",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "closely spaced lines and 'distorted or manipulated geometrical patterns'"
+          }
+        },
+        "hierarchy": {
+          "value": "flat",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "focal_points": {
+          "value": "none",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "note": "the pattern itself is the subject"
+          }
+        },
+        "density": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "geometric",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate",
+            "note": "'a framework of purely geometric forms'"
+          }
+        },
+        "primitives": {
+          "value": [
+            "line",
+            "arc",
+            "square",
+            "circle"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "low",
+            "source": "ref-wikipedia",
+            "note": "wavy lines and curvilinear stripes are documented; squares and circles are BeHim's reading of 'geometrical patterns'"
+          }
+        },
+        "repetition": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high",
+            "source": "ref-wikipedia"
+          }
+        },
+        "curvature": {
+          "value": "moderate",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "Riley's 'wavy lines'; curvilinear stripes in Vasarely's Zebras"
+          }
+        }
+      },
+      "typography": {
+        "applicable": false
+      },
+      "texture": {
+        "surface": {
+          "value": "flat_clean",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "hard-edged painted patterns; Alviani's aluminium surfaces are an exception"
+          }
+        },
+        "craft": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "painting, serigraphy, ceramic mosaic, enamel on steel, aluminium surfaces"
+          }
+        }
+      },
+      "motion": {
+        "applicable": true,
+        "character": {
+          "value": "still",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "the movement is an optical effect of static patterns; real movement belongs to kinetic art"
+          }
+        },
+        "reduced_motion": {
+          "value": "static_equivalent",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Purely geometric forms are the framework for every effect",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "The subject is perception: the eye sees movement, flashing, vibration, swelling or warping",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Black and white or greys, in a volatile figure-ground relationship",
+        "category": "color",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Closely spaced, progressively distorted lines and patterns create the illusion",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "medium",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Abstract, not figurative: unlike trompe-l'oeil it represents nothing",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Built on colour theory and the physiology and psychology of perception",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      }
+    ],
+    "avoid": [
+      "reproducing a specific Riley, Vasarely or Soto composition",
+      "high-contrast stripes or patterns over large screen areas without a photosensitivity and reduced-motion check",
+      "body text set over a vibrating pattern",
+      "animating the pattern so it flashes"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "build new patterns from the principles (spacing, distortion, figure-ground), not from known works",
+        "keep optical intensity for display areas; give reading areas a calm, flat ground"
+      ]
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Tate and Wikipedia agree on geometric forms and perceptual effects; black and white, wavy lines and the colour strand rest on Wikipedia; specific primitives are BeHim's reading."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Op art - Tate art term",
+        "url": "https://www.tate.org.uk/art/art-terms/o/op-art",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Op art - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Op_art",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced",
+        "notes": "first ~40,000 characters read verbatim; the model-summarised remainder is not relied on"
+      }
+    ]
+  }
+}

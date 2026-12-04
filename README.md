@@ -96,7 +96,7 @@ BeHim/
 │   ├── SKILL.md             entry point (≤ 250 lines)
 │   ├── core/                analysis, Style DNA, blending, originality, provenance, execution, critic
 │   ├── engines/             digital-experience/, brand-graphic/, art-direction/
-│   ├── library/             32 researched style profiles (.json DNA + .md research) and index.json
+│   ├── library/             37 researched style profiles (.json DNA + .md research), index.json, catalogue.json
 │   ├── references/          colour, hierarchy, typography, accessibility, motion, print
 │   ├── schemas/             JSON Schemas for Style DNA, profiles and blend requests
 │   ├── scripts/             stdlib-only Python tools
@@ -104,7 +104,7 @@ BeHim/
 ├── evals/                   behaviour eval cases for `claude plugin eval`
 ├── examples/                real worked examples, one per engine, plus the critic's test page
 ├── tests/                   unit, schema and integration tests
-├── tools/                   maintainer tools (library generators, context-cost estimate, README artwork, blind-test kit)
+├── tools/                   maintainer tools (library generators, catalogue builder, context-cost estimate, README artwork, blind-test kit)
 └── docs/                    the guides listed below
 ```
 
@@ -120,8 +120,9 @@ More detail: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 - **Controlled blending.** Weighted blends of up to five styles, with a
   conflict table, hard constraints, and automatic review notes on incoherent
   mixes, such as a "muddy middle" or a minority extreme.
-- **Curated library** of 32 researched profiles, retrieved progressively: search
-  the index, open only the hits.
+- **Two-layer library:** 37 researched profiles, plus a catalogue of 1,591 more
+  visual styles known by name, retrieved progressively: search, then open only
+  the hits.
 - **Three medium engines**, each with translation rules (DNA → medium decisions)
   and pre-delivery checklists.
 - **Visual Critic** with seven passes, severities, three-round refinement and
@@ -132,26 +133,26 @@ More detail: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 |---|---|
 | `validate_dna.py` | Validate a Style DNA against the schema and semantic rules |
 | `blend_styles.py` | Blend 2–5 styles with weights and constraints |
-| `search_library.py` | Search the library by keywords, medium or relation |
+| `search_library.py` | Search the library by keywords, medium or relation; list catalogue leads and show where to start researching one |
 | `profile_tool.py` | Save, list and export your own custom profiles |
 | `contrast_check.py` | WCAG contrast ratios for colour pairs |
 | `analyze_palette.py` | Measure an image's palette (PNG built in; JPEG/WebP with Pillow) |
 | `compare_palette.py` | Find off-palette colours in HTML, CSS or SVG |
 | `svg_check.py` | Lint an SVG or logo (unsafe content, missing title or viewBox, logo-readiness such as strokes, text and colour count) |
-| `critic_scan.py` | Static scan of a web page for accessibility, generic and off-DNA patterns |
+| `critic_scan.py` | Static scan of a web page for accessibility, generic and off-DNA patterns, and product claims the brief doesn't make |
 | `report_check.py` | Lint an evaluation report for claims it can't back up |
 | `validate_library.py`, `build_index.py` | Library checks (maintainers) |
 
 ## The Style Library
 
-32 profiles. Each one is a machine-readable DNA (`.json`) plus human research
+37 profiles. Each one is a machine-readable DNA (`.json`) plus human research
 notes (`.md`) with context, the evidence behind each trait, what is
 documented and what is interpreted, and the sources actually consulted.
 
 | Kind | Profiles |
 |---|---|
-| Art movements (15) | Abstract Expressionism, Art Nouveau, Baroque, Bauhaus, Constructivism, Cubism, De Stijl, Expressionism, Futurism, Impressionism, Minimalism, Pop Art, Renaissance, Rococo, Surrealism |
-| Graphic movements (4) | Art Deco, Memphis Design, Postmodern Design, Swiss / International Typographic Style |
+| Art movements (18) | Abstract Expressionism, Art Nouveau, Baroque, Bauhaus, Constructivism, Cubism, Dada, De Stijl, Expressionism, Futurism, Impressionism, Minimalism, Op Art, Pop Art, Renaissance, Rococo, Surrealism, Ukiyo-e |
+| Graphic movements (6) | Art Deco, Arts and Crafts, Memphis Design, Postmodern Design, Psychedelic Art, Swiss / International Typographic Style |
 | Digital styles (5) | Brutalist Web Design, Flat Design, Glassmorphism, Neobrutalism, Skeuomorphism |
 | Techniques (5) | Biomorphism, Chiaroscuro, Collage, Grid Systems, Negative Space |
 | Creators (3) | Alphonse Mucha, Piet Mondrian, William Morris |
@@ -161,6 +162,22 @@ profile passes the library validator. Where sources were thin, traits are left
 out or marked low confidence instead of guessed. A human spot-check of the
 library is still pending ([docs/LIBRARY_REVIEW.md](docs/LIBRARY_REVIEW.md)).
 How to add profiles: [docs/STYLE_LIBRARY_GUIDE.md](docs/STYLE_LIBRARY_GUIDE.md).
+
+### The Style Catalogue
+
+Beyond the profiles, `catalogue.json` lists 1,591 more visual styles known by
+name: art movements, styles, genres, techniques, lettering and calligraphy
+styles, decorative traditions, Internet aesthetics, design languages and
+architectural styles. Each entry has dates, places, related styles, a few
+associated artists and links to Wikidata, Wikipedia and the Getty AAT. The
+data comes from Wikidata (CC0).
+
+**A catalogue entry is not research.** It has no Style DNA. Search lists
+entries as "catalogue leads" after the profiles. Before BeHim uses one, it
+reads sources and builds the DNA from them, and tells you the style has no
+researched profile. Leads are also where new profiles come from: the five
+newest profiles were researched from catalogue leads. How the catalogue is
+built and filtered: [docs/STYLE_LIBRARY_GUIDE.md](docs/STYLE_LIBRARY_GUIDE.md#the-style-catalogue).
 
 ## Style DNA in one minute
 

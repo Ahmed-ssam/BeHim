@@ -36,12 +36,12 @@ Run each check as the checklist states it. If you deviate (for example,
 
 | # | Pass | What you do | Typical methods |
 |---|---|---|---|
-| 1 | **Mechanical** | Run every script that applies: `critic_scan.py` (HTML/CSS), `contrast_check.py --pairs`, `compare_palette.py --dna`, `svg_check.py [--logo]`, `analyze_palette.py` on renders | `script` |
+| 1 | **Mechanical** | Run every script that applies: `critic_scan.py` (HTML/CSS; save the user's brief as a text file and pass `--brief`), `contrast_check.py --pairs`, `compare_palette.py --dna`, `svg_check.py [--logo]`, `analyze_palette.py` on renders | `script` |
 | 2 | **Render** | Screenshot each required size. Squint or blur test for hierarchy, a greyscale check for value structure, and the focal point and reading order | `screenshot`, `render` |
 | 3 | **Fidelity** | For each DNA principle: where is it visible (selector, region, element)? For each `avoid` item: is it absent? Check palette roles, type character, composition and motion against the traits | `screenshot`, `code review`, `script` |
 | 4 | **Genericness** | Apply the engine's generic-pattern blocklist. Try the **swap test**: replace the name and logo with a competitor's — would anyone notice? List the three most generic decisions | `screenshot`, `script` |
 | 5 | **Function** | Accessibility, responsiveness, motion safety, performance basics, and anything the medium requires (print pre-flight, logo sizes) | `script`, `dom`, `browser`, `simulation` |
-| 6 | **Honesty** | No invented facts, statistics, testimonials, client logos, ratings or awards in the output. Placeholders must be labelled as placeholders | `script`, `inspection` |
+| 6 | **Honesty** | No invented facts, statistics, testimonials, client logos, ratings or awards in the output. **Facts audit:** list every claim the copy makes about the client (prices, trial and payment terms, features, integrations, data handling, dates, places, people, numbers) and trace each one to the brief. Remove the rest or mark it `[confirm: …]`. Sample data is labelled as illustrative. Placeholders must be labelled as placeholders | `script` (`critic_scan.py --brief`), `inspection` |
 | 7 | **Originality** | No resemblance to a specific existing work, brand or reference beyond the shared principles. Every asset has a known rights status | `inspection`, `screenshot` |
 
 Scripts produce **evidence, not verdicts**. Confirm or reject each script

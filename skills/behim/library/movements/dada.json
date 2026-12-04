@@ -1,0 +1,285 @@
+{
+  "schema_version": "1.0.0",
+  "id": "dada",
+  "name": "Dada",
+  "aliases": [
+    "Dadaism"
+  ],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1916,
+    "end": null,
+    "approximate": true,
+    "label": "founded in Zurich in 1916; became the basis of Surrealism in Paris after the First World War (Tate)"
+  },
+  "summary": "Anti-war, anti-art movement founded in Zurich in 1916 and spread to Berlin, Paris and New York: nonsense, chance, collage, photomontage, assemblage and readymades against traditional values in art.",
+  "tags": [
+    "anti-art",
+    "collage",
+    "photomontage",
+    "chance",
+    "readymade",
+    "absurd",
+    "avant-garde",
+    "1910s"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "limited",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "good"
+  },
+  "relations": {
+    "influenced_by": [
+      "cubism",
+      "futurism"
+    ],
+    "influenced": [
+      "surrealism",
+      "pop-art"
+    ],
+    "contrasts_with": [
+      "expressionism"
+    ],
+    "uses_technique": [
+      "collage"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04",
+    "notes": "Two sources: Tate read in full, Wikipedia read verbatim up to its Music section. Neither readable part covers colour or typography, so both are left out of the DNA."
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "dada",
+    "name": "Dada",
+    "version": "1.0.0",
+    "summary": "Anti-war, anti-art movement founded in Zurich in 1916 and spread to Berlin, Paris and New York: nonsense, chance, collage, photomontage, assemblage and readymades against traditional values in art.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "composition": {
+        "depth": {
+          "value": "layered_collage",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "collage, chance collage, photomontage and assemblage"
+          }
+        },
+        "structure": {
+          "value": [
+            "free_form",
+            "overlapping_layers"
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "chance collage: torn scraps dropped onto a larger sheet"
+          }
+        },
+        "alignment": {
+          "value": "free",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "balance": {
+          "value": "asymmetrical",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "hierarchy": {
+          "value": "multi_focal",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "found fragments, photographs, cut paper and objects"
+          }
+        },
+        "primitives": {
+          "value": [
+            "fragmented_facet",
+            "rectangle"
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-wikipedia",
+            "note": "torn and cut paper fragments"
+          }
+        },
+        "complexity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "photographic",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "photomontage made with 'scissors and glue rather than paintbrushes'"
+          }
+        },
+        "craft": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "collage, photomontage, assemblage, readymades"
+          }
+        },
+        "intensity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Attack traditional values in art, in revolt against the war and the society that made it",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Nonsense, chance and ridicule are the methods",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Make images by cutting and assembling found material: collage, photomontage, assemblage",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Let chance decide placement: torn scraps dropped onto a sheet and fixed where they fall",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "An everyday object becomes art by being chosen: the readymade",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Satire aimed at war, nationalism and cultural conformity",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "recreating specific Höch, Hausmann, Heartfield or Schwitters works",
+      "photomontage from third-party photographs without rights",
+      "disorder in navigation, forms or body text: keep the disruption in display",
+      "a decorative 'Dada look' with no idea or target behind it"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "collage only from client, licensed or public-domain material",
+        "use chance and juxtaposition as methods; don't imitate period ephemera"
+      ]
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Tate and Wikipedia agree on origin, aims and collage methods; colour and typography are not covered by the parts read, so the DNA has no colour or type."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Dada - Tate art term",
+        "url": "https://www.tate.org.uk/art/art-terms/d/dada",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Dada - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dada",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced",
+        "notes": "first ~40,000 characters read verbatim; the model-summarised remainder is not relied on"
+      }
+    ]
+  }
+}
