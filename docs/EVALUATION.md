@@ -75,7 +75,10 @@ python tools/context_cost.py
 Fourteen `claude plugin eval` cases (triggering, analysis, translation,
 originality, three media, honesty, the approval gate and a blind critic run)
 and an A/B/C benchmark protocol. Both use paid model usage and **have not
-been run**. See [BENCHMARK](BENCHMARK.md).
+been run**. See [BENCHMARK](BENCHMARK.md). A smaller visual pilot of the
+benchmark runs in your own Claude Code sessions instead, with a kit that
+handles the prompts, blinding, rating and scoring:
+[BLIND_TEST](BLIND_TEST.md). It hasn't been run yet either.
 
 ## 4. Not verified yet
 

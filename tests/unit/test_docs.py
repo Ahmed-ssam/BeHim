@@ -17,7 +17,8 @@ import report_check  # noqa: E402  (scripts dir is on sys.path via tests.helpers
 GITHUB_OWNER = "Ahmed-ssam"  # confirmed by the owner on 2026-12-04
 ROOT_FILES = ["README.md", "LICENSE", "NOTICE", "CHANGELOG.md", "SECURITY.md", "CODE_OF_CONDUCT.md", "DECISIONS.md"]
 DOCS = ["INSTALLATION", "USAGE", "ENGINES", "EVALUATION", "BENCHMARK", "RIGHTS", "FAQ", "CONTRIBUTING",
-        "ARCHITECTURE", "STYLE_DNA_SPECIFICATION", "STYLE_LIBRARY_GUIDE", "ADAPTERS", "IMPLEMENTATION_ROADMAP", "RELEASE"]
+        "ARCHITECTURE", "STYLE_DNA_SPECIFICATION", "STYLE_LIBRARY_GUIDE", "ADAPTERS", "IMPLEMENTATION_ROADMAP", "RELEASE",
+        "BLIND_TEST"]
 # The README topics the project requirements ask for (16.2), and a heading or phrase that covers each.
 README_TOPICS = {
     # The name is the README's level-1 heading: the banner image, whose alt text starts with it.

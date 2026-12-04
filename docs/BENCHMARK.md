@@ -13,6 +13,7 @@ really happened. Anything not yet run is marked **not run**.
 | Context cost | How much context does the skill add, per workflow? | `tools/context_cost.py`, `claude --plugin-dir . plugin details behim` | free | measured (§4) |
 | Behaviour evals | Does the skill fire when it should, and does it change the answer for the better? | `claude plugin eval .` on `evals/` (with- and without-plugin arms) | real usage | **not run**: owner decision, no paid runs (§3) |
 | Benchmark A/B/C | Is BeHim's output better than no skill, and better than generic "make it good" instructions? | Human-rated, blinded (§5) | real usage plus human time | **not run** |
+| Visual blind pilot | The same question, on five visual briefs, run on the owner's own plan | `tools/blind_test.py`, human-rated, blinded (§6) | plan usage (15 sessions) plus human time | **not run** (kit ready) |
 
 ## 2. The eval suite (`evals/`)
 
@@ -181,3 +182,41 @@ publish the raw sheets next to the summary.
 agreement). The author of BeHim wrote the briefs. The model's behaviour
 changes between versions. The B text is one choice of "generic
 instructions" among many.
+
+## 6. Visual blind pilot (kit ready; not run)
+
+A smaller, visual-only version of §5 that the owner can run without paid API
+usage. Several §5 briefs (eval cases 01, 07 and 13) don't ask for a finished
+visual, so the pilot uses five briefs that do: three web pages, a poster and a
+logo. Each brief names the file to write.
+`python tools/blind_test.py briefs` lists them.
+
+**What stays the same as §5:** conditions A, B and C, the B text word for
+word, the six-criterion rating sheet, blinded rating, and unblinding only
+complete sheets.
+
+**What differs:**
+- One run per brief and condition: 15 sessions, run by the owner in Claude
+  Code on their own plan.
+- Condition C installs BeHim as a project skill in that session's folder
+  only. `prepare` refuses to continue if BeHim is installed globally, which
+  would contaminate A and B.
+- Every condition gets the same two fixed replies: one for questions and
+  approvals, one if no file was written. A missing file counts as a result.
+- The rater works in a generated page, `rate.html`. Web pages are shown at
+  1280 and 320 px, logos also at 16, 32 and 64 px. Words that name BeHim are
+  redacted in the blind copies.
+- Scoring reports per-criterion distributions, per-brief results and the free
+  static checks (`critic_scan.py`, `svg_check.py`). Those checks are BeHim's
+  own and condition C may have run them during its session, so they're a
+  cross-check, not a score.
+
+Tool: `tools/blind_test.py`. Step by step: [BLIND_TEST](BLIND_TEST.md).
+
+### Results
+
+**Not run.** When it is, record the date, the model, the Claude Code version,
+the BeHim version and commit (from the kit's `kit.json`), who rated, and the
+number of sessions that wrote no file. Put the kit's `results.md` and the raw
+`ratings.json` next to the summary. With 15 outputs and one rater, describe
+the differences as indicative, never as established.

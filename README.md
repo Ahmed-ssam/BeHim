@@ -112,7 +112,7 @@ BeHim/
 ├── evals/                   behaviour eval cases for `claude plugin eval`
 ├── examples/                real worked examples, one per engine, plus the critic's test page
 ├── tests/                   unit, schema and integration tests
-├── tools/                   maintainer tools (library generators, context-cost estimate, README artwork)
+├── tools/                   maintainer tools (library generators, context-cost estimate, README artwork, blind-test kit)
 └── docs/                    the guides listed below
 ```
 
@@ -276,7 +276,9 @@ Honest about what isn't done or proven:
   3.13, but nobody has installed and used BeHim by hand on macOS or Linux yet.
 - **Behaviour evals not run.** Fourteen eval cases exist, but running them uses
   paid model usage, and they haven't been run. **No claim is made that BeHim
-  beats Claude without it** ([docs/BENCHMARK.md](docs/BENCHMARK.md)).
+  beats Claude without it** ([docs/BENCHMARK.md](docs/BENCHMARK.md)). A
+  blind-test kit you can run on your own plan is ready
+  ([docs/BLIND_TEST.md](docs/BLIND_TEST.md)); it hasn't been run yet.
 - **The library is small (32 profiles)** and its sources are mostly
   encyclopaedic and museum texts. A human spot-check is pending.
 - **No image generation built in.** BeHim does analysis, direction, code and
@@ -322,6 +324,7 @@ Changes: [CHANGELOG.md](CHANGELOG.md).
 | [ENGINES](docs/ENGINES.md) | The three medium engines |
 | [EVALUATION](docs/EVALUATION.md) | The Visual Critic, tests and evals |
 | [BENCHMARK](docs/BENCHMARK.md) | Eval suite, context cost, A/B/C protocol |
+| [BLIND_TEST](docs/BLIND_TEST.md) | Run the blind A/B/C comparison yourself |
 | [ADAPTERS](docs/ADAPTERS.md) | Optional tools and what leaves your machine |
 | [RIGHTS](docs/RIGHTS.md) | What the licence covers, and what it doesn't |
 | [FAQ](docs/FAQ.md) | Common questions |

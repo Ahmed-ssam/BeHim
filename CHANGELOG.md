@@ -15,6 +15,11 @@ change formats.
   sync and checks they are safe (no scripts, no external files) and respect
   reduced motion.
 - `tools/ci_checks.py` also parses every SVG file.
+- **Blind-test kit** (`tools/blind_test.py`, guide in `docs/BLIND_TEST.md`):
+  a visual pilot of the A/B/C benchmark that you run in your own Claude Code
+  sessions. It prepares the session folders and prompts, blinds the outputs
+  under random codes, generates a rating page and scores the ratings. It
+  calls no model or online service. **Not run yet.**
 
 ## [0.1.0] — 2026-12-04
 

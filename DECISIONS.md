@@ -143,3 +143,13 @@ Status values: **Proposed** (needs owner approval), **Assumed** (non-blocking de
 - **Why:** the sole-maintainer policy (R-OWN-1, D-010). The email stays out of files, so it lives only in commit metadata, which the owner accepted as public when pushed.
 - **Note:** the manifests' author field stays "Ahmed Elmasry Essam" (the project's credited name). Commits use the GitHub handle. Both refer to the same person, the owner.
 
+
+### D-019 · A visual blind pilot before the full benchmark
+- **Date:** 2026-12-04 · **Status:** Accepted (owner-confirmed: "Prove output first")
+- **Decision:**
+  - Prove output quality with a blinded visual pilot that the owner runs in their own Claude Code sessions: five visual briefs × conditions A, B and C × one run (BENCHMARK §6).
+  - `tools/blind_test.py` prepares, blinds and scores. It calls no model or online service, so it costs nothing beyond the owner's plan usage.
+  - BeHim loads only in the C folders, as a project skill. `prepare` refuses to run if BeHim is installed globally.
+  - Every condition gets the same two fixed replies, so the owner can't steer one condition more than another.
+- **Why:** the owner won't pay for API or eval runs (D-016), and the eval prompts include cases with no visual output. A pilot that someone can run and rate blind gives real evidence, without claiming more than one rater and fifteen outputs can show.
+- **Trade-offs:** one run per condition, usually one rater, briefs written by BeHim's author, and static checks that are BeHim's own scripts. `results.md` states these caveats every time.
