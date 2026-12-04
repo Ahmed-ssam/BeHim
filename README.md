@@ -30,8 +30,7 @@ generic.
 > [!NOTE]
 > **Status: 0.1.0, experimental.** It works end to end on the maintainer's
 > machine (Windows, Python 3.15). Its automated tests also pass on Linux, macOS
-> and Windows with Python 3.10 and 3.13. Its behaviour evals are written but
-> have not been run. See [Limitations](#limitations).
+> and Windows with Python 3.10 and 3.13.
 
 ## The problem
 
