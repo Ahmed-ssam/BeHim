@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="56" viewBox="0 0 232 56" role="img" aria-labelledby="title desc">
+<title id="title">Install BeHim</title>
+<desc id="desc">Button: Install BeHim</desc>
+<style>
+text{font-family:'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif}
+.shine{animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%{transform:translateX(-90px)}35%,100%{transform:translateX(272px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<defs>
+<clipPath id="pill"><rect x="1" y="1" width="230" height="54" rx="14"/></clipPath><linearGradient id="gloss" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="230" height="54" rx="14" fill="#FE7B11"/><g clip-path="url(#pill)"><rect class="shine" x="0" y="-10" width="60" height="76" fill="url(#gloss)" transform="skewX(-20)"/></g><g transform="translate(37.6 18)"><path d="M10 2.5V13M5.5 8.5L10 13L14.5 8.5M3.5 17H16.5" fill="none" stroke="#050512" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><text x="130" y="34" text-anchor="middle" font-size="17" font-weight="600" fill="#050512">Install BeHim</text>
+</svg>

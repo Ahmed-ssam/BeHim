@@ -5,6 +5,17 @@ All notable changes to BeHim are recorded here. The format follows
 [Semantic Versioning](https://semver.org/). Until 1.0, any `0.x` release may
 change formats.
 
+## [Unreleased]
+
+### Added
+- **Visual identity:** the BeHim! logo (`assets/logo.webp`).
+- **Animated README:** a banner built around the logo, feature cards, a
+  pipeline diagram and buttons, all SVG in the logo's colours. They're drawn by
+  `tools/make_readme_art.py`, and `tests/unit/test_readme_art.py` keeps them in
+  sync and checks they are safe (no scripts, no external files) and respect
+  reduced motion.
+- `tools/ci_checks.py` also parses every SVG file.
+
 ## [0.1.0] — 2026-12-04
 
 First public release. Experimental.

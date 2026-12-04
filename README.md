@@ -1,17 +1,37 @@
-# BeHim! — Universal Style Intelligence Engine
+<h1 align="center"><img src="assets/banner.svg" alt="BeHim! Universal Style Intelligence Engine. Understand the Style. Master Its Language. Create Something Original." width="100%"></h1>
 
-*Understand the Style. Master Its Language. Create Something Original.*
+<div align="center">
 
-BeHim is an open-source **Agent Skill and plugin for Claude Code**. It turns
+![Claude Code](https://img.shields.io/badge/Claude%20Code-skill%20%2B%20plugin-FE7B11?style=flat-square&labelColor=050512)
+![Version](https://img.shields.io/badge/version-0.1.0%20experimental-A452FB?style=flat-square&labelColor=050512)
+![Python](https://img.shields.io/badge/Python-3.10%2B%2C%20stdlib%20only-FEF3E4?style=flat-square&labelColor=050512)
+![Library](https://img.shields.io/badge/library-32%20styles-FE7B11?style=flat-square&labelColor=050512)
+![License](https://img.shields.io/badge/license-Apache--2.0-A452FB?style=flat-square&labelColor=050512)
+[![validate](https://github.com/Ahmed-ssam/BeHim/actions/workflows/validate.yml/badge.svg)](https://github.com/Ahmed-ssam/BeHim/actions/workflows/validate.yml)
+
+<a href="docs/INSTALLATION.md"><img src="assets/btn-install.svg" alt="Install BeHim" height="56"></a>
+<a href="docs/USAGE.md"><img src="assets/btn-usage.svg" alt="Usage guide" height="56"></a>
+<a href="examples/README.md"><img src="assets/btn-examples.svg" alt="Worked examples" height="56"></a>
+
+</div>
+
+<br>
+
+**BeHim** is an open-source **Agent Skill and plugin for Claude Code**. It turns
 visual inspiration into principles, encodes those principles as a structured
 **Style DNA**, and uses that DNA to create original websites, brand identities,
 posters and art direction that are coherent and deliberately designed, not
 generic.
 
-> **Status: 0.1.0, experimental.** It works end to end
-> on the maintainer's machine (Windows, Python 3.15). Its automated tests also
-> pass on Linux, macOS and Windows with Python 3.10 and 3.13. Its behaviour
-> evals are written but have not been run. See [Limitations](#limitations).
+<div align="center">
+<img src="assets/features.svg" alt="Principles, not copies. Evidence-backed DNA. Weighted blends of 2 to 5 styles. Three medium engines. A seven-pass critic. Honest reports." width="100%">
+</div>
+
+> [!NOTE]
+> **Status: 0.1.0, experimental.** It works end to end on the maintainer's
+> machine (Windows, Python 3.15). Its automated tests also pass on Linux, macOS
+> and Windows with Python 3.10 and 3.13. Its behaviour evals are written but
+> have not been run. See [Limitations](#limitations).
 
 ## The problem
 
@@ -56,10 +76,9 @@ as a style direction document.
 
 ## How it works
 
-```
-1 Understand → 2 Investigate → 3 Select → 4 Style DNA → 5 APPROVAL → 6 Execute → 7 Critique → 8 Refine → 9 Deliver
-                                                         (hard gate)
-```
+<div align="center">
+<img src="assets/pipeline.svg" alt="Nine stages: 1 Understand, 2 Investigate, 3 Select, 4 Style DNA, 5 Approval (a hard gate: you decide), 6 Execute, 7 Critique, 8 Refine (loops back to Critique, up to 3 rounds), 9 Deliver." width="100%">
+</div>
 
 1. **Understand** the medium, the audience and what's missing.
 2. **Investigate** your references, and search the curated library.
@@ -80,6 +99,7 @@ as a style direction document.
 ```
 BeHim/
 ├── .claude-plugin/          plugin.json + marketplace.json (the plugin is the repo root)
+├── assets/                  the logo and the README artwork
 ├── skills/behim/            the skill itself (this folder is what you install)
 │   ├── SKILL.md             entry point (≤ 250 lines)
 │   ├── core/                analysis, Style DNA, blending, originality, provenance, execution, critic
@@ -92,7 +112,7 @@ BeHim/
 ├── evals/                   behaviour eval cases for `claude plugin eval`
 ├── examples/                real worked examples, one per engine, plus the critic's test page
 ├── tests/                   unit, schema and integration tests
-├── tools/                   maintainer tools (library generators, context-cost estimate)
+├── tools/                   maintainer tools (library generators, context-cost estimate, README artwork)
 └── docs/                    the guides listed below
 ```
 
@@ -324,3 +344,7 @@ as issues. Pull requests are not merged under the current policy
 
 AI tools (Claude Code) were used as development tools while building BeHim.
 They are not contributors.
+
+The logo (`assets/logo.webp`) is BeHim's visual identity. The rest of the README
+artwork is drawn in code by `tools/make_readme_art.py`, in the logo's colours,
+and uses your system's fonts. The badges come from shields.io.

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="56" viewBox="0 0 232 56" role="img" aria-labelledby="title desc">
+<title id="title">Usage guide</title>
+<desc id="desc">Button: Usage guide</desc>
+<style>
+text{font-family:'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="230" height="54" rx="14" fill="#101126" stroke="#262848" stroke-width="1.5"/><g transform="translate(47.2 18)"><path d="M10 5.5C8 4 5.5 3.6 2.5 3.8V15.8C5.5 15.6 8 16 10 17.5C12 16 14.5 15.6 17.5 15.8V3.8C14.5 3.6 12 4 10 5.5ZM10 5.5V17.5" fill="none" stroke="#FEF3E4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><text x="130" y="34" text-anchor="middle" font-size="17" font-weight="600" fill="#FEF3E4">Usage guide</text>
+</svg>

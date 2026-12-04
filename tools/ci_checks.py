@@ -5,7 +5,9 @@
     unless --require-yaml)
   - every .py file compiles with the Python 3.10 grammar
   - every Markdown file is UTF-8, has no tabs or control characters, and starts with
-    a level-1 heading (templates and HTML-comment-only files are exempt)
+    a level-1 heading, in Markdown or as <h1> (templates and HTML-comment-only files
+    are exempt)
+  - every .svg file parses as XML
   - tools/secret_scan.py finds no secrets or personal data
 
 Usage:
@@ -21,6 +23,7 @@ import ast
 import json
 import re
 import sys
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -82,8 +85,16 @@ def main(argv=None) -> int:
         if re.search(r"[\x00-\x08\x09\x0b\x0c\x0e-\x1f]", text):
             errors.append(f"MD    {rel(p)}: tab or control character")
         body = text.lstrip("﻿").lstrip()
-        if p.name not in H1_EXEMPT and not body.startswith("<!--") and not body.startswith("---") and not body.startswith("# "):
+        starts_ok = body.startswith(("<!--", "---", "# ", "<h1"))  # "<h1": a heading made of an image, as in the README
+        if p.name not in H1_EXEMPT and not starts_ok:
             errors.append(f"MD    {rel(p)}: does not start with a level-1 heading")
+
+    svgs = tracked((".svg",))
+    for p in svgs:
+        try:
+            ET.fromstring(p.read_bytes())
+        except ET.ParseError as exc:
+            errors.append(f"SVG   {rel(p)}: {exc}")
 
     findings = secret_scan.scan(ROOT)
     errors += [f"SCAN  {f['rule']} {f['file']}:{f['line']} {f['message']}" for f in findings]
@@ -91,7 +102,8 @@ def main(argv=None) -> int:
     for e in errors:
         print(e)
     print(f"{'FAIL' if errors else 'OK'}: {len(jsons)} JSON, {len(yamls)} YAML, {len(pys)} Python, "
-          f"{len(mds)} Markdown files checked; secret scan {len(findings)} finding(s); {len(errors)} problem(s)")
+          f"{len(mds)} Markdown, {len(svgs)} SVG files checked; secret scan {len(findings)} finding(s); "
+          f"{len(errors)} problem(s)")
     return 1 if errors else 0
 
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="56" viewBox="0 0 232 56" role="img" aria-labelledby="title desc">
+<title id="title">Worked examples</title>
+<desc id="desc">Button: Worked examples</desc>
+<style>
+text{font-family:'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="230" height="54" rx="14" fill="#101126" stroke="#262848" stroke-width="1.5"/><g transform="translate(28 18)"><path d="M3 3H8.5V8.5H3ZM11.5 3H17V8.5H11.5ZM3 11.5H8.5V17H3ZM11.5 11.5H17V17H11.5Z" fill="none" stroke="#FEF3E4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><text x="130" y="34" text-anchor="middle" font-size="17" font-weight="600" fill="#FEF3E4">Worked examples</text>
+</svg>
