@@ -133,3 +133,13 @@ Status values: **Proposed** (needs owner approval), **Assumed** (non-blocking de
 - **Decision:** estimate tokens as characters ÷ 4 per workflow (`tools/context_cost.py`), cross-check with `claude plugin details`, and enforce budgets about 20% above the current measurement in `tests/unit/test_context_cost.py`.
 - **Why:** it is deterministic and dependency-free, and accurate enough to spot growth. The two methods agree on the always-on cost (~164 vs ~166 tokens). It is labelled an estimate wherever it appears.
 
+### D-018 · Git identity and repository setup
+- **Date:** 2026-12-04 · **Status:** Accepted (owner-confirmed)
+- **Decision:**
+  - The commit author is `Ahmed-ssam`, with the email the owner chose and confirmed is verified on GitHub. It is set in the repository-local config, not globally.
+  - The GitHub account is `Ahmed-ssam` and the repository is `BeHim`. The default branch is `main`.
+  - Line endings are LF in the repository (`.gitattributes`).
+  - CI is read-only: `contents: read`, no secrets, no pushes, `persist-credentials: false`.
+- **Why:** the sole-maintainer policy (R-OWN-1, D-010). The email stays out of files, so it lives only in commit metadata, which the owner accepted as public when pushed.
+- **Note:** the manifests' author field stays "Ahmed Elmasry Essam" (the project's credited name). Commits use the GitHub handle. Both refer to the same person, the owner.
+

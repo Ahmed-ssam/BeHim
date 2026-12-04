@@ -17,7 +17,7 @@ import report_check  # noqa: E402  (scripts dir is on sys.path via tests.helpers
 GITHUB_OWNER = "Ahmed-ssam"  # confirmed by the owner on 2026-12-04
 ROOT_FILES = ["README.md", "LICENSE", "NOTICE", "CHANGELOG.md", "SECURITY.md", "CODE_OF_CONDUCT.md", "DECISIONS.md"]
 DOCS = ["INSTALLATION", "USAGE", "ENGINES", "EVALUATION", "BENCHMARK", "RIGHTS", "FAQ", "CONTRIBUTING",
-        "ARCHITECTURE", "STYLE_DNA_SPECIFICATION", "STYLE_LIBRARY_GUIDE", "ADAPTERS", "IMPLEMENTATION_ROADMAP"]
+        "ARCHITECTURE", "STYLE_DNA_SPECIFICATION", "STYLE_LIBRARY_GUIDE", "ADAPTERS", "IMPLEMENTATION_ROADMAP", "RELEASE"]
 # The README topics the project requirements ask for (16.2), and a heading or phrase that covers each.
 README_TOPICS = {
     "name": r"^# BeHim", "tagline": r"Understand the Style\. Master Its Language\. Create Something Original\.",

@@ -286,7 +286,7 @@ library content: [docs/RIGHTS.md](docs/RIGHTS.md).
 | 0–5: requirements, core, library, engines, execution, critic | ✅ done |
 | 6: tests and optimisation | ✅ done (behaviour evals not run, by the maintainer's choice) |
 | 7: documentation and packaging | ✅ done (install methods tested on Windows) |
-| 8: GitHub preparation | next |
+| 8: GitHub preparation | ✅ done (local repository; nothing pushed) |
 | 9: public release `v0.1.0` (experimental) | only on the maintainer's approval |
 
 Full plan: [docs/IMPLEMENTATION_ROADMAP.md](docs/IMPLEMENTATION_ROADMAP.md).
@@ -308,6 +308,7 @@ Changes: [CHANGELOG.md](CHANGELOG.md).
 | [RIGHTS](docs/RIGHTS.md) | What the licence covers, and what it doesn't |
 | [FAQ](docs/FAQ.md) | Common questions |
 | [DECISIONS](DECISIONS.md) | Design decisions and their reasons |
+| [RELEASE](docs/RELEASE.md) | The maintainer's release checklist |
 
 ## License
 
