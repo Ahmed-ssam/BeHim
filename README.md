@@ -265,51 +265,7 @@ BeHim needs no configuration. Optional settings:
 
 Details: [docs/ADAPTERS.md](docs/ADAPTERS.md).
 
-## Limitations
 
-Honest about what isn't done or proven:
-
-- **Experimental (0.1.0).** The formats may change before 1.0.
-- **Hand-tested on one machine.** Windows 11 with Python 3.15. The automated
-  tests pass on GitHub Actions on Linux, macOS and Windows with Python 3.10 and
-  3.13, but nobody has installed and used BeHim by hand on macOS or Linux yet.
-- **Behaviour evals not run.** Fourteen eval cases exist, but running them uses
-  paid model usage, and they haven't been run. **No claim is made that BeHim
-  beats Claude without it** ([docs/BENCHMARK.md](docs/BENCHMARK.md)). A
-  blind-test kit you can run on your own plan is ready
-  ([docs/BLIND_TEST.md](docs/BLIND_TEST.md)); it hasn't been run yet.
-- **The library is small (32 profiles)** and its sources are mostly
-  encyclopaedic and museum texts. A human spot-check is pending.
-- **No image generation built in.** BeHim does analysis, direction, code and
-  SVG itself. Raster images need a generator you connect.
-- **Visual checks need tools.** Without a browser or screenshot tool, BeHim
-  can only review code, and it says so.
-- **JPEG and WebP analysis** needs Pillow, which hasn't been tested here.
-- **Not legal advice.** "No resemblance found" is never a trademark or copyright clearance.
-
-## Privacy and security
-
-- No telemetry, no network access in the scripts, no credentials stored.
-- Your references and profiles stay local. BeHim asks before sending anything
-  to an external service.
-- Scripts use only the Python standard library: no `eval`, no shell calls,
-  JSON only.
-
-Report a vulnerability: [SECURITY.md](SECURITY.md). Rights and licences of the
-library content: [docs/RIGHTS.md](docs/RIGHTS.md).
-
-## Roadmap
-
-| Phase | Status |
-|---|---|
-| 0–5: requirements, core, library, engines, execution, critic | ✅ done |
-| 6: tests and optimisation | ✅ done (behaviour evals not run, by the maintainer's choice) |
-| 7: documentation and packaging | ✅ done (install methods tested on Windows) |
-| 8: GitHub preparation | ✅ done |
-| 9: public release `v0.1.0` (experimental) | ✅ released 2026-12-04 (install from GitHub tested on Windows) |
-
-Full plan: [docs/IMPLEMENTATION_ROADMAP.md](docs/IMPLEMENTATION_ROADMAP.md).
-Changes: [CHANGELOG.md](CHANGELOG.md).
 
 ## Documentation
 
@@ -330,23 +286,4 @@ Changes: [CHANGELOG.md](CHANGELOG.md).
 | [DECISIONS](DECISIONS.md) | Design decisions and their reasons |
 | [RELEASE](docs/RELEASE.md) | The maintainer's release checklist |
 
-## License
 
-[Apache License 2.0](LICENSE). See also [NOTICE](NOTICE). The licence covers
-BeHim's own code, instructions and original research notes, not the
-third-party works those notes describe ([docs/RIGHTS.md](docs/RIGHTS.md)).
-
-## Maintainer
-
-**Created and maintained by Ahmed Elmasry Essam** ([Ahmed-ssam](https://github.com/Ahmed-ssam) on GitHub).
-
-BeHim is a sole-maintainer project. Bug reports and suggestions are welcome
-as issues. Pull requests are not merged under the current policy
-([docs/CONTRIBUTING.md](docs/CONTRIBUTING.md)).
-
-AI tools (Claude Code) were used as development tools while building BeHim.
-They are not contributors.
-
-The logo (`assets/logo.webp`) is BeHim's visual identity. The rest of the README
-artwork is drawn in code by `tools/make_readme_art.py`, in the logo's colours,
-and uses your system's fonts. The badges come from shields.io.
