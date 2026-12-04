@@ -136,7 +136,7 @@ Status values: **Proposed** (needs owner approval), **Assumed** (non-blocking de
 ### D-018 · Git identity and repository setup
 - **Date:** 2026-12-04 · **Status:** Accepted (owner-confirmed)
 - **Decision:**
-  - The commit author is `Ahmed-ssam`, with the email the owner chose and confirmed is verified on GitHub. It is set in the repository-local config, not globally.
+  - The commit author is `Ahmed-ssam`, with the account's GitHub noreply address (`…@users.noreply.github.com`). It is set in the repository-local config, not globally. The owner chose it before the first push, and the three local commits were rewritten to use it, so no personal email is in the public history.
   - The GitHub account is `Ahmed-ssam` and the repository is `BeHim`. The default branch is `main`.
   - Line endings are LF in the repository (`.gitattributes`).
   - CI is read-only: `contents: read`, no secrets, no pushes, `persist-credentials: false`.

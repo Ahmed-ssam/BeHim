@@ -4,9 +4,9 @@ For the maintainer. **Nothing here runs without the maintainer's explicit
 approval.** Publishing is public and hard to undo: commits, the author email
 in them, and tags can be cached and copied once pushed.
 
-Repository: `github.com/Ahmed-ssam/BeHim` (not created yet).
-Commit identity: `Ahmed-ssam`, with the email the maintainer confirmed on
-2026-12-04, set in this repository's local Git config only.
+Repository: `github.com/Ahmed-ssam/BeHim` (public since 2026-12-04).
+Commit identity: `Ahmed-ssam`, with the account's GitHub noreply address, set
+in this repository's local Git config only.
 
 ## 1. Before publishing (local)
 

@@ -9,9 +9,9 @@ posters and art direction that are coherent and deliberately designed, not
 generic.
 
 > **Status: 0.1.0, experimental.** It works end to end
-> on the maintainer's machine (Windows, Python 3.15). It has not yet been run
-> on macOS, Linux or Python 3.10. Its behaviour evals are written but have not
-> been run. See [Limitations](#limitations).
+> on the maintainer's machine (Windows, Python 3.15). Its automated tests also
+> pass on Linux, macOS and Windows with Python 3.10 and 3.13. Its behaviour
+> evals are written but have not been run. See [Limitations](#limitations).
 
 ## The problem
 
@@ -210,8 +210,6 @@ As a plugin, in one step (Claude Code 2.1.275 or later), inside a Claude Code se
 /plugin install behim --marketplace Ahmed-ssam/BeHim
 ```
 
-This works once the repository is published (it isn't yet).
-
 Step-by-step instructions for every method and platform, how to verify the
 install, updating, uninstalling and troubleshooting:
 **[docs/INSTALLATION.md](docs/INSTALLATION.md)**.
@@ -253,9 +251,9 @@ Details: [docs/ADAPTERS.md](docs/ADAPTERS.md).
 Honest about what isn't done or proven:
 
 - **Experimental (0.1.0).** The formats may change before 1.0.
-- **Tested on one machine.** Windows 11 with Python 3.15. macOS, Linux and
-  Python 3.10 haven't been tested yet, though a test enforces 3.10-compatible
-  syntax.
+- **Hand-tested on one machine.** Windows 11 with Python 3.15. The automated
+  tests pass on GitHub Actions on Linux, macOS and Windows with Python 3.10 and
+  3.13, but nobody has installed and used BeHim by hand on macOS or Linux yet.
 - **Behaviour evals not run.** Fourteen eval cases exist, but running them uses
   paid model usage, and they haven't been run. **No claim is made that BeHim
   beats Claude without it** ([docs/BENCHMARK.md](docs/BENCHMARK.md)).
@@ -286,8 +284,8 @@ library content: [docs/RIGHTS.md](docs/RIGHTS.md).
 | 0–5: requirements, core, library, engines, execution, critic | ✅ done |
 | 6: tests and optimisation | ✅ done (behaviour evals not run, by the maintainer's choice) |
 | 7: documentation and packaging | ✅ done (install methods tested on Windows) |
-| 8: GitHub preparation | ✅ done (local repository; nothing pushed) |
-| 9: public release `v0.1.0` (experimental) | only on the maintainer's approval |
+| 8: GitHub preparation | ✅ done |
+| 9: public release `v0.1.0` (experimental) | ✅ released 2026-12-04 (install from GitHub tested on Windows) |
 
 Full plan: [docs/IMPLEMENTATION_ROADMAP.md](docs/IMPLEMENTATION_ROADMAP.md).
 Changes: [CHANGELOG.md](CHANGELOG.md).

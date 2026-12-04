@@ -11,11 +11,6 @@ copies.
 | [C. Plugin](#method-c-plugin) | Claude Code's plugin system | Easy updates, enable and disable |
 | [D. ZIP download](#method-d-zip-download) | Same as A or B | No Git installed |
 
-> **Before the public release:** the repository `github.com/Ahmed-ssam/BeHim`
-> hasn't been published yet, so the `git clone`, ZIP and GitHub marketplace
-> commands below won't work until it is. Until then, use a local copy of the
-> BeHim folder, with Method C's [local-folder variant](#from-a-local-folder).
-
 ## Requirements
 
 | Need | Version | Notes |
@@ -127,7 +122,7 @@ The plugin takes effect in new sessions, or after `/reload-plugins` in a running
 
 ### From a local folder
 
-Before the public release, or offline, add the marketplace from a copy of the
+To work offline, or from your own copy, add the marketplace from a copy of the
 folder. Use the full path:
 
 ```powershell
@@ -286,9 +281,20 @@ The same copies are repeated automatically by
 `tests/integration/test_install_layout.py` (methods A, B and D, including
 saving a custom profile outside the skill).
 
+**From GitHub, after the release (2026-12-04).** Same machine and the same
+scratch-folder approach, so this is not a separate clean machine:
+
+| Method | Steps run | Result |
+|---|---|---|
+| A. Personal skill | `git clone https://github.com/Ahmed-ssam/BeHim.git`, check out `v0.1.0`, copy `skills/behim` into a scratch `.claude/skills/`, run `search_library.py` and `validate_library.py` | Works. The clone passes the full test suite and `tools/ci_checks.py` |
+| C. Plugin (GitHub marketplace) | `marketplace add Ahmed-ssam/BeHim`, `install behim@behim`, `list`, `uninstall`, `marketplace remove` | All succeed. Version 0.1.0 is installed from GitHub |
+
+The automated tests (not the install steps) also pass on GitHub Actions on
+Linux, macOS and Windows with Python 3.10 and 3.13.
+
 **Not tested yet:**
-- the macOS and Linux commands;
-- `git clone` and the GitHub-hosted marketplace (the repository isn't published);
+- the macOS and Linux install commands, by hand;
+- a separate clean machine;
+- the ZIP from GitHub's **Code → Download ZIP** (a GitHub-style ZIP was tested before release);
 - the in-session `/plugin` commands;
-- Claude Code discovering the skill in a live session (the `/` menu check);
-- Python 3.10.
+- Claude Code discovering the skill in a live session (the `/` menu check).
