@@ -1,0 +1,26 @@
+name: Style request
+description: Suggest a movement, style, technique or historical creator for the library.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Living creators are not added as profiles. BeHim works only from general principles for them.
+  - type: input
+    id: style
+    attributes:
+      label: Style
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is useful
+      description: Which media it suits (web, brand, print, illustration) and what makes it distinctive.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: At least two reliable sources, if you know them.

@@ -1,0 +1,198 @@
+{
+  "schema_version": "1.0.0",
+  "id": "skeuomorphism",
+  "name": "Skeuomorphism",
+  "aliases": [
+    "Skeuomorphic design",
+    "Realism (UI)"
+  ],
+  "kind": "digital_style",
+  "version": "1.0.0",
+  "era": {
+    "start": 1980,
+    "end": 2013,
+    "approximate": true,
+    "label": "GUI convention since the 1980s; mainstream style until iOS 7 (2013)"
+  },
+  "summary": "Interface style borrowing real-world objects - realistic textures, shadows and gradients - to make digital tools familiar; dominant until c.2013.",
+  "tags": [
+    "web",
+    "ui",
+    "realistic",
+    "3d",
+    "texture",
+    "metaphor"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "limited",
+    "graphic": "limited",
+    "print": "poor",
+    "illustration": "good"
+  },
+  "relations": {
+    "contrasts_with": [
+      "flat-design"
+    ],
+    "related": [
+      "glassmorphism"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "skeuomorphism",
+    "name": "Skeuomorphism",
+    "version": "1.0.0",
+    "summary": "Interface style borrowing real-world objects - realistic textures, shadows and gradients - to make digital tools familiar; dominant until c.2013.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-wikipedia",
+        "ref-nngroup"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "distribution": {
+          "value": "gradient_continuous",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-nngroup",
+            "note": "gradients for a 3D effect"
+          }
+        }
+      },
+      "composition": {
+        "depth": {
+          "value": "shallow",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-nngroup",
+            "note": "three-dimensional effect from shadows and gradients"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "photographic",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-nngroup",
+            "note": "realistic textures such as leather, wood, paper"
+          }
+        },
+        "intensity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "craft": {
+          "value": "digital",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        }
+      },
+      "lighting": {
+        "applicable": true,
+        "shadow": {
+          "value": "soft_modeled",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-nngroup"
+          }
+        },
+        "highlight": {
+          "value": "broad",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Real-world metaphors make a new interface feel familiar",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      },
+      {
+        "statement": "Realistic textures, shadows and gradients create a 3D effect",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      },
+      {
+        "statement": "Physical cues work as signifiers that help users learn",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "clunky physical-mimicry interactions (e.g. tilting a phone to choose options)",
+      "ornate textures that clutter and slow loading",
+      "analog gauges where precision matters"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "high",
+      "rationale": "Definition, history, benefits and drawbacks documented by both sources."
+    },
+    "references": [
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Skeuomorph - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Skeuomorph",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      },
+      {
+        "id": "ref-nngroup",
+        "type": "web_page",
+        "title": "Skeuomorphism - NN/g (Megan Chan, 2024)",
+        "url": "https://www.nngroup.com/articles/skeuomorphism/",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated"
+      }
+    ]
+  }
+}

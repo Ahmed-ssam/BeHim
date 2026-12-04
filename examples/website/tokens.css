@@ -1,0 +1,43 @@
+/* Design tokens generated from style-dna.json (tessel-swiss-organic v1.1.0).
+   Each token notes the DNA trait it comes from. */
+:root {
+  /* color — palette roles; all text pairs verified in contrast-pairs.json (AA) */
+  --color-bg: #F3EEE4;          /* palette: background */
+  --color-surface: #E4DACA;     /* palette: neutral */
+  --color-text: #1C1A17;        /* palette: text */
+  --color-text-muted: #5A544B;  /* derived warm neutral, 6.48:1 on bg */
+  --color-accent: #B8461B;      /* palette: accent — distribution: accent_spotting (one per view) */
+  --color-on-accent: #F3EEE4;
+  --color-secondary: #2F5D50;   /* palette: secondary */
+  --color-border: #1C1A17;
+  --color-focus: #B8461B;       /* 4.62:1 against bg (non-text needs 3:1) */
+
+  /* typography — classification sans_serif/grotesque; scale_contrast high (ratio 1.5); system stack, no web-font dependency */
+  --font-sans: "Helvetica Neue", "Arial Nova", Arial, "Nimbus Sans", "Liberation Sans", system-ui, sans-serif;
+  --step-0: 1rem;               /* 16px body */
+  --step-1: 1.5rem;             /* 24px */
+  --step-2: 2.25rem;            /* 36px */
+  --step-3: clamp(2.5rem, 1.4rem + 4.6vw, 5.0625rem); /* display, up to 81px */
+  --leading-body: 1.55;
+  --leading-tight: 1.02;
+  --measure: 62ch;
+
+  /* composition — modular_grid, negative_space high, alignment flush_left */
+  --grid-columns: 12;
+  --grid-gutter: clamp(1rem, 2vw, 1.5rem);
+  --grid-margin: clamp(1.25rem, 5vw, 4rem);
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 3rem;
+  --space-5: clamp(4rem, 10vw, 9rem); /* between sections — high negative space */
+
+  /* geometry — angularity moderate (controls rectilinear); curvature only in masks */
+  --radius-control: 0;
+  --rule: 2px solid var(--color-border);
+
+  /* motion — character restrained, 100–280 ms, ease_out, reduced_motion static_equivalent */
+  --dur-feedback: 100ms;
+  --dur-enter: 280ms;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+}

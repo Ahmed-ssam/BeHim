@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0.0",
+  "id": "negative-space",
+  "name": "Negative Space",
+  "aliases": [
+    "White space",
+    "Whitespace",
+    "Ma"
+  ],
+  "kind": "technique",
+  "version": "1.0.0",
+  "summary": "Using the empty space around and between elements as an active design element that groups, separates, focuses attention and aids legibility.",
+  "tags": [
+    "white-space",
+    "layout",
+    "legibility",
+    "focus",
+    "figure-ground",
+    "ma"
+  ],
+  "mediums": {
+    "web": "strong",
+    "brand": "strong",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "good"
+  },
+  "relations": {
+    "related": [
+      "grid-systems",
+      "swiss-international-style",
+      "minimalism"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "negative-space",
+    "name": "Negative Space",
+    "version": "1.0.0",
+    "summary": "Using the empty space around and between elements as an active design element that groups, separates, focuses attention and aids legibility.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-wikipedia",
+        "ref-ixdf"
+      ]
+    },
+    "visual_language": {
+      "composition": {
+        "negative_space": {
+          "value": "high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-ixdf"
+          }
+        },
+        "density": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "focal_points": {
+          "value": "few",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-ixdf",
+            "note": "space directs focus and attention"
+          }
+        }
+      },
+      "typography": {
+        "applicable": true,
+        "text_density": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-ixdf",
+            "note": "paragraph and margin space aid comprehension"
+          }
+        }
+      },
+      "geometry": {
+        "complexity": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Empty space is an active element, not a passive background",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-ixdf"
+        }
+      },
+      {
+        "statement": "Balance micro space (between letters, lines, items) and macro space (between sections)",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-ixdf"
+        }
+      },
+      {
+        "statement": "Space groups related items and separates unrelated ones, creating hierarchy",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-ixdf"
+        }
+      },
+      {
+        "statement": "The empty area can form its own shape (figure-ground)",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "filling every gap",
+      "inconsistent spacing",
+      "passive emptiness that structures nothing"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "high",
+      "rationale": "Concept consistently documented; quantitative effect claims in sources are second-hand and not relied on."
+    },
+    "references": [
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Negative space - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Negative_space",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced",
+        "notes": "tagged 'needs more citations'"
+      },
+      {
+        "id": "ref-ixdf",
+        "type": "web_page",
+        "title": "What is Negative Space? - Interaction Design Foundation",
+        "url": "https://ixdf.org/literature/topics/white-space",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated"
+      }
+    ]
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.0.0",
+  "id": "alphonse-mucha",
+  "name": "Alphonse Mucha",
+  "aliases": [],
+  "kind": "creator",
+  "version": "1.0.0",
+  "era": {
+    "start": 1888,
+    "end": 1939,
+    "approximate": true,
+    "label": "Paris from 1887/88; Gismonda poster 1894; Slav Epic 1912-1926"
+  },
+  "summary": "Czech painter and graphic artist (1860-1939), a leading Art Nouveau designer: tall theatre and advertising posters of women framed by halos and flowers, in mainly pastel colour.",
+  "tags": [
+    "art-nouveau",
+    "poster",
+    "illustration",
+    "ornament",
+    "pastel",
+    "packaging",
+    "czech"
+  ],
+  "mediums": {
+    "web": "limited",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "strong"
+  },
+  "relations": {
+    "member_of": [
+      "art-nouveau"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04",
+    "notes": "Promoted 2026-12-04 with Cambridge University Library (read in full) as an independent second source. Line quality, lettering and print technique are still not documented by any source read; those traits stay low confidence or absent."
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "alphonse-mucha",
+    "name": "Alphonse Mucha",
+    "version": "1.0.0",
+    "summary": "Czech painter and graphic artist (1860-1939), a leading Art Nouveau designer: tall theatre and advertising posters of women framed by halos and flowers, in mainly pastel colour.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-wikipedia",
+        "ref-wikipedia-slav-epic",
+        "ref-cambridge"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "saturation": {
+          "value": "low",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-cambridge",
+            "note": "Cambridge: 'mainly pastel colours'; Wikipedia: delicate pastels in the Gismonda poster"
+          }
+        }
+      },
+      "composition": {
+        "hierarchy": {
+          "value": "clear_single_focus",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "rainbow-shaped arch behind the head focuses attention on the face"
+          }
+        },
+        "focal_points": {
+          "value": "single",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "structure": {
+          "value": [
+            "central_axis",
+            "framed_panels"
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        },
+        "density": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-cambridge",
+            "note": "figures surrounded by halos or flower decorations"
+          }
+        }
+      },
+      "geometry": {
+        "primitives": {
+          "value": [
+            "arc",
+            "circle"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-cambridge",
+            "note": "halos (Cambridge) and a halo-like arch (Wikipedia)"
+          }
+        },
+        "dominant_form": {
+          "value": "organic",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-cambridge",
+            "note": "flower decoration and figures in sensual poses"
+          }
+        },
+        "curvature": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "texture": {
+        "craft": {
+          "value": "handcrafted",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "note": "fine draftsmanship (Wikipedia)"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "A halo or arch frames the figure and focuses attention on the face",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "The figure is surrounded by floral decoration that fills the frame",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-cambridge"
+        }
+      },
+      {
+        "statement": "Mainly pastel colour, carried by fine draftsmanship",
+        "category": "color",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-cambridge"
+        }
+      },
+      {
+        "statement": "One decorative language spans posters, packaging, menus and interiors, erasing the line between fine and applied art",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "medium",
+          "source": "ref-cambridge"
+        }
+      },
+      {
+        "statement": "Tall, life-size poster formats give the figure presence",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "medium",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "the 'Mucha woman with flowing hair' cliche",
+      "recreating Gismonda or other specific posters",
+      "pastel text that fails contrast"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "use the framing device, floral surround and draftsmanship, never a recognisable Mucha figure or panel layout; prefer the art-nouveau profile for general use"
+      ]
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Two independent sources agree on pastels, halos and floral framing; line, lettering and print technique are undocumented here."
+    },
+    "references": [
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Alphonse Mucha - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Alphonse_Mucha",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      },
+      {
+        "id": "ref-wikipedia-slav-epic",
+        "type": "web_page",
+        "title": "The Slav Epic - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Slav_Epic",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      },
+      {
+        "id": "ref-cambridge",
+        "type": "web_page",
+        "title": "Alphonse Mucha, master of Art Nouveau - Cambridge University Library, European collections blog (Manuel del Campo, 2018)",
+        "url": "https://languagecollections-blog.lib.cam.ac.uk/2018/01/25/alphonse-mucha-master-of-art-nouveau/",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated"
+      }
+    ]
+  },
+  "creator": {
+    "living": false,
+    "born": 1860,
+    "died": 1939,
+    "disciplines": [
+      "painting",
+      "illustration",
+      "poster design",
+      "decorative art"
+    ]
+  }
+}

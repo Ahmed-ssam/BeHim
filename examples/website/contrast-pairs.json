@@ -1,0 +1,10 @@
+[
+ {"name":"body text on oat","fg":"#1C1A17","bg":"#F3EEE4","use":"text"},
+ {"name":"body text on linen","fg":"#1C1A17","bg":"#E4DACA","use":"text"},
+ {"name":"rust accent text on oat","fg":"#B8461B","bg":"#F3EEE4","use":"text"},
+ {"name":"oat text on rust button","fg":"#F3EEE4","bg":"#B8461B","use":"text"},
+ {"name":"oat text on moss section","fg":"#F3EEE4","bg":"#2F5D50","use":"text"},
+ {"name":"moss text on oat","fg":"#2F5D50","bg":"#F3EEE4","use":"text"},
+ {"name":"focus ring rust on oat","fg":"#B8461B","bg":"#F3EEE4","use":"ui"},
+ {"name":"muted text on oat","fg":"#5A544B","bg":"#F3EEE4","use":"text"}
+]

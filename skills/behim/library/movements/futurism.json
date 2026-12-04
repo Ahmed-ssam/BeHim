@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0.0",
+  "id": "futurism",
+  "name": "Futurism",
+  "aliases": [],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1909,
+    "end": 1944,
+    "approximate": true,
+    "label": "manifesto 1909; most active 1909-1916"
+  },
+  "summary": "Italian movement launched in 1909 glorifying speed and machines: lines of force, simultaneity, fragmented overlapping planes and broken colour.",
+  "tags": [
+    "dynamism",
+    "speed",
+    "machine-age",
+    "fragmentation",
+    "movement",
+    "italian"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "good",
+    "illustration": "strong"
+  },
+  "relations": {
+    "influenced": [
+      "art-deco",
+      "constructivism",
+      "surrealism"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "futurism",
+    "name": "Futurism",
+    "version": "1.0.0",
+    "summary": "Italian movement launched in 1909 glorifying speed and machines: lines of force, simultaneity, fragmented overlapping planes and broken colour.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "composition": {
+        "balance": {
+          "value": "dynamic_diagonal",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "lines of force"
+          }
+        },
+        "rhythm": {
+          "value": "progressive",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "simultaneity; multiplied, blurred limbs"
+          }
+        },
+        "depth": {
+          "value": "layered_collage",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "Cubist fragmented, overlapping planes"
+          }
+        },
+        "density": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "geometry": {
+        "primitives": {
+          "value": [
+            "fragmented_facet",
+            "line"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia"
+          }
+        },
+        "angularity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "dominant_form": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "painterly",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "divisionist dots and stripes; broken colour, short strokes"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Express dynamism, speed and the energy of modern life",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Simultaneity: show several moments of motion in one image",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Lines of force and fragmented, overlapping planes",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Celebrate machines, industry and technology",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      }
+    ],
+    "avoid": [
+      "static, centred calm",
+      "glorifying war or violence (part of the movement's documented politics)",
+      "recreating specific Balla or Boccioni works"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "use the visual language of motion only; leave out the movement's nationalist and militarist ideology"
+      ]
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Aims and techniques documented by both sources."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Futurism | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/f/futurism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Futurism - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Futurism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "schema_version": "1.0.0",
+  "id": "art-deco",
+  "name": "Art Deco",
+  "aliases": [
+    "Deco",
+    "Style moderne"
+  ],
+  "kind": "graphic_movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1910,
+    "end": 1939,
+    "approximate": true,
+    "label": "Paris 1910s; flourished 1920s-early 1930s"
+  },
+  "summary": "Design style of the 1920s-30s: geometric stylisation, symmetry and straight lines, luxurious or machine-age materials, later streamlined curves.",
+  "tags": [
+    "geometric",
+    "luxury",
+    "symmetry",
+    "machine-age",
+    "streamline",
+    "decorative-arts"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "strong",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "good"
+  },
+  "relations": {
+    "influenced_by": [
+      "art-nouveau",
+      "bauhaus"
+    ],
+    "contrasts_with": [
+      "art-nouveau"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-03"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "art-deco",
+    "name": "Art Deco",
+    "version": "1.0.0",
+    "summary": "Design style of the 1920s-30s: geometric stylisation, symmetry and straight lines, luxurious or machine-age materials, later streamlined curves.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "saturation": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-wikipedia",
+            "note": "bright, often clashing colours appear only in the summarised part of the source"
+          }
+        },
+        "contrast": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "composition": {
+        "balance": {
+          "value": "symmetrical",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "symmetry in the prototype Stoclet Palace"
+          }
+        },
+        "structure": {
+          "value": [
+            "central_axis"
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "geometric",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate"
+          }
+        },
+        "angularity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "repetition": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "primitives": {
+          "value": [
+            "zigzag",
+            "triangle",
+            "arc",
+            "line"
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "note": "zigzags/chevrons from summarised source; arcs from documented streamline curves"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "metallic_lustrous",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "chrome plating, stainless steel, polished surfaces"
+          }
+        },
+        "craft": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "craft traditionalists vs mass-production modernists"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Geometric stylisation with symmetry and straight lines",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Luxury and modernity expressed through precious or machine-age materials",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Motifs from machines and speed, and stylised motifs from ancient art",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Later phase: streamlined curves and smooth polished surfaces",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "loose organic whiplash curves as the dominant line",
+      "literal reuse of sacred motifs from specific cultures",
+      "copying specific posters, buildings or Erte designs"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "stylise motifs from the project's own world (its products, tools, landscape) rather than borrowing cultural iconography"
+      ]
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Geometry, materials and influences documented; colour claims rest on the summarised part of Wikipedia; Art Deco was not one homogeneous style."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Art deco | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/a/art-deco",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Art Deco - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Art_Deco",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

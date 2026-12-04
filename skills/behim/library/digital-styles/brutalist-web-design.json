@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0.0",
+  "id": "brutalist-web-design",
+  "name": "Brutalist Web Design",
+  "aliases": [
+    "Web brutalism"
+  ],
+  "kind": "digital_style",
+  "version": "1.0.0",
+  "era": {
+    "label": "2010s web trend (NN/g article 2017)"
+  },
+  "summary": "Raw, unadorned web design echoing early HTML: default links, monospace text, visible structure; distinct from deliberately hostile antidesign.",
+  "tags": [
+    "web",
+    "raw",
+    "monospace",
+    "anti-template",
+    "honest",
+    "minimal"
+  ],
+  "mediums": {
+    "web": "strong",
+    "brand": "limited",
+    "graphic": "good",
+    "print": "limited",
+    "illustration": "poor"
+  },
+  "relations": {
+    "contrasts_with": [
+      "memphis-design"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-03"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "brutalist-web-design",
+    "name": "Brutalist Web Design",
+    "version": "1.0.0",
+    "summary": "Raw, unadorned web design echoing early HTML: default links, monospace text, visible structure; distinct from deliberately hostile antidesign.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-nngroup",
+        "ref-brutalistwebsites"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "harmony": {
+          "value": [
+            "achromatic"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-nngroup",
+            "note": "monochrome text; blue default links as the exception"
+          }
+        },
+        "saturation": {
+          "value": "very_low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "contrast": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "composition": {
+        "density": {
+          "value": "moderate",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        },
+        "alignment": {
+          "value": "flush_left",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "note": "default HTML flow"
+          }
+        },
+        "depth": {
+          "value": "flat",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        }
+      },
+      "typography": {
+        "applicable": true,
+        "classification": {
+          "value": [
+            "monospace"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-nngroup"
+          }
+        },
+        "expressiveness": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "flat_clean",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        },
+        "craft": {
+          "value": "digital",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        }
+      },
+      "motion": {
+        "applicable": true,
+        "character": {
+          "value": "still",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "note": "raw brutalism avoids decoration; distracting animation belongs to antidesign"
+          }
+        },
+        "density": {
+          "value": "very_low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "reduced_motion": {
+          "value": "remove",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Look raw and unadorned; let the page's structure show",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      },
+      {
+        "statement": "Use default HTML conventions such as blue links and monospace text on purpose",
+        "category": "typography",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      },
+      {
+        "statement": "Reject template-driven, artificial slickness",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      },
+      {
+        "statement": "Rawness must not cost usability: keep clear hierarchy and scannability",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      }
+    ],
+    "avoid": [
+      "antidesign tactics: missing hierarchy, harsh colour without purpose, distracting animation, unusual cursors",
+      "glossy gradients and soft shadows",
+      "template hero plus three cards"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "One analytical source (NN/g) plus a curated link directory; no encyclopedic source exists."
+    },
+    "references": [
+      {
+        "id": "ref-nngroup",
+        "type": "web_page",
+        "title": "Brutalism and Antidesign - Nielsen Norman Group (Kate Moran, 2017)",
+        "url": "https://www.nngroup.com/articles/brutalism-antidesign/",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated"
+      },
+      {
+        "id": "ref-brutalistwebsites",
+        "type": "web_page",
+        "title": "Brutalist Websites",
+        "url": "https://brutalistwebsites.com/",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "curated directory of examples; defines no criteria"
+      }
+    ]
+  }
+}

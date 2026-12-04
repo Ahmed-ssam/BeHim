@@ -1,0 +1,43 @@
+/* DELIBERATELY FLAWED FIXTURE for the Phase 5 critic exit check. See ../PLANTED.md. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+*:focus { outline: none; }
+
+body { font-family: "Inter", sans-serif; color: #9CA3AF; background: #FFFFFF; line-height: 1.6; }
+h1, h2, h3 { font-family: "Pacifico", "Brush Script MT", cursive; color: #111827; }
+.logo { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 1.5rem; }
+
+.nav { display: flex; justify-content: space-between; align-items: center; padding: 1.25rem 2rem; }
+.nav a { color: #6B7280; text-decoration: none; margin-left: 1.5rem; }
+
+.hero { position: relative; overflow: hidden; text-align: center; padding: 6rem 2rem 4rem;
+        background: linear-gradient(135deg, hsl(262 83% 58%) 0%, rgb(59, 130, 246) 100%); color: #FFFFFF; }
+.hero h1 { font-size: 3.5rem; color: #FFFFFF; }
+.hero .lead { margin: 1.5rem auto; font-size: 1.25rem; color: #E0E7FF; }
+.cta-row { display: flex; gap: 1rem; justify-content: center; }
+.btn { display: inline-block; padding: 0.875rem 1.75rem; border-radius: 12px; background: #7C3AED; color: #FFFFFF;
+       text-decoration: none; border: 0; font-weight: 600; transition: all 0.3s ease; width: 180px; }
+.btn:hover { width: 200px; box-shadow: 0 10px 30px rgba(124, 58, 237, 0.4); }
+.hero-img { display: block; margin: 3rem auto 0; max-width: 560px; width: 100%; border-radius: 12px; }
+
+.blob { position: absolute; border-radius: 50%; filter: blur(60px); opacity: 0.6; animation: float 6s ease-in-out infinite; }
+.blob-1 { width: 300px; height: 300px; background: #A78BFA; top: -80px; left: -60px; }
+.blob-2 { width: 260px; height: 260px; background: #60A5FA; bottom: -60px; right: -40px; animation-delay: 2s; }
+@keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-30px); } }
+
+.logos { text-align: center; padding: 3rem 2rem; }
+.logo-strip { display: flex; gap: 3rem; justify-content: center; width: 720px; margin: 1.5rem auto 0; white-space: nowrap; }
+.logo-strip span { font-weight: 700; color: #D1D5DB; font-size: 1.125rem; }
+
+.features { text-align: center; padding: 5rem 2rem; background: #F9FAFB; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2rem; max-width: 1100px; margin: 3rem auto 0; }
+.card { background: #FFFFFF; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06); }
+.icon { font-size: 2.5rem; margin-bottom: 1rem; }
+
+.testimonial { text-align: center; padding: 5rem 2rem; }
+blockquote p { font-size: 1.5rem; font-style: italic; color: #4B5563; max-width: 900px; margin: 0 auto; }
+.stars { color: #F59E0B; font-size: 1.5rem; margin-top: 1rem; }
+
+.newsletter { text-align: center; padding: 4rem 2rem; background: #EEF2FF; border-radius: 12px; margin: 2rem; }
+.newsletter input { padding: 0.875rem 1rem; border: 1px solid #E5E7EB; border-radius: 12px; width: 280px; }
+
+.site-footer { text-align: center; padding: 3rem 2rem; font-size: 0.875rem; }

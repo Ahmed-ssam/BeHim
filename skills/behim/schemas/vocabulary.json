@@ -1,0 +1,33 @@
+{
+  "_comment": "Blending semantics for Style DNA traits. Every trait path here must exist in style-dna.schema.json (checked by tests). 'ordinal' traits blend by weighted mean over the listed order; 'set' traits blend by weighted union; 'nominal' traits use weighted vote with the conflict table. Traits not listed are treated as nominal.",
+  "ordinal_scale": ["very_low", "low", "moderate", "high", "very_high"],
+  "ordinal": [
+    "color.saturation", "color.contrast",
+    "composition.density", "composition.negative_space",
+    "geometry.angularity", "geometry.curvature", "geometry.complexity", "geometry.repetition",
+    "typography.stroke_contrast", "typography.scale_contrast", "typography.expressiveness", "typography.text_density",
+    "texture.intensity", "texture.grain",
+    "lighting.tonal_range",
+    "motion.density"
+  ],
+  "set": [
+    "color.harmony", "composition.structure", "geometry.primitives",
+    "typography.classification", "motion.easing", "motion.triggers", "motion.transition_style"
+  ],
+  "range": ["motion.duration_ms"],
+  "conflicts": {
+    "color.temperature": [["cool", "warm"]],
+    "color.value_key": [["low_key", "high_key"]],
+    "composition.balance": [["symmetrical", "asymmetrical"], ["symmetrical", "dynamic_diagonal"], ["radial", "asymmetrical"]],
+    "composition.hierarchy": [["flat", "clear_single_focus"]],
+    "composition.alignment": [["strict_grid", "free"], ["centered", "flush_left"]],
+    "composition.depth": [["flat", "deep_perspective"]],
+    "geometry.dominant_form": [["geometric", "organic"]],
+    "typography.case_usage": [["all_caps", "lowercase"]],
+    "typography.alignment": [["justified", "free_form"], ["centered", "flush_left"]],
+    "texture.surface": [["flat_clean", "painterly"], ["flat_clean", "rough_material"], ["glossy_digital", "paper_print"]],
+    "texture.craft": [["handcrafted", "digital"]],
+    "lighting.quality": [["hard", "soft"]],
+    "motion.character": [["still", "dramatic_cinematic"], ["precise_mechanical", "fluid_organic"], ["restrained", "playful_elastic"]]
+  }
+}

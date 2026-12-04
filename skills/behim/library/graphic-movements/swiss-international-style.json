@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0.0",
+  "id": "swiss-international-style",
+  "name": "Swiss / International Typographic Style",
+  "aliases": [
+    "International Typographic Style",
+    "Swiss Style",
+    "Swiss design"
+  ],
+  "kind": "graphic_movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1950,
+    "end": null,
+    "approximate": true,
+    "label": "roots 1920s-30s; codified 1950s-60s (sources disagree)"
+  },
+  "summary": "Objective graphic design built on a mathematical grid, asymmetric layout, flush-left sans-serif type, white space and photography.",
+  "tags": [
+    "grid",
+    "typography",
+    "sans-serif",
+    "objective",
+    "asymmetry",
+    "white-space",
+    "modernist"
+  ],
+  "mediums": {
+    "web": "strong",
+    "brand": "strong",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "poor"
+  },
+  "relations": {
+    "influenced_by": [
+      "constructivism",
+      "de-stijl",
+      "bauhaus"
+    ],
+    "uses_technique": [
+      "grid-systems"
+    ],
+    "contrasts_with": [
+      "memphis-design"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-03"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "swiss-international-style",
+    "name": "Swiss / International Typographic Style",
+    "version": "1.0.0",
+    "summary": "Objective graphic design built on a mathematical grid, asymmetric layout, flush-left sans-serif type, white space and photography.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-wikipedia-its",
+        "ref-wikipedia-swiss"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "contrast": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "composition": {
+        "balance": {
+          "value": "asymmetrical",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia-its"
+          }
+        },
+        "structure": {
+          "value": [
+            "modular_grid"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia-swiss"
+          }
+        },
+        "alignment": {
+          "value": "flush_left",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia-its"
+          }
+        },
+        "negative_space": {
+          "value": "high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia-swiss",
+            "note": "white space"
+          }
+        },
+        "density": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "hierarchy": {
+          "value": "typographic",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "geometric",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia-swiss",
+            "note": "simple geometric shapes in Keller's work"
+          }
+        },
+        "proportion_system": {
+          "value": "grid_units",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia-its"
+          }
+        }
+      },
+      "typography": {
+        "applicable": true,
+        "classification": {
+          "value": [
+            "sans_serif",
+            "grotesque"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia-its",
+            "note": "Akzidenz-Grotesk, Helvetica"
+          }
+        },
+        "alignment": {
+          "value": "flush_left",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia-its",
+            "note": "flush left, ragged right"
+          }
+        },
+        "expressiveness": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia-its",
+            "note": "documented aim of objectivity"
+          }
+        },
+        "scale_contrast": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "flat_clean",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia-its",
+            "note": "photography preferred over illustration"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Information is presented objectively; the solution emerges from the content",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia-its"
+        }
+      },
+      {
+        "statement": "Every layout begins with a mathematical, modular grid",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia-its"
+        }
+      },
+      {
+        "statement": "Asymmetric layouts with flush-left, ragged-right sans-serif type",
+        "category": "typography",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia-its"
+        }
+      },
+      {
+        "statement": "White space is an active part of the composition",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "medium",
+          "source": "ref-wikipedia-swiss"
+        }
+      },
+      {
+        "statement": "Photography is preferred to illustration",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia-its"
+        }
+      }
+    ],
+    "avoid": [
+      "centred symmetrical layouts",
+      "decorative display type chosen for personality alone",
+      "illustration used as decoration",
+      "justified text with uneven spacing",
+      "recreating specific Muller-Brockmann posters"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Layout and type rules consistently documented; dates and the relation between the two terms are disputed."
+    },
+    "references": [
+      {
+        "id": "ref-wikipedia-its",
+        "type": "web_page",
+        "title": "International Typographic Style - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/International_Typographic_Style",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced",
+        "notes": "Theory section flagged as possible original research"
+      },
+      {
+        "id": "ref-wikipedia-swiss",
+        "type": "web_page",
+        "title": "Swiss Style (design) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Swiss_Style_(design)",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

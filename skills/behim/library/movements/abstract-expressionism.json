@@ -1,0 +1,225 @@
+{
+  "schema_version": "1.0.0",
+  "id": "abstract-expressionism",
+  "name": "Abstract Expressionism",
+  "aliases": [
+    "New York School",
+    "Action painting",
+    "Color field painting"
+  ],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1943,
+    "end": 1962,
+    "approximate": true,
+    "label": "1940s-1950s; dominance declined by the early 1960s"
+  },
+  "summary": "American post-war movement (1940s-1950s) of abstract yet emotional painting: gestural action painting and contemplative fields of single colour.",
+  "tags": [
+    "abstract",
+    "gestural",
+    "color-field",
+    "new-york-school",
+    "large-scale",
+    "1950s"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "good",
+    "illustration": "good"
+  },
+  "relations": {
+    "influenced_by": [
+      "surrealism",
+      "expressionism",
+      "cubism",
+      "futurism",
+      "bauhaus"
+    ],
+    "influenced": [
+      "pop-art",
+      "minimalism"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "abstract-expressionism",
+    "name": "Abstract Expressionism",
+    "version": "1.0.0",
+    "summary": "American post-war movement (1940s-1950s) of abstract yet emotional painting: gestural action painting and contemplative fields of single colour.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "distribution": {
+          "value": "dominant_field",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-tate",
+            "note": "colour-field strand: large areas of a single colour"
+          }
+        }
+      },
+      "composition": {
+        "hierarchy": {
+          "value": "flat",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "note": "all-over composition appears only in the summarised portion"
+          }
+        },
+        "focal_points": {
+          "value": "none",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "organic",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        },
+        "complexity": {
+          "value": "moderate",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "note": "ranges from busy action paintings to simple colour fields"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "painterly",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate",
+            "note": "gestural brushstrokes; poured or trailed paint (Pollock)"
+          }
+        },
+        "craft": {
+          "value": "handcrafted",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate"
+          }
+        },
+        "intensity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Abstract yet expressive and emotional",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Gesture and an impression of spontaneity carry meaning",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Large fields of a single colour invite contemplation",
+        "category": "color",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Art drawn from the unconscious through automatism",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      }
+    ],
+    "avoid": [
+      "fake 'splatter' textures used as decoration",
+      "small timid scale",
+      "recreating specific Pollock or Rothko works"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "choose one strand (action or colour field) per piece unless deliberately blending"
+      ]
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Two very different strands; the label covers artists with very different styles (Wikipedia)."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Abstract expressionism | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/a/abstract-expressionism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Abstract expressionism - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abstract_expressionism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

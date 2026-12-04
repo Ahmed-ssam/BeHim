@@ -1,0 +1,398 @@
+{
+  "schema_version": "1.0.0",
+  "id": "postmodern-design",
+  "name": "Postmodern Design",
+  "aliases": [
+    "Postmodernism (design)",
+    "New Wave typography",
+    "Pacific New Wave"
+  ],
+  "kind": "graphic_movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1970,
+    "end": 1990,
+    "approximate": true,
+    "label": "c.1970-1990 (V&A); dominant look of the 1980s; California work 1975-1995 (LACMA via AIGA)"
+  },
+  "summary": "Design reaction against modernist clarity (c.1970-1990): complexity and contradiction, vivid colour, theatrical exaggeration, layered and overlapping layouts, many mixed typefaces and broken grids.",
+  "tags": [
+    "postmodern",
+    "layered",
+    "collage",
+    "mixed-typefaces",
+    "new-wave",
+    "anti-grid",
+    "1980s"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "good"
+  },
+  "relations": {
+    "influenced_by": [
+      "swiss-international-style"
+    ],
+    "contrasts_with": [
+      "swiss-international-style",
+      "minimalism"
+    ],
+    "related": [
+      "memphis-design"
+    ],
+    "uses_technique": [
+      "collage"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04",
+    "notes": "Three sources: V&A and open textbook read in full; AIGA article body read verbatim. The V&A page covers objects and attitude, not typography; type traits rest on the textbook. Sources date the style differently."
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "postmodern-design",
+    "name": "Postmodern Design",
+    "version": "1.0.0",
+    "summary": "Design reaction against modernist clarity (c.1970-1990): complexity and contradiction, vivid colour, theatrical exaggeration, layered and overlapping layouts, many mixed typefaces and broken grids.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-vam",
+        "ref-textbook",
+        "ref-aiga"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "saturation": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-vam",
+            "note": "'vivid colour'"
+          }
+        },
+        "harmony": {
+          "value": [
+            "polychromatic"
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-vam",
+            "note": "vivid colour plus 'multi-colored inks' (AIGA)"
+          }
+        },
+        "distribution": {
+          "value": "scattered",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-textbook",
+            "note": "colour as part of aggressive collage"
+          }
+        }
+      },
+      "composition": {
+        "structure": {
+          "value": [
+            "overlapping_layers",
+            "free_form"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-textbook",
+            "note": "layers and overlapping; 'a traditional grid is not used'"
+          }
+        },
+        "hierarchy": {
+          "value": "layered",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-textbook",
+            "note": "mixed typefaces break traditional hierarchy"
+          }
+        },
+        "alignment": {
+          "value": "free",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-textbook",
+            "note": "free-style compositions that do not conform to tradition"
+          }
+        },
+        "depth": {
+          "value": "layered_collage",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-textbook",
+            "note": "geometric shapes layered with photographs; collage (also AIGA: Greiman flyer)"
+          }
+        },
+        "density": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-vam",
+            "note": "'complexity and contradiction' over clarity and simplicity"
+          }
+        },
+        "balance": {
+          "value": "asymmetrical",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-textbook",
+            "note": "geometric shapes layered with photographs"
+          }
+        },
+        "primitives": {
+          "value": [
+            "triangle",
+            "circle",
+            "line",
+            "grid"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "low",
+            "source": "ref-textbook",
+            "note": "source says 'geometric shapes'; the specific primitives are BeHim's reading"
+          }
+        },
+        "complexity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-vam"
+          }
+        }
+      },
+      "typography": {
+        "applicable": true,
+        "classification": {
+          "value": [
+            "sans_serif",
+            "display",
+            "decorative"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-textbook",
+            "note": "many different typefaces mixed; specific classes are BeHim's reading"
+          }
+        },
+        "expressiveness": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-textbook",
+            "note": "type treated 'as if it were a photograph' (Punk); letterforms changed for emphasis (AIGA)"
+          }
+        },
+        "orientation": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-textbook",
+            "note": "dramatic, non-traditional layouts"
+          }
+        },
+        "tracking": {
+          "value": "varied",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        },
+        "scale_contrast": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "photographic",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-textbook",
+            "note": "experimental photography and collage; V&A also describes glossy, faked or distressed surfaces"
+          }
+        },
+        "craft": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-aiga",
+            "note": "early digital layouts and image manipulation combined with ink and folded paper"
+          }
+        },
+        "intensity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Complexity and contradiction replace modernist clarity and simplicity",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-vam"
+        }
+      },
+      {
+        "statement": "Layers overlap freely; a traditional grid is not used",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-textbook"
+        }
+      },
+      {
+        "statement": "Many typefaces mixed, breaking conventional typographic hierarchy",
+        "category": "typography",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-textbook"
+        }
+      },
+      {
+        "statement": "Vivid colour, theatricality and exaggeration: every element is a style statement",
+        "category": "color",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-vam"
+        }
+      },
+      {
+        "statement": "Collage and appropriation layer photographs, geometric shapes and type",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-textbook"
+        }
+      },
+      {
+        "statement": "New digital production tools are exploited openly rather than hidden",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "medium",
+          "source": "ref-aiga"
+        }
+      }
+    ],
+    "avoid": [
+      "imitating a specific designer's poster or a known record or magazine cover",
+      "appropriating third-party images or logos without rights",
+      "difficulty for its own sake in functional text, forms and navigation",
+      "text over busy collage without a contrast check"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "collage only from client, licensed or public-domain fragments",
+        "keep layering and type-mixing for display; keep reading text plain and accessible"
+      ]
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Three sources agree on the anti-modernist attitude, vivid colour and layering; typography detail rests on one textbook chapter; dates differ between sources."
+    },
+    "references": [
+      {
+        "id": "ref-vam",
+        "type": "web_page",
+        "title": "What is Postmodernism? - Victoria and Albert Museum (last updated 2024)",
+        "url": "https://www.vam.ac.uk/articles/what-is-postmodernism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated"
+      },
+      {
+        "id": "ref-textbook",
+        "type": "web_page",
+        "title": "1.8 Post Modern - Graphic Design and Print Production Fundamentals (Graphic Communications Open Textbook Collective; BCcampus; via Lumen Learning)",
+        "url": "https://courses.lumenlearning.com/suny-graphicdesign/chapter/1-8-post-modern/",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY 4.0; paraphrased"
+      },
+      {
+        "id": "ref-aiga",
+        "type": "web_page",
+        "title": "How California Became a Haven for Postmodern Design - AIGA Eye on Design (Margaret Andersen, 2018)",
+        "url": "https://eyeondesign.aiga.org/how-california-became-a-haven-for-postmodernism/",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "article body read verbatim; remainder of page not read"
+      }
+    ]
+  }
+}

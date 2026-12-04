@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "id": "replace-me",
+  "name": "Replace Me",
+  "version": "0.1.0",
+  "summary": "One or two sentences describing the visual language in plain words.",
+  "source": { "type": "custom", "reference_ids": [] },
+  "visual_language": {},
+  "principles": [
+    {
+      "statement": "Replace with the core principle of this style",
+      "category": "concept",
+      "evidence": { "kind": "inference", "method": "user_stated", "confidence": "unknown" }
+    }
+  ],
+  "avoid": [],
+  "originality": { "mode": "transformative", "constraints": [] },
+  "confidence": { "overall": "unknown", "rationale": "Template; not analysed yet." },
+  "references": []
+}

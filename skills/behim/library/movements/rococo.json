@@ -1,0 +1,287 @@
+{
+  "schema_version": "1.0.0",
+  "id": "rococo",
+  "name": "Rococo",
+  "aliases": [
+    "Late Baroque",
+    "Rocaille"
+  ],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1715,
+    "end": 1780,
+    "approximate": true,
+    "label": "early 18th century (Tate) / c.1730-1780 (Wikipedia)"
+  },
+  "summary": "18th-century French-born style of asymmetric scrolls and counter-curves, pastel colour with white and gilding, shell and foliage ornament.",
+  "tags": [
+    "ornament",
+    "pastel",
+    "asymmetry",
+    "scrolls",
+    "playful",
+    "18th-century"
+  ],
+  "mediums": {
+    "web": "limited",
+    "brand": "good",
+    "graphic": "good",
+    "print": "good",
+    "illustration": "strong"
+  },
+  "relations": {
+    "influenced_by": [
+      "baroque"
+    ],
+    "influenced": [
+      "art-nouveau"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "rococo",
+    "name": "Rococo",
+    "version": "1.0.0",
+    "summary": "18th-century French-born style of asymmetric scrolls and counter-curves, pastel colour with white and gilding, shell and foliage ornament.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "saturation": {
+          "value": "low",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "pastel colours: soft yellows, creams, pearl greys, pale blues"
+          }
+        },
+        "contrast": {
+          "value": "low",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "pastels used instead of high-contrast chiaroscuro"
+          }
+        },
+        "value_key": {
+          "value": "high_key",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "white and pastel grounds"
+          }
+        },
+        "temperature": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "composition": {
+        "balance": {
+          "value": "asymmetrical",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "asymmetry replaced Baroque bilateral symmetry"
+          }
+        },
+        "rhythm": {
+          "value": "flowing",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "density": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "organic",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate",
+            "note": "short curves, scrolls, counter-curves"
+          }
+        },
+        "primitives": {
+          "value": [
+            "arc",
+            "spiral"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-tate",
+            "note": "scrolls and counter-curves; shell and foliage motifs (Wikipedia)"
+          }
+        },
+        "curvature": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        },
+        "complexity": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "texture": {
+        "craft": {
+          "value": "handcrafted",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "stucco, carved boiserie, marquetry, lacquer, ormolu"
+          }
+        },
+        "intensity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "lighting": {
+        "applicable": true,
+        "quality": {
+          "value": "soft",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        },
+        "highlight": {
+          "value": "broad",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-wikipedia",
+            "note": "mirrors used to reflect light"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Short asymmetric curves, scrolls and counter-curves elaborated with fantasy",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Light pastel palette with white and gilding instead of strong contrast",
+        "category": "color",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Ornament drawn from shells, rock-work and foliage",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Prettiness, gaiety and intimacy rather than grandeur",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      }
+    ],
+    "avoid": [
+      "heavy chiaroscuro contrast",
+      "rigid bilateral symmetry",
+      "saccharine pastiche of Boucher or Fragonard scenes"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Ornament, colour and composition documented; Tate and Wikipedia disagree on dates and on whether it is a reaction to or final phase of the Baroque."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Rococo | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/r/rococo",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Rococo - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Rococo",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

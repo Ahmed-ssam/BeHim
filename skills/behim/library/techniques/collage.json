@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0.0",
+  "id": "collage",
+  "name": "Collage",
+  "aliases": [
+    "Papier colle",
+    "Photomontage"
+  ],
+  "kind": "technique",
+  "version": "1.0.0",
+  "era": {
+    "start": 1912,
+    "end": null,
+    "approximate": true,
+    "label": "artists' technique from the early 20th century (earlier precedents disputed)"
+  },
+  "summary": "Assembling paper, photographs, fabric and other fragments onto a support so that juxtaposed parts form a new whole; photomontage uses photographs.",
+  "tags": [
+    "collage",
+    "photomontage",
+    "juxtaposition",
+    "mixed-media",
+    "layering",
+    "fragments"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "strong"
+  },
+  "relations": {
+    "related": [
+      "cubism",
+      "surrealism",
+      "pop-art",
+      "constructivism"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "collage",
+    "name": "Collage",
+    "version": "1.0.0",
+    "summary": "Assembling paper, photographs, fabric and other fragments onto a support so that juxtaposed parts form a new whole; photomontage uses photographs.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia",
+        "ref-tate-photomontage"
+      ]
+    },
+    "visual_language": {
+      "composition": {
+        "depth": {
+          "value": "layered_collage",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate"
+          }
+        },
+        "structure": {
+          "value": [
+            "overlapping_layers"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "assembly of different forms"
+          }
+        },
+        "balance": {
+          "value": "asymmetrical",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "complexity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "texture": {
+        "craft": {
+          "value": "handcrafted",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate",
+            "note": "paper, photographs, fabric and ephemera stuck to a support"
+          }
+        },
+        "surface": {
+          "value": "paper_print",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "intensity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Disparate fragments are assembled into a new whole",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Juxtaposition of recognisable elements creates new meaning",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Real materials and ephemera enter the work",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Photomontage recombines photographs, often as commentary",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate-photomontage"
+        }
+      }
+    ],
+    "avoid": [
+      "using copyrighted photos or magazine imagery without rights",
+      "random scrapbook layering with no idea",
+      "recreating specific Hoch, Heartfield or Hamilton works"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "source fragments only from the client's own assets, licensed stock, public-domain material or newly made elements"
+      ]
+    },
+    "confidence": {
+      "overall": "high",
+      "rationale": "Definition, materials and history documented by Tate and Wikipedia."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Collage | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/c/collage",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Collage - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Collage",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced",
+        "notes": "page carries a 'needs more citations' banner"
+      },
+      {
+        "id": "ref-tate-photomontage",
+        "type": "web_page",
+        "title": "Photomontage | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/p/photomontage",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      }
+    ]
+  }
+}

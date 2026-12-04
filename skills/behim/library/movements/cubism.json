@@ -1,0 +1,237 @@
+{
+  "schema_version": "1.0.0",
+  "id": "cubism",
+  "name": "Cubism",
+  "aliases": [
+    "Analytical Cubism",
+    "Synthetic Cubism"
+  ],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1907,
+    "end": 1925,
+    "approximate": true,
+    "label": "c.1907-08 onward; Analytical 1908/10-12, Synthetic c.1912-14"
+  },
+  "summary": "Paris movement (c.1907-1920s) showing several viewpoints at once through fragmented, interwoven planes; flatness over illusionistic depth.",
+  "tags": [
+    "fragmentation",
+    "multiple-viewpoints",
+    "geometric",
+    "planes",
+    "collage",
+    "paris"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "good",
+    "illustration": "strong"
+  },
+  "relations": {
+    "influenced": [
+      "futurism",
+      "constructivism",
+      "de-stijl",
+      "art-deco"
+    ],
+    "uses_technique": [
+      "collage"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "cubism",
+    "name": "Cubism",
+    "version": "1.0.0",
+    "summary": "Paris movement (c.1907-1920s) showing several viewpoints at once through fragmented, interwoven planes; flatness over illusionistic depth.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "saturation": {
+          "value": "low",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-tate",
+            "note": "Analytical phase: muted blacks, greys, ochres; Synthetic phase brighter"
+          }
+        },
+        "temperature": {
+          "value": "warm",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-tate",
+            "note": "ochres"
+          }
+        }
+      },
+      "composition": {
+        "depth": {
+          "value": "flat",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate",
+            "note": "flatness of the canvas emphasised over illusion of depth"
+          }
+        },
+        "structure": {
+          "value": [
+            "overlapping_layers"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-tate",
+            "note": "interwoven planes and lines"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "geometric",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-tate",
+            "note": "'geometric outlines, cubes' (Vauxcelles)"
+          }
+        },
+        "primitives": {
+          "value": [
+            "fragmented_facet"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia"
+          }
+        },
+        "angularity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "complexity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "patterned",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "Synthetic phase: newspaper print and patterned paper"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Show several viewpoints of a subject at once",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Break objects into planes and reassemble them",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Emphasise the flat picture surface instead of single-point perspective",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Bring real materials into the work through collage (Synthetic phase)",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      }
+    ],
+    "avoid": [
+      "single fixed-viewpoint perspective",
+      "faceting applied as a surface filter without a viewpoint idea",
+      "recreating specific Picasso, Braque or Gris works"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "high",
+      "rationale": "Core approach and phases documented by both sources; scholars dispute origins and the phase labels."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Cubism | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/c/cubism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Cubism - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cubism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

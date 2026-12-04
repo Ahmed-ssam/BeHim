@@ -1,0 +1,238 @@
+{
+  "schema_version": "1.0.0",
+  "id": "renaissance",
+  "name": "Renaissance",
+  "aliases": [
+    "Early Renaissance",
+    "High Renaissance"
+  ],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1400,
+    "end": 1600,
+    "approximate": true,
+    "label": "Italy from c.1400 (Wikipedia: 1350-1620); High Renaissance c.1500-1530"
+  },
+  "summary": "European revival of classical art (c.1400-1600): naturalistic, three-dimensional figures, linear perspective and systematic study of light.",
+  "tags": [
+    "classical",
+    "naturalism",
+    "perspective",
+    "proportion",
+    "humanism",
+    "15th-century"
+  ],
+  "mediums": {
+    "web": "limited",
+    "brand": "good",
+    "graphic": "good",
+    "print": "good",
+    "illustration": "strong"
+  },
+  "relations": {
+    "influenced": [
+      "baroque"
+    ],
+    "uses_technique": [
+      "chiaroscuro"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "renaissance",
+    "name": "Renaissance",
+    "version": "1.0.0",
+    "summary": "European revival of classical art (c.1400-1600): naturalistic, three-dimensional figures, linear perspective and systematic study of light.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia",
+        "ref-nationalgallery"
+      ]
+    },
+    "visual_language": {
+      "composition": {
+        "depth": {
+          "value": "deep_perspective",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "systematic linear perspective (Piero); illusionistic architectural space (Mantegna)"
+          }
+        },
+        "balance": {
+          "value": "symmetrical",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        },
+        "structure": {
+          "value": [
+            "central_axis"
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "geometry": {
+        "proportion_system": {
+          "value": "classical_canon",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "correct proportion contrasted with medieval hierarchical scale"
+          }
+        },
+        "dominant_form": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "painterly",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "craft": {
+          "value": "handcrafted",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "fresco, tempera, then oil adopted in Italy c.1475"
+          }
+        }
+      },
+      "lighting": {
+        "applicable": true,
+        "shadow": {
+          "value": "soft_modeled",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "light modelling for volume; chiaroscuro and sfumato only in the summarised portion"
+          }
+        },
+        "quality": {
+          "value": "soft",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Naturalistic, solid, three-dimensional figures",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Linear perspective builds a coherent illusionistic space",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Classical antiquity combined with contemporary scientific knowledge",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Light is studied systematically to model form",
+        "category": "lighting",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "medieval hierarchical scale",
+      "flat gold-ground space (unless deliberately Northern)",
+      "recreating specific masterpieces such as the Last Supper or Mona Lisa"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Tate and the National Gallery define the period; visual traits rest on Wikipedia's verbatim sections."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Renaissance | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/r/renaissance",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Renaissance art - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Renaissance_art",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      },
+      {
+        "id": "ref-nationalgallery",
+        "type": "web_page",
+        "title": "Renaissance | Glossary | National Gallery, London",
+        "url": "https://www.nationalgallery.org.uk/paintings/glossary/renaissance",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated"
+      }
+    ]
+  }
+}

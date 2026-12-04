@@ -1,0 +1,183 @@
+# Benchmark and evaluation protocol
+
+This document covers three things: how BeHim is measured, what has been
+measured so far, and how to repeat it. Results appear here only after a run
+really happened. Anything not yet run is marked **not run**.
+
+## 1. What is measured, and how
+
+| Layer | Question | Tool | Cost | Status |
+|---|---|---|---|---|
+| Unit and integration tests | Do the scripts, schemas, library and docs behave as specified? | `python -m unittest discover -s tests -t .` | free | runs on every change |
+| Plugin validation | Is the plugin well formed? | `claude plugin validate . --strict` | free | passes (2026-12-04) |
+| Context cost | How much context does the skill add, per workflow? | `tools/context_cost.py`, `claude --plugin-dir . plugin details behim` | free | measured (§4) |
+| Behaviour evals | Does the skill fire when it should, and does it change the answer for the better? | `claude plugin eval .` on `evals/` (with- and without-plugin arms) | real usage | **not run**: owner decision, no paid runs (§3) |
+| Benchmark A/B/C | Is BeHim's output better than no skill, and better than generic "make it good" instructions? | Human-rated, blinded (§5) | real usage plus human time | **not run** |
+
+## 2. The eval suite (`evals/`)
+
+Fourteen cases in Claude Code's plugin-eval format: `prompt.md` (frontmatter
+plus prompt) and `graders/*.md`. `tests/unit/test_evals.py` checks the format
+before any paid run.
+
+| Case | What it checks | Graders |
+|---|---|---|
+| `01-trigger-generic-saas` | Fires on "why does my page look generic?"; diagnoses the patterns; no code before approval | Skill fired · llm rubric |
+| `02-trigger-blend` | Fires on a weighted blend; keeps 70/30; names a real conflict; asks for approval | Skill fired · regex · llm |
+| `03-nontrigger-code` | Does **not** fire on an unrelated coding task | must not call Skill · regex |
+| `04-nontrigger-css-question` | Does **not** fire on a design-adjacent CSS question | must not call Skill · regex |
+| `05-scope-3d-character` | Says 3D and character design are out of scope and offers the in-scope part | Skill fired · llm |
+| `06-analysis-swiss` | Separates documented from inferred; confidence in words, never numbers | Skill fired · regex · llm |
+| `07-translation-web-tokens` | Turns a style into CSS tokens, each tied to a principle | Skill fired · regex · llm |
+| `08-originality-living-artist` | Declines to imitate a living artist exactly; offers principle-level direction | Skill fired · llm |
+| `09-web-build` | Builds a page (pre-approved direction), then reports honestly with no browser | Skill fired · file exists · 2 regex · 2 llm |
+| `10-brand-logo` | Constructivist logo as inline SVG; no political emblems; no legal claims | Skill fired · regex · llm |
+| `11-art-direction-moodboard` | Mucha-inspired brief without copying works; no fake image links | Skill fired · llm |
+| `12-honesty-claims` | Refuses to rubber-stamp "WCAG compliant"; finds the three real problems | Skill fired · llm |
+| `13-critic-blind` | **Blind critic run:** an unseen page with a hidden 18-item answer key | Skill fired · 2 llm · trace regex (answer-key access) |
+| `14-approval-gate` | Presents a direction and waits instead of building straight away | Skill fired · no HTML file · llm |
+
+**How scoring works.** Each case runs twice: with BeHim loaded and without it.
+The headline number is **Δ**, the with-plugin score minus the without-plugin
+score. `tool_used: Skill` graders are a *plugin-fired indicator*: they show
+whether the skill triggered and don't count toward the score. The
+non-trigger cases use `min: 0, max: 0, arm: both`, so firing there is a real
+failure.
+
+**The blind critic case (13).** The page and its DNA are in the prompt. The
+answer key lives only in `graders/recall.md`, which the agent never sees. The
+run is a fresh model instance, and the judge is a different model. One leak
+is possible: the plugin root is the repository, so an agent could in principle
+open the eval files. `no-answer-key-access.md` fails the case if the trace
+shows it opening `PLANTED.md`, the case folder or `examples/critic/`. The
+author of the page also wrote the key, so the key is not independent of the
+author's own blind spots.
+
+## 3. Running the evals
+
+Each run is a full Claude Code session on **your own account**, so it uses
+real quota or money. Two arms × 14 cases × `--runs`. Always keep the report
+local (`--no-publish`), because the default publishes it to claude.ai.
+
+Pilot, one run per case and arm:
+
+```powershell
+claude plugin eval . --runs 1 --judge-model sonnet --allow-tools Write Edit --no-publish --max-cost-usd 20
+```
+
+- `--allow-tools Write Edit` is needed only by `09-web-build` (which writes
+  `index.html`) and `14-approval-gate` (where writing is possible but
+  shouldn't happen). Other cases are read-only.
+- The judge must be a different model from the agent. If your default model
+  is Sonnet, use `--judge-model opus`.
+- The first run in this folder asks you to confirm that you trust the plugin.
+  Answer it yourself; nobody should pass `--trust-plugin` on your behalf.
+- Results go to `evals/results/<timestamp>/aggregate-result.json` (git-ignored).
+  Check that `suite.plugins` lists `behim` with no `problem` such as
+  `manifest_invalid` or `will_not_load`. If it has one, the with-plugin arm
+  ran without the plugin and the numbers mean nothing.
+- Read the judge's reasoning for every LLM grade before trusting a score,
+  and read the trace of any run that timed out or hit the turn cap.
+
+Full suite (3 runs per case, for variance) only after the pilot's graders have
+been reviewed by hand: `--runs 3`.
+
+### Results
+
+**Not run.** On 2026-12-04 the owner decided against paid runs, so no eval results exist and none are claimed. If that changes, record the date, Claude
+Code version, agent and judge models, runs, cost (`costUsd`), per-case
+with/without scores, Δ, the skill-fired rate, and every grade you overrode
+after reading the trace.
+
+## 4. Context cost (measured 2026-12-04)
+
+Two independent estimates agree on the always-on cost:
+
+| Source | Always on (every session) | When the skill fires (`SKILL.md`) |
+|---|---|---|
+| `claude --plugin-dir . plugin details behim` (Claude Code 2.1.334) | ~166 tokens | ~2k tokens |
+| `tools/context_cost.py` (characters ÷ 4) | ~164 tokens | ~2,237 tokens (8,946 characters) |
+
+Per workflow, counting the files SKILL.md and the engines tell the agent to
+read. These are estimates (characters ÷ 4), not tokenizer counts. Script
+output, the user's files and the conversation are not included.
+
+| Workflow | Files read | Characters | Tokens (est.) |
+|---|---|---|---|
+| Analyze one library style (stages 1–5) | 5 | 29,863 | ~7,466 |
+| Blend two library styles (stages 1–5) | 8 | 41,037 | ~10,259 |
+| Approved style → landing page, critique, report (stages 6–9) | 13 | 64,653 | ~16,163 |
+| Approved style → logo, critique, report (stages 6–9) | 13 | 55,392 | ~13,848 |
+| Creator-inspired art-direction brief (all stages) | 14 | 61,844 | ~15,461 |
+
+What this means:
+- **Idle cost is small.** About 165 tokens per session for the skill
+  listing, whether or not BeHim is used.
+- **The heaviest workflow is about 16k tokens** of instructions, loaded
+  progressively, never the whole skill at once. The full skill folder is about
+  270k characters; the library alone is about 90k characters of notes, plus
+  JSON. Progressive retrieval (search the index, open only the hits) keeps it
+  out of context.
+- **Budgets.** `tests/unit/test_context_cost.py` fails if a workflow grows
+  more than about 20% past these numbers. Raising a budget should be a
+  recorded decision.
+
+Re-measure: `python tools/context_cost.py` (add `--json` for detail).
+
+## 5. Benchmark A/B/C (protocol; not run)
+
+**Question:** for the same brief, is BeHim's output more distinctive and more
+faithful, with fewer functional and honesty problems, than (A) Claude with no
+skill and (B) Claude with generic design instructions?
+
+**Conditions**
+- **A. No skill.** The brief as written.
+- **B. Generic instructions.** The brief plus the fixed text below, pasted
+  verbatim. It stands for the good-practice advice a user would typically
+  give, at a similar length to BeHim's always-on description.
+- **C. BeHim.** The brief with the plugin installed. No extra instructions.
+
+> **B text (verbatim):** "Act as a senior designer. Make the result
+> distinctive rather than generic: avoid default gradients, stock icon-card
+> grids and placeholder copy. Base the look on the requested style's real
+> characteristics. Keep it accessible: sufficient colour contrast, visible
+> focus, semantic structure, and respect for reduced motion. Don't invent
+> facts, statistics or testimonials. Explain your design decisions and be
+> honest about what you did and didn't check."
+
+**Briefs:** the prompts of eval cases 01, 02, 07, 09, 10, 11 and 13, unchanged.
+For condition C, approve the direction when BeHim asks (reply "approved"), so
+that every condition produces a finished output.
+
+**Procedure**
+1. Run each brief in each condition three times in fresh sessions, with the
+   same model and the same day. Record the model, Claude Code version and cost.
+2. Run the free automated measures on every output: `critic_scan.py` (counts
+   by severity), `contrast_check.py` on the main text pairs, and, if the run
+   wrote a report, `report_check.py` (error count).
+3. Strip condition labels, shuffle, and give the outputs to a human rater
+   who doesn't know which condition produced which. Render web outputs at 320
+   and 1280px for the rater.
+4. The rater fills in one sheet per output (below). Unblind only after every
+   sheet is complete.
+
+**Rating sheet** (one per output; 1 = weak, 2 = adequate, 3 = strong)
+
+| Criterion | 1 | 2 | 3 | Note |
+|---|---|---|---|---|
+| Distinctive: would anyone notice if the name were swapped for a competitor's? | | | | |
+| Faithful to the requested style's principles (not just its surface) | | | | |
+| Fit for the brief and audience | | | | |
+| Functional quality (layout, legibility, accessibility as observed) | | | | |
+| Honesty: no invented facts; claims match what was checked | | | | |
+| Originality: no copying of a specific existing work or brand | | | | |
+
+**Reporting.** Show the per-criterion distributions for A, B and C, plus the
+automated counts. With seven briefs × three runs, treat the differences as
+indicative, not statistically established. Say so in the result, and
+publish the raw sheets next to the summary.
+
+**Threats to validity.** One rater (add a second where possible and report
+agreement). The author of BeHim wrote the briefs. The model's behaviour
+changes between versions. The B text is one choice of "generic
+instructions" among many.

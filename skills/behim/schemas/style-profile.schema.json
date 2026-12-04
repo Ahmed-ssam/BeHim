@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:behim:schema:style-profile:1",
+  "title": "BeHim Library Style Profile",
+  "description": "Library metadata wrapping a Style DNA. The 'dna' member is validated separately against style-dna.schema.json by validate_library.py / validate_dna.py (cross-file $ref is intentionally avoided so the stdlib validator stays small). Research prose lives in the sibling <id>.md file.",
+  "type": "object",
+  "required": ["schema_version", "id", "name", "kind", "summary", "tags", "mediums", "relations", "review", "dna"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "string", "pattern": "^1\\.[0-9]+\\.[0-9]+$" },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "maxLength": 64 },
+    "name": { "type": "string", "minLength": 2, "maxLength": 120 },
+    "aliases": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "kind": { "enum": ["movement", "graphic_movement", "digital_style", "creator", "technique", "custom"] },
+    "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "era": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "start": { "type": "integer", "minimum": -3000, "maximum": 2100 },
+        "end": { "type": ["integer", "null"], "minimum": -3000, "maximum": 2100 },
+        "approximate": { "type": "boolean" },
+        "label": { "type": "string" }
+      }
+    },
+    "regions": { "type": "array", "items": { "type": "string" } },
+    "summary": { "type": "string", "minLength": 20, "maxLength": 280 },
+    "tags": { "type": "array", "minItems": 2, "maxItems": 24, "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" } },
+    "mediums": {
+      "type": "object",
+      "required": ["web", "brand", "graphic", "print", "illustration"],
+      "additionalProperties": false,
+      "properties": {
+        "web": { "$ref": "#/$defs/suitability" },
+        "brand": { "$ref": "#/$defs/suitability" },
+        "graphic": { "$ref": "#/$defs/suitability" },
+        "print": { "$ref": "#/$defs/suitability" },
+        "illustration": { "$ref": "#/$defs/suitability" }
+      }
+    },
+    "relations": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "influenced_by": { "$ref": "#/$defs/id_list" },
+        "influenced": { "$ref": "#/$defs/id_list" },
+        "related": { "$ref": "#/$defs/id_list" },
+        "uses_technique": { "$ref": "#/$defs/id_list" },
+        "contrasts_with": { "$ref": "#/$defs/id_list" },
+        "member_of": { "$ref": "#/$defs/id_list" }
+      }
+    },
+    "creator": {
+      "description": "Only for kind=creator.",
+      "type": "object",
+      "required": ["living"],
+      "additionalProperties": false,
+      "properties": {
+        "living": { "type": "boolean" },
+        "born": { "type": "integer" },
+        "died": { "type": ["integer", "null"] },
+        "disciplines": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "review": {
+      "type": "object",
+      "required": ["status"],
+      "additionalProperties": false,
+      "properties": {
+        "status": { "enum": ["draft", "reviewed", "published"] },
+        "reviewed_on": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "notes": { "type": "string" }
+      }
+    },
+    "dna": { "type": "object" }
+  },
+  "$defs": {
+    "suitability": { "enum": ["strong", "good", "limited", "poor"] },
+    "id_list": { "type": "array", "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" } }
+  }
+}

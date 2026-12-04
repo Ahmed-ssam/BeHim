@@ -1,0 +1,17 @@
+{
+  "name": "behim",
+  "owner": {
+    "name": "Ahmed Elmasry Essam"
+  },
+  "metadata": {
+    "description": "Marketplace for the BeHim! Universal Style Intelligence Engine plugin."
+  },
+  "plugins": [
+    {
+      "name": "behim",
+      "source": "./",
+      "description": "Style analysis, Style DNA, controlled blending and original design work for web, brand and art direction.",
+      "version": "0.1.0-dev"
+    }
+  ]
+}

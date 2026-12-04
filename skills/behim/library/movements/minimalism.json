@@ -1,0 +1,237 @@
+{
+  "schema_version": "1.0.0",
+  "id": "minimalism",
+  "name": "Minimalism",
+  "aliases": [],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1959,
+    "end": 1979,
+    "approximate": true,
+    "label": "late 1950s (Tate) / early 1960s (Wikipedia); flourished 1960s-70s"
+  },
+  "summary": "US art movement (late 1950s-1970s) reducing work to simple geometric forms and industrial materials, removing expressive gesture.",
+  "tags": [
+    "minimal",
+    "geometric",
+    "reduction",
+    "industrial-materials",
+    "white-space",
+    "1960s"
+  ],
+  "mediums": {
+    "web": "strong",
+    "brand": "strong",
+    "graphic": "good",
+    "print": "good",
+    "illustration": "limited"
+  },
+  "relations": {
+    "influenced_by": [
+      "constructivism",
+      "bauhaus",
+      "de-stijl"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "minimalism",
+    "name": "Minimalism",
+    "version": "1.0.0",
+    "summary": "US art movement (late 1950s-1970s) reducing work to simple geometric forms and industrial materials, removing expressive gesture.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "harmony": {
+          "value": [
+            "achromatic",
+            "neutral_plus_accent"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "low",
+            "source": "ref-wikipedia",
+            "note": "neutral colours and white elements in minimalist design; sculpture raw or solid colour"
+          }
+        },
+        "saturation": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "value_key": {
+          "value": "high_key",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "composition": {
+        "density": {
+          "value": "very_low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        },
+        "negative_space": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "large spaces in minimalist design"
+          }
+        },
+        "hierarchy": {
+          "value": "flat",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "geometric",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate"
+          }
+        },
+        "primitives": {
+          "value": [
+            "square",
+            "rectangle"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate"
+          }
+        },
+        "complexity": {
+          "value": "very_low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "flat_clean",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "industrial materials left raw or in solid colour"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Reduce form to essential geometric shapes based on the square and rectangle",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "The medium and form are the reality; nothing is represented",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Remove expressive gesture and subjectivity",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Industrial materials, left raw or in solid colour",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "ornament",
+      "expressive brushwork",
+      "visual noise",
+      "'minimal' as an empty template with nothing to say"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Form and aims documented; the design-related claims come from Wikipedia's general Minimalism article."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Minimalism | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/m/minimalism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Minimalism - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Minimalism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced",
+        "notes": "general article; the visual-arts sub-article was not read"
+      }
+    ]
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "schema_version": "1.0.0",
+  "id": "neobrutalism",
+  "name": "Neobrutalism",
+  "aliases": [
+    "Neubrutalism",
+    "Neo-brutalism"
+  ],
+  "kind": "digital_style",
+  "version": "1.0.0",
+  "era": {
+    "label": "early-2020s web trend (LogRocket 2023; NN/g 2025)"
+  },
+  "summary": "Colourful, orderly evolution of web brutalism: thick black borders, hard unblurred offset shadows, bold high-contrast colour, loud display type and 90s retro touches.",
+  "tags": [
+    "web",
+    "ui",
+    "bold-colors",
+    "thick-borders",
+    "offset-shadow",
+    "retro",
+    "asymmetry"
+  ],
+  "mediums": {
+    "web": "strong",
+    "brand": "good",
+    "graphic": "good",
+    "print": "limited",
+    "illustration": "limited"
+  },
+  "relations": {
+    "influenced_by": [
+      "brutalist-web-design"
+    ],
+    "contrasts_with": [
+      "flat-design"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04",
+    "notes": "Promoted 2026-12-04: NN/g plus LogRocket and HubSpot, all read in full. All three are design/industry blogs; no encyclopedic source exists yet. Sources disagree on how many colours to use."
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "neobrutalism",
+    "name": "Neobrutalism",
+    "version": "1.0.0",
+    "summary": "Colourful, orderly evolution of web brutalism: thick black borders, hard unblurred offset shadows, bold high-contrast colour, loud display type and 90s retro touches.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-nngroup",
+        "ref-logrocket",
+        "ref-hubspot"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "saturation": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-nngroup",
+            "note": "NN/g: bold primary colours; LogRocket: bright palettes"
+          }
+        },
+        "contrast": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-nngroup",
+            "note": "also LogRocket ('often high contrast') and HubSpot ('sharp contrasts')"
+          }
+        }
+      },
+      "composition": {
+        "negative_space": {
+          "value": "high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-nngroup",
+            "note": "NN/g: generous whitespace and 24-32px padding; not stated by the other two sources"
+          }
+        },
+        "structure": {
+          "value": [
+            "modular_grid"
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-nngroup",
+            "note": "NN/g: blocky layouts; LogRocket: grids and dividers left visible"
+          }
+        },
+        "balance": {
+          "value": "asymmetrical",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-logrocket",
+            "note": "LogRocket and HubSpot both cite asymmetric layouts; NN/g calls layouts orderly"
+          }
+        }
+      },
+      "geometry": {
+        "angularity": {
+          "value": "high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-nngroup"
+          }
+        },
+        "curvature": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "dominant_form": {
+          "value": "geometric",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-hubspot",
+            "note": "HubSpot: prioritises geometric shapes"
+          }
+        }
+      },
+      "typography": {
+        "applicable": true,
+        "weight": {
+          "value": "heavy",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-nngroup",
+            "note": "NN/g: bold, quirky; HubSpot: showy experimental display fonts; LogRocket: bold, enlarged headings"
+          }
+        },
+        "classification": {
+          "value": [
+            "display",
+            "sans_serif",
+            "monospace"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-logrocket",
+            "note": "LogRocket: sans serif still preferred; NN/g: monospace as a retro touch"
+          }
+        },
+        "expressiveness": {
+          "value": "high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-hubspot",
+            "note": "typography treated as a design element in its own right"
+          }
+        },
+        "scale_contrast": {
+          "value": "high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-logrocket",
+            "note": "headings enlarged and used decoratively"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "flat_clean",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-nngroup",
+            "note": "NN/g: no gradients. LogRocket notes some sites add noisy, low-res textures, so this is the common case, not a rule"
+          }
+        }
+      },
+      "lighting": {
+        "applicable": true,
+        "shadow": {
+          "value": "flat_cast",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-logrocket",
+            "note": "LogRocket: never blurred, usually black, offset diagonally down; NN/g: solid offset shadows"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Thick dark borders and hard, unblurred offset shadows instead of soft shadows or gradients",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-logrocket"
+        }
+      },
+      {
+        "statement": "A small set of bold, high-contrast colours; every text pair still meets contrast standards",
+        "category": "color",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      },
+      {
+        "statement": "Loud display type does visual work; body copy stays in a neutral, readable face",
+        "category": "typography",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      },
+      {
+        "statement": "Raw, exposed structure: borders, dividers and controls are shown rather than polished away",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-logrocket"
+        }
+      },
+      {
+        "statement": "Interactive elements stay recognisable, with clear state changes",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      }
+    ],
+    "avoid": [
+      "low-contrast colour pairs such as yellow on cyan",
+      "decorative or condensed fonts for paragraphs",
+      "cluttered, overwhelming layouts that break reading order",
+      "subtle low-contrast shadows or gradients that hide boundaries",
+      "cloning a known neobrutalist brand site"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Three industry sources agree on borders, hard shadows, contrast and bold type; colour count and the use of texture differ between them, and no scholarly source exists."
+    },
+    "references": [
+      {
+        "id": "ref-nngroup",
+        "type": "web_page",
+        "title": "Neobrutalism: Definition and Best Practices - NN/g (Hayat Sheikh, 2025)",
+        "url": "https://www.nngroup.com/articles/neobrutalism/",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated"
+      },
+      {
+        "id": "ref-logrocket",
+        "type": "web_page",
+        "title": "Neubrutalism in web design - LogRocket Blog (Eric Chung, 2023)",
+        "url": "https://blog.logrocket.com/ux-design/neubrutalism-web-design/",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated"
+      },
+      {
+        "id": "ref-hubspot",
+        "type": "web_page",
+        "title": "Neo Brutalism: Your Guide to the Design Trend - HubSpot Blog (Madison Zoey Vettorino, updated 2025)",
+        "url": "https://blog.hubspot.com/website/neo-brutalism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated"
+      }
+    ]
+  }
+}

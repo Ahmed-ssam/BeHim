@@ -1,0 +1,241 @@
+{
+  "schema_version": "1.0.0",
+  "id": "william-morris",
+  "name": "William Morris",
+  "aliases": [],
+  "kind": "creator",
+  "version": "1.0.0",
+  "era": {
+    "start": 1859,
+    "end": 1896,
+    "approximate": true,
+    "label": "active c.1859 (Red House) - 1896"
+  },
+  "summary": "English designer (1834-1896) of nature-based repeat patterns for wallpaper and textiles; champion of handmade craft and the Arts and Crafts movement.",
+  "tags": [
+    "pattern",
+    "nature",
+    "handmade",
+    "arts-and-crafts",
+    "textiles",
+    "victorian"
+  ],
+  "mediums": {
+    "web": "limited",
+    "brand": "good",
+    "graphic": "good",
+    "print": "strong",
+    "illustration": "strong"
+  },
+  "relations": {
+    "influenced": [
+      "art-nouveau",
+      "bauhaus"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "william-morris",
+    "name": "William Morris",
+    "version": "1.0.0",
+    "summary": "English designer (1834-1896) of nature-based repeat patterns for wallpaper and textiles; champion of handmade craft and the Arts and Crafts movement.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-vam",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "composition": {
+        "balance": {
+          "value": "all_over",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high",
+            "note": "repeat patterns for wallpaper and textiles"
+          }
+        },
+        "density": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "negative_space": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "organic",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-vam",
+            "note": "patterns inspired by gardens and hedgerows"
+          }
+        },
+        "repetition": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        },
+        "complexity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "primitives": {
+          "value": [
+            "arc",
+            "spiral"
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "note": "BeHim reading of foliage scrolls"
+          }
+        }
+      },
+      "texture": {
+        "craft": {
+          "value": "handcrafted",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-vam"
+          }
+        },
+        "surface": {
+          "value": "patterned",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-vam"
+          }
+        },
+        "intensity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Pattern grows from observed plants of gardens and hedgerows",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-vam"
+        }
+      },
+      {
+        "statement": "Handmade craft is valued over industrial production",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-vam"
+        }
+      },
+      {
+        "statement": "Everyday objects should be both useful and beautiful",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-vam"
+        }
+      },
+      {
+        "statement": "No hierarchy between media: crafts stand equal to fine art",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "reproducing specific Morris patterns (e.g. named wallpapers and chintzes)",
+      "machine-perfect sterile repeats",
+      "Victorian clutter pastiche"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "draw new plants from the project's own region or product; design a new repeat structure"
+      ]
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Aims and sources of motifs documented by the V&A; pattern structure is BeHim interpretation; dye and typography details were only in the summarised part of Wikipedia."
+    },
+    "references": [
+      {
+        "id": "ref-vam",
+        "type": "web_page",
+        "title": "Introducing William Morris | V&A",
+        "url": "https://www.vam.ac.uk/articles/introducing-william-morris",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Victoria and Albert Museum article"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "William Morris - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/William_Morris",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  },
+  "creator": {
+    "living": false,
+    "born": 1834,
+    "died": 1896,
+    "disciplines": [
+      "textile design",
+      "wallpaper design",
+      "book design",
+      "writing"
+    ]
+  }
+}

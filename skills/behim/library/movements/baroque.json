@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.0.0",
+  "id": "baroque",
+  "name": "Baroque",
+  "aliases": [],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1600,
+    "end": 1750,
+    "approximate": true,
+    "label": "c.1600-1750 (painting from c.1590); height in Rome c.1630-1680 per Tate"
+  },
+  "summary": "European style (c.1600-1750) of drama, movement and grandeur: intense light-dark contrast, rich deep colour and the climactic moment.",
+  "tags": [
+    "dramatic",
+    "chiaroscuro",
+    "movement",
+    "grandeur",
+    "ornament",
+    "17th-century"
+  ],
+  "mediums": {
+    "web": "limited",
+    "brand": "limited",
+    "graphic": "good",
+    "print": "good",
+    "illustration": "strong"
+  },
+  "relations": {
+    "uses_technique": [
+      "chiaroscuro"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04",
+    "notes": "Promoted from draft on 2026-12-04 after adding Tate as an independent source."
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "baroque",
+    "name": "Baroque",
+    "version": "1.0.0",
+    "summary": "European style (c.1600-1750) of drama, movement and grandeur: intense light-dark contrast, rich deep colour and the climactic moment.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia-painting",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "saturation": {
+          "value": "high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia-painting",
+            "note": "rich, deep colour"
+          }
+        },
+        "value_key": {
+          "value": "low_key",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "contrast": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia-painting",
+            "note": "intense light and dark shadows"
+          }
+        }
+      },
+      "composition": {
+        "balance": {
+          "value": "dynamic_diagonal",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "movement and contrast documented"
+          }
+        },
+        "density": {
+          "value": "high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "exuberant detail"
+          }
+        },
+        "depth": {
+          "value": "deep_perspective",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "quadratura ceilings designed for the viewer's perspective"
+          }
+        },
+        "focal_points": {
+          "value": "few",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "geometry": {
+        "curvature": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-wikipedia",
+            "note": "domes, twisted columns"
+          }
+        },
+        "complexity": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "painterly",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "lighting": {
+        "applicable": true,
+        "direction": {
+          "value": "chiaroscuro",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia-painting"
+          }
+        },
+        "quality": {
+          "value": "hard",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "shadow": {
+          "value": "deep_dramatic",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "tonal_range": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Drama through intense contrast of light and dark",
+        "category": "lighting",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia-painting"
+        }
+      },
+      {
+        "statement": "Show the climactic moment of action, full of movement",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia-painting"
+        }
+      },
+      {
+        "statement": "Bold realism gives the impression of witnessing an actual event",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Grandeur, exuberant detail and surprise evoke awe and emotion",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Space is extended illusionistically toward the viewer",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "medium",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "flat even lighting",
+      "static frontal calm",
+      "copying specific Caravaggio or Rubens compositions"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Tate confirms dynamism, realism and emotional appeal; detail on colour and ornament rests on Wikipedia."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Baroque | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/b/baroque",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia-painting",
+        "type": "web_page",
+        "title": "Baroque painting - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Baroque_painting",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced",
+        "notes": "page carries a 'needs more citations' banner"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Baroque - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Baroque",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0.0",
+  "id": "memphis-design",
+  "name": "Memphis Design",
+  "aliases": [
+    "Memphis Group",
+    "Memphis Milano"
+  ],
+  "kind": "graphic_movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1980,
+    "end": 1987,
+    "approximate": false,
+    "label": "founded December 1980, disbanded 1987"
+  },
+  "summary": "Milan design group (1980-1987): clashing bright colour, bold pattern, geometric shapes and haphazard asymmetry against modernist restraint.",
+  "tags": [
+    "postmodern",
+    "bright-colors",
+    "pattern",
+    "playful",
+    "geometric",
+    "1980s"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "good"
+  },
+  "relations": {
+    "influenced_by": [
+      "art-deco"
+    ],
+    "contrasts_with": [
+      "swiss-international-style",
+      "bauhaus"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-03"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "memphis-design",
+    "name": "Memphis Design",
+    "version": "1.0.0",
+    "summary": "Milan design group (1980-1987): clashing bright colour, bold pattern, geometric shapes and haphazard asymmetry against modernist restraint.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-wikipedia",
+        "ref-designmuseum"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "saturation": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-designmuseum"
+          }
+        },
+        "harmony": {
+          "value": [
+            "polychromatic"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-designmuseum",
+            "note": "clashing colours"
+          }
+        },
+        "contrast": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "distribution": {
+          "value": "blocked_flat",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "composition": {
+        "balance": {
+          "value": "asymmetrical",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia"
+          }
+        },
+        "alignment": {
+          "value": "free",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-designmuseum",
+            "note": "haphazard arrangements"
+          }
+        },
+        "density": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "geometric",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-designmuseum"
+          }
+        },
+        "primitives": {
+          "value": [
+            "triangle"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "equilateral triangles in the Carlton room divider"
+          }
+        },
+        "complexity": {
+          "value": "moderate",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "patterned",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-designmuseum",
+            "note": "bold patterns; plastic laminate and terrazzo"
+          }
+        },
+        "intensity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Clashing bright colour and bold pattern as joyful provocation",
+        "category": "color",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-designmuseum"
+        }
+      },
+      {
+        "statement": "Asymmetry and haphazard arrangement push back against modernist order",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Cheap materials such as laminate and terrazzo are used with decorative intent",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Playful, sometimes arbitrary allusion to earlier or exotic styles",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "tasteful muted restraint",
+      "generic 'Corporate Memphis' flat-people illustration",
+      "copying specific Sottsass pieces such as the Carlton divider",
+      "pattern added without a structural idea"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Visual character consistently documented by both sources; specific shape vocabulary is partly BeHim interpretation."
+    },
+    "references": [
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Memphis Group - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Memphis_Group",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      },
+      {
+        "id": "ref-designmuseum",
+        "type": "web_page",
+        "title": "Memphis Group: awful or awesome? - Design Museum",
+        "url": "https://designmuseum.org/discover-design/all-stories/memphis-group-awful-or-awesome",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "no author or date shown"
+      }
+    ]
+  }
+}

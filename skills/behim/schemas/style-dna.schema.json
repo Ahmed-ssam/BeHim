@@ -1,0 +1,1443 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:behim:schema:style-dna:1",
+  "title": "BeHim Style DNA",
+  "description": "Structured, evidence-carrying description of a visual language. Vocabularies are closed so blending, comparison and search are deterministic; free text goes in 'notes'. Schema version 1.x.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "source",
+    "visual_language",
+    "principles",
+    "originality",
+    "confidence"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^1\\.[0-9]+\\.[0-9]+$"
+    },
+    "id": {
+      "$ref": "#/$defs/slug"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 120
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "summary": {
+      "type": "string",
+      "maxLength": 400
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "type"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "curated",
+            "user_references",
+            "custom",
+            "blend",
+            "description"
+          ]
+        },
+        "reference_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ref_id"
+          },
+          "uniqueItems": true
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "visual_language": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "color": {
+          "$ref": "#/$defs/color"
+        },
+        "composition": {
+          "$ref": "#/$defs/composition"
+        },
+        "geometry": {
+          "$ref": "#/$defs/geometry"
+        },
+        "typography": {
+          "$ref": "#/$defs/typography"
+        },
+        "texture": {
+          "$ref": "#/$defs/texture"
+        },
+        "lighting": {
+          "$ref": "#/$defs/lighting"
+        },
+        "motion": {
+          "$ref": "#/$defs/motion"
+        }
+      }
+    },
+    "principles": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": {
+        "$ref": "#/$defs/principle"
+      }
+    },
+    "avoid": {
+      "description": "Anti-patterns: things that would break this language or make it generic.",
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 3,
+        "maxLength": 200
+      }
+    },
+    "originality": {
+      "type": "object",
+      "required": [
+        "mode"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "mode": {
+          "enum": [
+            "transformative",
+            "principle_only",
+            "homage_with_distance"
+          ]
+        },
+        "constraints": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 3
+          }
+        }
+      }
+    },
+    "confidence": {
+      "type": "object",
+      "required": [
+        "overall"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "overall": {
+          "$ref": "#/$defs/confidence_level"
+        },
+        "rationale": {
+          "type": "string"
+        }
+      }
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reference"
+      }
+    },
+    "blend": {
+      "$ref": "#/$defs/blend"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 64
+    },
+    "ref_id": {
+      "type": "string",
+      "pattern": "^ref-[a-z0-9-]+$"
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "confidence_level": {
+      "enum": [
+        "high",
+        "medium",
+        "low",
+        "unknown"
+      ]
+    },
+    "level5": {
+      "enum": [
+        "very_low",
+        "low",
+        "moderate",
+        "high",
+        "very_high"
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "kind",
+        "confidence"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "kind": {
+          "enum": [
+            "observation",
+            "inference",
+            "documented"
+          ]
+        },
+        "method": {
+          "enum": [
+            "documented_source",
+            "visual_observation",
+            "palette_extraction",
+            "measurement",
+            "expert_inference",
+            "user_stated"
+          ]
+        },
+        "confidence": {
+          "$ref": "#/$defs/confidence_level"
+        },
+        "source": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "trait_level5": {
+      "type": "object",
+      "required": [
+        "value"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "value": {
+          "$ref": "#/$defs/level5"
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "swatch": {
+      "type": "object",
+      "required": [
+        "hex",
+        "role"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "hex": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "role": {
+          "enum": [
+            "dominant",
+            "secondary",
+            "accent",
+            "neutral",
+            "background",
+            "text"
+          ]
+        },
+        "name": {
+          "type": "string"
+        },
+        "share": {
+          "description": "Measured area share 0..1. Only set when produced by a script.",
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "color": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "temperature": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "cool",
+                "neutral",
+                "warm",
+                "mixed"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "saturation": {
+          "$ref": "#/$defs/trait_level5"
+        },
+        "contrast": {
+          "$ref": "#/$defs/trait_level5"
+        },
+        "value_key": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "low_key",
+                "mid_key",
+                "high_key",
+                "full_range"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "harmony": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "monochromatic",
+                  "analogous",
+                  "complementary",
+                  "split_complementary",
+                  "triadic",
+                  "tetradic",
+                  "achromatic",
+                  "neutral_plus_accent",
+                  "polychromatic"
+                ]
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "distribution": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "dominant_field",
+                "balanced",
+                "accent_spotting",
+                "blocked_flat",
+                "gradient_continuous",
+                "scattered"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "palette": {
+          "type": "object",
+          "required": [
+            "swatches"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "swatches": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 16,
+              "items": {
+                "$ref": "#/$defs/swatch"
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "composition": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "balance": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "symmetrical",
+                "asymmetrical",
+                "radial",
+                "dynamic_diagonal",
+                "all_over"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "density": {
+          "$ref": "#/$defs/trait_level5"
+        },
+        "negative_space": {
+          "$ref": "#/$defs/trait_level5"
+        },
+        "hierarchy": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "flat",
+                "clear_single_focus",
+                "layered",
+                "multi_focal",
+                "typographic"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "structure": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "modular_grid",
+                  "column_grid",
+                  "golden_section",
+                  "rule_of_thirds",
+                  "central_axis",
+                  "diagonal",
+                  "free_form",
+                  "overlapping_layers",
+                  "framed_panels"
+                ]
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "rhythm": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "regular",
+                "alternating",
+                "progressive",
+                "flowing",
+                "syncopated",
+                "static"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "alignment": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "strict_grid",
+                "flush_left",
+                "centered",
+                "mixed",
+                "free"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "depth": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "flat",
+                "shallow",
+                "deep_perspective",
+                "layered_collage"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "focal_points": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "single",
+                "few",
+                "many",
+                "none"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "geometry": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "dominant_form": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "geometric",
+                "organic",
+                "mixed"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "angularity": {
+          "$ref": "#/$defs/trait_level5"
+        },
+        "curvature": {
+          "$ref": "#/$defs/trait_level5"
+        },
+        "complexity": {
+          "$ref": "#/$defs/trait_level5"
+        },
+        "repetition": {
+          "$ref": "#/$defs/trait_level5"
+        },
+        "primitives": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "circle",
+                  "square",
+                  "rectangle",
+                  "triangle",
+                  "line",
+                  "arc",
+                  "whiplash_curve",
+                  "spiral",
+                  "zigzag",
+                  "blob",
+                  "grid",
+                  "fragmented_facet"
+                ]
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "proportion_system": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "golden_ratio",
+                "root_rectangles",
+                "modular_scale",
+                "grid_units",
+                "classical_canon",
+                "intuitive",
+                "not_applicable"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "typography": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "applicable": {
+          "type": "boolean"
+        },
+        "classification": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "serif",
+                  "sans_serif",
+                  "slab",
+                  "grotesque",
+                  "geometric_sans",
+                  "humanist",
+                  "didone",
+                  "blackletter",
+                  "script",
+                  "display",
+                  "monospace",
+                  "hand_lettered",
+                  "decorative"
+                ]
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "stroke_contrast": {
+          "$ref": "#/$defs/trait_level5"
+        },
+        "weight": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "light",
+                "regular",
+                "bold",
+                "heavy",
+                "mixed_extreme"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "case_usage": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "sentence",
+                "all_caps",
+                "lowercase",
+                "mixed"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "tracking": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "tight",
+                "normal",
+                "loose",
+                "very_loose",
+                "varied"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "scale_contrast": {
+          "$ref": "#/$defs/trait_level5"
+        },
+        "expressiveness": {
+          "$ref": "#/$defs/trait_level5"
+        },
+        "text_density": {
+          "$ref": "#/$defs/trait_level5"
+        },
+        "alignment": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "flush_left",
+                "centered",
+                "justified",
+                "flush_right",
+                "free_form"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "orientation": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "horizontal",
+                "rotated",
+                "vertical",
+                "on_path",
+                "mixed"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "texture": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "surface": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "flat_clean",
+                "painterly",
+                "grainy",
+                "paper_print",
+                "photographic",
+                "patterned",
+                "metallic_lustrous",
+                "glossy_digital",
+                "rough_material"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "intensity": {
+          "$ref": "#/$defs/trait_level5"
+        },
+        "craft": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "handcrafted",
+                "mechanical_print",
+                "digital",
+                "mixed"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "grain": {
+          "$ref": "#/$defs/trait_level5"
+        }
+      }
+    },
+    "lighting": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "applicable": {
+          "type": "boolean"
+        },
+        "direction": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "frontal",
+                "side",
+                "top",
+                "back",
+                "diffuse",
+                "chiaroscuro",
+                "none_flat"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "quality": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "hard",
+                "soft",
+                "mixed",
+                "none"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "shadow": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "none",
+                "flat_cast",
+                "soft_modeled",
+                "deep_dramatic"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "tonal_range": {
+          "$ref": "#/$defs/trait_level5"
+        },
+        "highlight": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "none",
+                "sparse_points",
+                "broad",
+                "glowing"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "motion": {
+      "description": "Website motion only. General motion graphics are out of scope.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "applicable": {
+          "type": "boolean"
+        },
+        "character": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "still",
+                "restrained",
+                "precise_mechanical",
+                "fluid_organic",
+                "playful_elastic",
+                "dramatic_cinematic",
+                "abrupt_glitch"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "density": {
+          "$ref": "#/$defs/trait_level5"
+        },
+        "duration_ms": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "object",
+              "required": [
+                "min",
+                "max"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "min": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5000
+                },
+                "max": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 5000
+                }
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "easing": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "linear",
+                  "ease_out",
+                  "ease_in_out",
+                  "spring",
+                  "steps",
+                  "custom_cubic"
+                ]
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "triggers": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "hover",
+                  "focus",
+                  "scroll",
+                  "load",
+                  "click",
+                  "route_change"
+                ]
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "transition_style": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "fade",
+                  "slide",
+                  "scale",
+                  "clip_reveal",
+                  "morph",
+                  "stagger",
+                  "none"
+                ]
+              }
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "scroll_behavior": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "none",
+                "reveal_on_enter",
+                "scroll_linked",
+                "pinned_sections",
+                "parallax_subtle"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        },
+        "reduced_motion": {
+          "type": "object",
+          "required": [
+            "value"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "enum": [
+                "remove",
+                "reduce_to_fade",
+                "static_equivalent"
+              ]
+            },
+            "evidence": {
+              "$ref": "#/$defs/evidence"
+            },
+            "notes": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "principle": {
+      "type": "object",
+      "required": [
+        "statement",
+        "category"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "statement": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 240
+        },
+        "category": {
+          "enum": [
+            "color",
+            "composition",
+            "geometry",
+            "typography",
+            "texture",
+            "lighting",
+            "motion",
+            "concept"
+          ]
+        },
+        "tier": {
+          "enum": [
+            "dominant",
+            "secondary",
+            "supporting"
+          ]
+        },
+        "from": {
+          "description": "Source style id, set by blending.",
+          "type": "string"
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      }
+    },
+    "reference": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "provenance",
+        "permission"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/ref_id"
+        },
+        "type": {
+          "enum": [
+            "web_page",
+            "book",
+            "article",
+            "museum_record",
+            "image_file",
+            "screenshot",
+            "user_description",
+            "moodboard"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "creator": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "path": {
+          "description": "Local path for user files. Never committed for private references.",
+          "type": "string"
+        },
+        "accessed": {
+          "$ref": "#/$defs/date"
+        },
+        "license": {
+          "type": "string"
+        },
+        "permission": {
+          "enum": [
+            "public_domain",
+            "open_license",
+            "user_owned",
+            "user_provided_unknown",
+            "analysis_only",
+            "unknown"
+          ]
+        },
+        "provenance": {
+          "enum": [
+            "curated",
+            "user_provided"
+          ]
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "blend": {
+      "type": "object",
+      "required": [
+        "sources",
+        "decisions"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "sources": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "weight"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "weight": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            }
+          }
+        },
+        "decisions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "trait",
+              "action"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "trait": {
+                "type": "string"
+              },
+              "action": {
+                "enum": [
+                  "shared",
+                  "weighted_mean",
+                  "weighted_vote",
+                  "union",
+                  "conflict_resolved",
+                  "constraint_override",
+                  "single_source"
+                ]
+              },
+              "result": {},
+              "rejected": {},
+              "explanation": {
+                "type": "string"
+              },
+              "review": {
+                "type": "string",
+                "description": "Set by blend_styles.py when the mechanical result may be incoherent; resolve it (and say how in 'explanation' or the DNA notes) before the approval gate."
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

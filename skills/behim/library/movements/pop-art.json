@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0.0",
+  "id": "pop-art",
+  "name": "Pop Art",
+  "aliases": [],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1955,
+    "end": 1970,
+    "approximate": true,
+    "label": "mid-1950s Britain, late 1950s USA, peak 1960s"
+  },
+  "summary": "British and American movement (mid-1950s-1960s) using mass-culture imagery, hard edges, bold colour and mechanical reproduction with irony.",
+  "tags": [
+    "mass-culture",
+    "bold-colors",
+    "hard-edge",
+    "halftone",
+    "irony",
+    "1960s"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "strong"
+  },
+  "relations": {},
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "pop-art",
+    "name": "Pop Art",
+    "version": "1.0.0",
+    "summary": "British and American movement (mid-1950s-1960s) using mass-culture imagery, hard edges, bold colour and mechanical reproduction with irony.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "saturation": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "bold colour (Lichtenstein)"
+          }
+        },
+        "contrast": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "distribution": {
+          "value": "blocked_flat",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "composition": {
+        "hierarchy": {
+          "value": "clear_single_focus",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        },
+        "repetition": {
+          "value": "high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "serialised silkscreen images (Warhol)"
+          }
+        },
+        "angularity": {
+          "value": "moderate",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-tate",
+            "note": "hard edges and distinct forms"
+          }
+        }
+      },
+      "texture": {
+        "craft": {
+          "value": "mechanical_print",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "mechanical reproduction; silkscreen"
+          }
+        },
+        "surface": {
+          "value": "patterned",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "Ben-Day dots"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Imagery comes from mass culture: advertising, packaging, comics, film, pop music",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Hard edges, thick outlines and bold flat colour",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Mechanical reproduction and seriality",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Irony that blurs high and low culture",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "using real trademarks, packaging or comic characters",
+      "halftone dots as a cheap filter with no idea behind them",
+      "recreating specific Warhol or Lichtenstein works"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "build 'mass-culture' imagery from the client's own products and invented objects, never third-party brands"
+      ]
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Sources, techniques and aims documented; British and American variants differ."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Pop art | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/p/pop-art",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Pop art - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pop_art",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

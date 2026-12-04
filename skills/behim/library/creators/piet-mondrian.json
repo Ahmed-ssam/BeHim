@@ -1,0 +1,248 @@
+{
+  "schema_version": "1.0.0",
+  "id": "piet-mondrian",
+  "name": "Piet Mondrian",
+  "aliases": [],
+  "kind": "creator",
+  "version": "1.0.0",
+  "era": {
+    "start": 1908,
+    "end": 1944,
+    "approximate": true,
+    "label": "abstract work from c.1911; New York 1940-44"
+  },
+  "summary": "Dutch painter (1872-1944) of Neoplasticism: three primary colours, three values and two directions, organised by a black grid on white.",
+  "tags": [
+    "geometric",
+    "primary-colors",
+    "grid",
+    "abstraction",
+    "neoplasticism",
+    "dutch"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "good",
+    "illustration": "limited"
+  },
+  "relations": {
+    "member_of": [
+      "de-stijl"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "piet-mondrian",
+    "name": "Piet Mondrian",
+    "version": "1.0.0",
+    "summary": "Dutch painter (1872-1944) of Neoplasticism: three primary colours, three values and two directions, organised by a black grid on white.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-wikipedia",
+        "ref-tate"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "harmony": {
+          "value": [
+            "triadic",
+            "achromatic"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "three primary colours and three primary values: black, white, grey"
+          }
+        },
+        "distribution": {
+          "value": "blocked_flat",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "contrast": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "composition": {
+        "structure": {
+          "value": [
+            "modular_grid"
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-tate",
+            "note": "grid of black vertical and horizontal lines"
+          }
+        },
+        "alignment": {
+          "value": "strict_grid",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "rhythm": {
+          "value": "syncopated",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-tate",
+            "note": "late New York works: coloured lines and syncopated rhythms"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "geometric",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia"
+          }
+        },
+        "primitives": {
+          "value": [
+            "line",
+            "rectangle"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate"
+          }
+        },
+        "curvature": {
+          "value": "very_low",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "two primary directions only"
+          }
+        },
+        "angularity": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Three primary colours, three values and two directions only",
+        "category": "color",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "A grid of black lines on a white ground organises the colour planes",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Pursuit of universal harmony through 'pure plastic art'",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Late work: coloured lines and syncopated rhythm replace the black grid",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      }
+    ],
+    "avoid": [
+      "diagonals and curves",
+      "'Mondrian print' pastiche of red-yellow-blue boxes",
+      "recreating any specific composition"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "apply the constraint system (colours, values, directions), never a recognisable composition; prefer the de-stijl movement profile for general use"
+      ]
+    },
+    "confidence": {
+      "overall": "high",
+      "rationale": "Core constraint system stated by both sources."
+    },
+    "references": [
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Piet Mondrian - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Piet_Mondrian",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced",
+        "notes": "several sections tagged 'needs more citations'"
+      },
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Piet Mondrian 1872-1944 | Tate",
+        "url": "https://www.tate.org.uk/art/artists/piet-mondrian-1651",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate artist biography"
+      }
+    ]
+  },
+  "creator": {
+    "living": false,
+    "born": 1872,
+    "died": 1944,
+    "disciplines": [
+      "painting",
+      "art theory"
+    ]
+  }
+}

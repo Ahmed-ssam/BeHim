@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0.0",
+  "id": "bauhaus",
+  "name": "Bauhaus",
+  "aliases": [],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1919,
+    "end": 1933,
+    "approximate": false,
+    "label": "Weimar 1919-25, Dessau 1925-32, Berlin 1932-33"
+  },
+  "summary": "German art school (1919-1933) that unified art, craft and industrial production; reduced form to simple geometry without ornament.",
+  "tags": [
+    "geometric",
+    "functional",
+    "modernist",
+    "no-ornament",
+    "industrial-design",
+    "german"
+  ],
+  "mediums": {
+    "web": "strong",
+    "brand": "strong",
+    "graphic": "strong",
+    "print": "good",
+    "illustration": "limited"
+  },
+  "relations": {
+    "influenced_by": [
+      "de-stijl"
+    ],
+    "influenced": [
+      "swiss-international-style"
+    ],
+    "contrasts_with": [
+      "art-nouveau"
+    ],
+    "related": [
+      "constructivism"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-03"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "bauhaus",
+    "name": "Bauhaus",
+    "version": "1.0.0",
+    "summary": "German art school (1919-1933) that unified art, craft and industrial production; reduced form to simple geometry without ornament.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "composition": {
+        "density": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "follows from the documented absence of ornamentation"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "geometric",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia"
+          }
+        },
+        "primitives": {
+          "value": [
+            "rectangle",
+            "circle",
+            "line"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "source names rectangles and spheres; 'line' is BeHim's addition for bands of windows/rails"
+          }
+        },
+        "complexity": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high",
+            "source": "ref-wikipedia"
+          }
+        },
+        "curvature": {
+          "value": "moderate",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-wikipedia",
+            "note": "rounded corners and curved chrome pipes are documented alongside rectilinear forms"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "flat_clean",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "craft": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "documented aim: unite craft and mass production"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Form is reduced to simple geometric volumes with no applied ornament",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Art, craft and industrial production are designed as one system",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Design returns art to everyday life; use shapes the object",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Architecture, design and applied arts are given equal weight to fine art",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      }
+    ],
+    "avoid": [
+      "applied ornament with no function",
+      "historicist pastiche",
+      "decoration that hides how a thing is made"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "do not reproduce the Bauhaus emblem or specific Bauhaus posters/typefaces"
+      ]
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Form and philosophy are well documented; colour and typography were not covered by the consulted sources and are omitted."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Bauhaus | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/b/bauhaus",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Bauhaus - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bauhaus",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

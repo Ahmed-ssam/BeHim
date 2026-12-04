@@ -1,0 +1,10 @@
+[
+  {"fg": "#9CA3AF", "bg": "#FFFFFF", "use": "text", "label": "body text on white"},
+  {"fg": "#6B7280", "bg": "#FFFFFF", "use": "text", "label": "nav links on white"},
+  {"fg": "#D1D5DB", "bg": "#FFFFFF", "use": "text", "label": "client names on white"},
+  {"fg": "#4B5563", "bg": "#FFFFFF", "use": "text", "label": "testimonial on white"},
+  {"fg": "#FFFFFF", "bg": "#7C3AED", "use": "text", "label": "button text on violet"},
+  {"fg": "#E0E7FF", "bg": "#3B82F6", "use": "text", "label": "hero lead on gradient end (lightest point)"},
+  {"fg": "#9CA3AF", "bg": "#EEF2FF", "use": "text", "label": "newsletter body text on tint"},
+  {"fg": "#E5E7EB", "bg": "#FFFFFF", "use": "ui", "label": "email field border on white"}
+]

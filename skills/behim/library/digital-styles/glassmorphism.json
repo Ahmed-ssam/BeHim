@@ -1,0 +1,223 @@
+{
+  "schema_version": "1.0.0",
+  "id": "glassmorphism",
+  "name": "Glassmorphism",
+  "aliases": [
+    "Frosted glass UI",
+    "Acrylic material",
+    "Liquid Glass"
+  ],
+  "kind": "digital_style",
+  "version": "1.0.0",
+  "era": {
+    "start": 2020,
+    "end": null,
+    "approximate": false,
+    "label": "term coined 2020; precursors Windows Aero; Liquid Glass 2025"
+  },
+  "summary": "UI style (named 2020) of frosted-glass layers: translucency and background blur for depth, thin light borders, over vivid colour gradients.",
+  "tags": [
+    "web",
+    "ui",
+    "translucent",
+    "blur",
+    "frosted-glass",
+    "2020s"
+  ],
+  "mediums": {
+    "web": "strong",
+    "brand": "limited",
+    "graphic": "limited",
+    "print": "poor",
+    "illustration": "limited"
+  },
+  "relations": {
+    "related": [
+      "skeuomorphism",
+      "flat-design"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "glassmorphism",
+    "name": "Glassmorphism",
+    "version": "1.0.0",
+    "summary": "UI style (named 2020) of frosted-glass layers: translucency and background blur for depth, thin light borders, over vivid colour gradients.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-nngroup",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "distribution": {
+          "value": "gradient_continuous",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "distinct colour gradients behind surfaces"
+          }
+        },
+        "saturation": {
+          "value": "high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "vibrant colours"
+          }
+        }
+      },
+      "composition": {
+        "depth": {
+          "value": "shallow",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-nngroup",
+            "note": "translucency levels create depth between layers"
+          }
+        }
+      },
+      "geometry": {
+        "curvature": {
+          "value": "moderate",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "rounded edges"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "glossy_digital",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-nngroup",
+            "note": "frosted glass: opacity plus background blur"
+          }
+        },
+        "craft": {
+          "value": "digital",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        }
+      },
+      "lighting": {
+        "applicable": true,
+        "quality": {
+          "value": "soft",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia"
+          }
+        },
+        "highlight": {
+          "value": "broad",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-nngroup",
+            "note": "gradient fill mimics light reflecting off glass"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Translucency and background blur separate foreground from background",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      },
+      {
+        "statement": "A thin light stroke and subtle gradient suggest a glass edge",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      },
+      {
+        "statement": "More transparent surfaces read as closer to the user",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Text must meet contrast requirements; respect reduce-transparency settings",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      }
+    ],
+    "avoid": [
+      "text over busy, unblurred backgrounds",
+      "glass on every surface",
+      "custom blur materials where the platform already provides one"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "high",
+      "rationale": "Mechanics and accessibility guidance documented by NN/g; history by Wikipedia."
+    },
+    "references": [
+      {
+        "id": "ref-nngroup",
+        "type": "web_page",
+        "title": "Glassmorphism: Definition and Best Practices - NN/g (Megan Brown, 2024)",
+        "url": "https://www.nngroup.com/articles/glassmorphism/",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Glassmorphism - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Glassmorphism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

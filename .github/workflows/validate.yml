@@ -1,0 +1,68 @@
+# Read-only validation. It never pushes, commits, publishes or uses secrets.
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: tests (${{ matrix.os }}, Python ${{ matrix.python }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit, schema, docs and integration tests (standard library only)
+        run: python -m unittest discover -s tests -t . -v
+      - name: Library profiles are valid and the index is up to date
+        run: |
+          python skills/behim/scripts/validate_library.py
+          python skills/behim/scripts/build_index.py --check
+      - name: Repository checks (JSON, Python syntax, Markdown, secrets, personal data)
+        run: python tools/ci_checks.py
+
+  cross-checks:
+    name: cross-checks with jsonschema and PyYAML
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install the developer-only checkers (pyproject.toml [dev] extra)
+        run: python -m pip install "jsonschema>=4.18" "PyYAML>=6.0"
+      - name: Tests, including the schema and YAML cross-checks
+        run: python -m unittest discover -s tests -t . -v
+      - name: Repository checks, with YAML parsing required
+        run: python tools/ci_checks.py --require-yaml
+
+  plugin:
+    name: claude plugin validate --strict
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install the Claude Code CLI (no login needed for validation)
+        run: npm install -g @anthropic-ai/claude-code
+      - name: Validate the plugin and marketplace manifests
+        run: claude plugin validate . --strict

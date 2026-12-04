@@ -1,0 +1,42 @@
+name: Bug report
+description: Something in BeHim doesn't work as documented.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please don't paste private references, client work or credentials.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what happened, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: The exact prompt or command, and the output or error message.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: Install method
+      options:
+        - A. Personal skill
+        - B. Project skill
+        - C. Plugin
+        - D. ZIP download
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version (`python --version`), Claude Code version.
+      placeholder: Windows 11, Python 3.12.4, Claude Code 2.1.334
+    validations:
+      required: true

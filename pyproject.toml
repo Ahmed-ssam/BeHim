@@ -1,0 +1,20 @@
+[project]
+name = "behim"
+version = "0.1.0.dev0"
+description = "BeHim! Universal Style Intelligence Engine: a Claude Code skill and plugin for style analysis, Style DNA and original design work."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [{ name = "Ahmed Elmasry Essam" }]
+# Runtime: standard library only. The skill is installed by copying a folder; there is no pip step.
+dependencies = []
+
+[project.optional-dependencies]
+# Developer-only tools used by CI cross-checks. Never required by the skill itself.
+dev = ["jsonschema>=4.18", "PyYAML>=6.0"]
+# Optional runtime extra: JPEG/WebP support for analyze_palette.py and compare_palette.py.
+image = ["Pillow>=10"]
+
+[tool.behim]
+skill_dir = "skills/behim"
+test_command = "python -m unittest discover -s tests -t ."

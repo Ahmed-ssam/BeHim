@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0.0",
+  "id": "surrealism",
+  "name": "Surrealism",
+  "aliases": [],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1924,
+    "end": 1966,
+    "approximate": true,
+    "label": "manifesto 1924; active 1920s-1950s"
+  },
+  "summary": "Movement (1920s-1950s) seeking a 'super-reality' through dreams, chance and the unconscious: unexpected juxtapositions and uncanny scenes.",
+  "tags": [
+    "dream",
+    "uncanny",
+    "juxtaposition",
+    "automatism",
+    "conceptual",
+    "20th-century"
+  ],
+  "mediums": {
+    "web": "limited",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "good",
+    "illustration": "strong"
+  },
+  "relations": {},
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "surrealism",
+    "name": "Surrealism",
+    "version": "1.0.0",
+    "summary": "Movement (1920s-1950s) seeking a 'super-reality' through dreams, chance and the unconscious: unexpected juxtapositions and uncanny scenes.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "composition": {
+        "focal_points": {
+          "value": "few",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        },
+        "depth": {
+          "value": "deep_perspective",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "note": "dreamlike scenes; not specified in verbatim sources"
+          }
+        },
+        "hierarchy": {
+          "value": "clear_single_focus",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "texture": {
+        "craft": {
+          "value": "handcrafted",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-tate",
+            "note": "automatic drawing, frottage, grattage, cadavre exquis"
+          }
+        },
+        "surface": {
+          "value": "rough_material",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-tate",
+            "note": "frottage and grattage produce rubbed and scraped textures"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Unexpected juxtapositions and non sequiturs create surprise",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Dream logic and the unconscious balance reason",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Chance processes such as automatism generate imagery",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Find strange beauty and the uncanny in the everyday",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      }
+    ],
+    "avoid": [
+      "borrowing signature motifs of specific artists (melting clocks, bowler hats with apples)",
+      "random weirdness with no conceptual link",
+      "generic AI 'surreal' imagery"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "every juxtaposition must come from the project's own subject and message"
+      ]
+    },
+    "confidence": {
+      "overall": "low",
+      "rationale": "Aims and methods documented; consulted sources say little about colour, composition or lighting, so visual traits are sparse and low-confidence."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Surrealism | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/s/surrealism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Surrealism - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Surrealism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

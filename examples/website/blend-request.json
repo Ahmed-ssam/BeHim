@@ -1,0 +1,10 @@
+{
+  "id": "tessel-swiss-organic",
+  "name": "Tessel: Swiss Organic",
+  "sources": [
+    {"id": "swiss-international-style", "weight": 70},
+    {"id": "biomorphism", "weight": 30}
+  ],
+  "constraints": {"color.temperature": "warm"},
+  "avoid": ["centred hero with three icon cards", "stock photos of people at laptops"]
+}

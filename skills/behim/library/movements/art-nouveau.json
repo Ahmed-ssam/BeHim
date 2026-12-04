@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.0.0",
+  "id": "art-nouveau",
+  "name": "Art Nouveau",
+  "aliases": [],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1890,
+    "end": 1914,
+    "approximate": true,
+    "label": "1890s to the First World War (sources differ: c.1883-1914)"
+  },
+  "summary": "International style in architecture and design (c.1890-1914) built on sinuous, plant-derived lines and asymmetrical whiplash curves.",
+  "tags": [
+    "organic",
+    "ornament",
+    "whiplash-curve",
+    "nature",
+    "decorative-arts",
+    "flowing-line"
+  ],
+  "mediums": {
+    "web": "limited",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "strong"
+  },
+  "relations": {
+    "influenced": [
+      "art-deco"
+    ],
+    "contrasts_with": [
+      "bauhaus",
+      "de-stijl"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-03"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "art-nouveau",
+    "name": "Art Nouveau",
+    "version": "1.0.0",
+    "summary": "International style in architecture and design (c.1890-1914) built on sinuous, plant-derived lines and asymmetrical whiplash curves.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "composition": {
+        "balance": {
+          "value": "asymmetrical",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "asymmetry and whiplash lines used for dynamism"
+          }
+        },
+        "rhythm": {
+          "value": "flowing",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high",
+            "source": "ref-tate"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "organic",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate"
+          }
+        },
+        "primitives": {
+          "value": [
+            "whiplash_curve",
+            "arc",
+            "spiral"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "whiplash lines documented; arc/spiral are BeHim's reading of plant curves"
+          }
+        },
+        "curvature": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high",
+            "source": "ref-tate"
+          }
+        },
+        "angularity": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "complexity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "texture": {
+        "craft": {
+          "value": "handcrafted",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "applied arts emphasised: glass, ceramics, metalwork, textiles"
+          }
+        },
+        "intensity": {
+          "value": "moderate",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Line and ornament are derived from plants and natural forms",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Asymmetrical whiplash curves give a surface movement and energy",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Fine and applied arts are treated as one practice",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Ornament grows out of the structure instead of being pasted on",
+        "category": "concept",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium"
+        }
+      }
+    ],
+    "avoid": [
+      "rigid orthogonal grids as the dominant structure",
+      "historicist revival ornament",
+      "tracing or recombining specific Mucha or Beardsley works"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "new plant motifs drawn from the project's own subject, never copied from historical posters"
+      ]
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Line, form and aims documented by Tate and Wikipedia; colour not covered by verbatim sources."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Art nouveau | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/a/art-nouveau",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Art Nouveau - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Art_Nouveau",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

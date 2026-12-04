@@ -1,0 +1,210 @@
+{
+  "schema_version": "1.0.0",
+  "id": "grid-systems",
+  "name": "Grid Systems",
+  "aliases": [
+    "Typographic grid",
+    "Modular grid",
+    "Layout grid"
+  ],
+  "kind": "technique",
+  "version": "1.0.0",
+  "summary": "Column, modular and hierarchical grids of columns, gutters and margins that organise content rationally and adapt across screen sizes.",
+  "tags": [
+    "grid",
+    "layout",
+    "alignment",
+    "responsive",
+    "modular",
+    "structure"
+  ],
+  "mediums": {
+    "web": "strong",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "limited"
+  },
+  "relations": {
+    "related": [
+      "swiss-international-style"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-03"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "grid-systems",
+    "name": "Grid Systems",
+    "version": "1.0.0",
+    "summary": "Column, modular and hierarchical grids of columns, gutters and margins that organise content rationally and adapt across screen sizes.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-wikipedia",
+        "ref-nngroup"
+      ]
+    },
+    "visual_language": {
+      "composition": {
+        "structure": {
+          "value": [
+            "column_grid",
+            "modular_grid"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-nngroup"
+          }
+        },
+        "alignment": {
+          "value": "strict_grid",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        },
+        "rhythm": {
+          "value": "regular",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "geometric",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "proportion_system": {
+          "value": "grid_units",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-nngroup",
+            "note": "e.g. 8px base unit"
+          }
+        },
+        "primitives": {
+          "value": [
+            "grid",
+            "rectangle"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia"
+          }
+        },
+        "repetition": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "typography": {
+        "applicable": true,
+        "alignment": {
+          "value": "flush_left",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Columns, gutters and margins organise content rationally and make it easy to scan",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      },
+      {
+        "statement": "Modular grids add rows so content snaps to repeatable modules",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      },
+      {
+        "statement": "The grid adapts across screens, e.g. 12 columns on desktop, 4 on mobile",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      },
+      {
+        "statement": "Break the grid only occasionally and only for a clear reason",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      }
+    ],
+    "avoid": [
+      "arbitrary misalignment",
+      "content placed in gutters",
+      "breaking the grid without purpose",
+      "treating the grid as a dogma that overrides content"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "high",
+      "rationale": "Definitions and practice documented by both sources."
+    },
+    "references": [
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Grid (graphic design) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Grid_(graphic_design)",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      },
+      {
+        "id": "ref-nngroup",
+        "type": "web_page",
+        "title": "Using Grids in Interface Designs - Nielsen Norman Group (Kelley Gordon, 2022)",
+        "url": "https://www.nngroup.com/articles/using-grids-in-interface-designs/",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated"
+      }
+    ]
+  }
+}

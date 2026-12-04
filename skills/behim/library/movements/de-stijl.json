@@ -1,0 +1,307 @@
+{
+  "schema_version": "1.0.0",
+  "id": "de-stijl",
+  "name": "De Stijl",
+  "aliases": [
+    "Neoplasticism",
+    "Nieuwe Beelding"
+  ],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1917,
+    "end": 1931,
+    "approximate": false,
+    "label": "journal 1917-1931"
+  },
+  "summary": "Dutch movement (1917-1931) restricting form to horizontals, verticals and rectangles in primary colours plus black, white and grey.",
+  "tags": [
+    "geometric",
+    "primary-colors",
+    "abstraction",
+    "neoplasticism",
+    "asymmetry",
+    "dutch"
+  ],
+  "mediums": {
+    "web": "strong",
+    "brand": "strong",
+    "graphic": "strong",
+    "print": "good",
+    "illustration": "limited"
+  },
+  "relations": {
+    "influenced": [
+      "bauhaus",
+      "swiss-international-style"
+    ],
+    "contrasts_with": [
+      "art-nouveau"
+    ],
+    "related": [
+      "constructivism"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-03"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "de-stijl",
+    "name": "De Stijl",
+    "version": "1.0.0",
+    "summary": "Dutch movement (1917-1931) restricting form to horizontals, verticals and rectangles in primary colours plus black, white and grey.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "harmony": {
+          "value": [
+            "triadic",
+            "achromatic"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "primary red, yellow, blue plus black, white, grey"
+          }
+        },
+        "distribution": {
+          "value": "blocked_flat",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        },
+        "contrast": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "saturation": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "palette": {
+          "swatches": [
+            {
+              "hex": "#F4F1EA",
+              "role": "background",
+              "name": "white"
+            },
+            {
+              "hex": "#111111",
+              "role": "text",
+              "name": "black"
+            },
+            {
+              "hex": "#C8202A",
+              "role": "accent",
+              "name": "red"
+            },
+            {
+              "hex": "#F2C200",
+              "role": "accent",
+              "name": "yellow"
+            },
+            {
+              "hex": "#1D3F8F",
+              "role": "accent",
+              "name": "blue"
+            },
+            {
+              "hex": "#8E8E8E",
+              "role": "neutral",
+              "name": "grey"
+            }
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "note": "representative values chosen by BeHim for the documented colour set; not measured from artworks"
+          }
+        }
+      },
+      "composition": {
+        "balance": {
+          "value": "asymmetrical",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "symmetry avoided; balance by opposition"
+          }
+        },
+        "structure": {
+          "value": [
+            "modular_grid"
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "alignment": {
+          "value": "strict_grid",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "geometric",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate"
+          }
+        },
+        "primitives": {
+          "value": [
+            "rectangle",
+            "square",
+            "line"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia"
+          }
+        },
+        "angularity": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        },
+        "curvature": {
+          "value": "very_low",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "only straight horizontal and vertical lines"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "flat_clean",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Only horizontal and vertical lines and rectangular planes",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Primary colours plus black, white and grey, nothing else",
+        "category": "color",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Balance comes from opposition of unequal elements, never symmetry",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Abstraction of form and colour toward a universal order",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      }
+    ],
+    "avoid": [
+      "curves",
+      "diagonals (except deliberately, as in van Doesburg's later Elementarism)",
+      "gradients and modelling",
+      "symmetrical centring",
+      "recreating specific Mondrian compositions"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "never reproduce a specific Mondrian or van der Leck composition; derive new proportions from the content"
+      ]
+    },
+    "confidence": {
+      "overall": "high",
+      "rationale": "Core rules are explicitly documented by both sources; hex values are representative only."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "De Stijl | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/d/de-stijl",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "De Stijl - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/De_Stijl",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

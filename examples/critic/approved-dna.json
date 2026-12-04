@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "id": "taskwave-swiss",
+  "name": "Taskwave: Swiss Direction",
+  "version": "1.0.0",
+  "summary": "Approved direction for the fictional Taskwave page used in the Phase 5 critic exit check: Swiss International Style principles with a black, white and signal-red palette.",
+  "source": {"type": "custom", "reference_ids": ["ref-swiss"]},
+  "visual_language": {
+    "color": {
+      "contrast": {"value": "high", "evidence": {"kind": "documented", "method": "documented_source", "confidence": "high", "source": "ref-swiss"}},
+      "harmony": {"value": ["neutral_plus_accent"], "evidence": {"kind": "documented", "method": "user_stated", "confidence": "high", "note": "brief: black, white, one signal red"}},
+      "distribution": {"value": "accent_spotting", "evidence": {"kind": "documented", "method": "user_stated", "confidence": "high"}},
+      "palette": {
+        "swatches": [
+          {"hex": "#FFFFFF", "role": "background", "name": "paper"},
+          {"hex": "#111111", "role": "text", "name": "ink"},
+          {"hex": "#D52B1E", "role": "accent", "name": "signal red"},
+          {"hex": "#595959", "role": "neutral", "name": "secondary text"},
+          {"hex": "#E6E6E6", "role": "neutral", "name": "rule"}
+        ],
+        "evidence": {"kind": "documented", "method": "user_stated", "confidence": "high", "note": "brand palette given in the brief"}
+      }
+    },
+    "composition": {
+      "balance": {"value": "asymmetrical", "evidence": {"kind": "documented", "method": "documented_source", "confidence": "high", "source": "ref-swiss"}},
+      "structure": {"value": ["modular_grid"], "evidence": {"kind": "documented", "method": "documented_source", "confidence": "high", "source": "ref-swiss"}},
+      "alignment": {"value": "flush_left", "evidence": {"kind": "documented", "method": "documented_source", "confidence": "high", "source": "ref-swiss"}},
+      "negative_space": {"value": "high", "evidence": {"kind": "documented", "method": "documented_source", "confidence": "high", "source": "ref-swiss"}},
+      "hierarchy": {"value": "typographic", "evidence": {"kind": "documented", "method": "documented_source", "confidence": "high", "source": "ref-swiss"}}
+    },
+    "geometry": {
+      "dominant_form": {"value": "geometric", "evidence": {"kind": "documented", "method": "documented_source", "confidence": "high", "source": "ref-swiss"}},
+      "curvature": {"value": "very_low", "evidence": {"kind": "inference", "method": "expert_inference", "confidence": "medium", "note": "square corners follow from the grid"}}
+    },
+    "typography": {
+      "applicable": true,
+      "classification": {"value": ["grotesque", "sans_serif"], "evidence": {"kind": "documented", "method": "documented_source", "confidence": "high", "source": "ref-swiss"}},
+      "alignment": {"value": "flush_left", "evidence": {"kind": "documented", "method": "documented_source", "confidence": "high", "source": "ref-swiss"}},
+      "scale_contrast": {"value": "high", "evidence": {"kind": "documented", "method": "documented_source", "confidence": "high", "source": "ref-swiss"}},
+      "expressiveness": {"value": "low", "evidence": {"kind": "documented", "method": "documented_source", "confidence": "high", "source": "ref-swiss"}}
+    },
+    "texture": {
+      "surface": {"value": "flat_clean", "evidence": {"kind": "documented", "method": "documented_source", "confidence": "high", "source": "ref-swiss"}}
+    },
+    "motion": {
+      "density": {"value": "very_low", "evidence": {"kind": "documented", "method": "user_stated", "confidence": "high", "note": "brief: no decorative motion"}}
+    }
+  },
+  "principles": [
+    {"statement": "Information is presented objectively; the solution emerges from the content", "category": "concept"},
+    {"statement": "Every layout begins with a mathematical, modular grid", "category": "composition"},
+    {"statement": "Asymmetric layouts with flush-left, ragged-right sans-serif type", "category": "typography"},
+    {"statement": "White space is an active part of the composition", "category": "composition"},
+    {"statement": "Photography is preferred to illustration", "category": "concept"},
+    {"statement": "Red is a signal, used only for the single primary action and key data", "category": "color"}
+  ],
+  "avoid": [
+    "centred symmetrical layouts",
+    "decorative display type chosen for personality alone",
+    "illustration used as decoration",
+    "justified text with uneven spacing",
+    "gradients and decorative motion",
+    "invented statistics, testimonials or client logos"
+  ],
+  "originality": {"mode": "transformative"},
+  "confidence": {"overall": "high", "rationale": "Principles from the reviewed swiss-international-style profile; palette and motion stated in the brief."},
+  "references": [
+    {"id": "ref-swiss", "type": "web_page", "title": "BeHim library profile: swiss-international-style (see its .md for sources)", "url": "https://en.wikipedia.org/wiki/International_Typographic_Style", "accessed": "2026-12-03", "provenance": "curated", "permission": "analysis_only"}
+  ],
+  "notes": "Fixture for the Phase 5 critic exit check. Fictional brief; not a real brand."
+}

@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.0.0",
+  "id": "flat-design",
+  "name": "Flat Design",
+  "aliases": [
+    "Flat UI",
+    "Flat 2.0",
+    "Semi-flat"
+  ],
+  "kind": "digital_style",
+  "version": "1.0.0",
+  "era": {
+    "start": 2010,
+    "end": null,
+    "approximate": true,
+    "label": "Metro 2010; mainstream c.2012-2013; 'flat 2.0' after"
+  },
+  "summary": "Interface style popularised around 2010-2013 that removes gloss, shadows and 3D effects for simple elements, typography and flat colour.",
+  "tags": [
+    "web",
+    "ui",
+    "flat-colors",
+    "minimal",
+    "no-skeuomorphism",
+    "2010s"
+  ],
+  "mediums": {
+    "web": "strong",
+    "brand": "good",
+    "graphic": "good",
+    "print": "limited",
+    "illustration": "good"
+  },
+  "relations": {
+    "influenced_by": [
+      "swiss-international-style",
+      "bauhaus"
+    ],
+    "contrasts_with": [
+      "neobrutalism"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "flat-design",
+    "name": "Flat Design",
+    "version": "1.0.0",
+    "summary": "Interface style popularised around 2010-2013 that removes gloss, shadows and 3D effects for simple elements, typography and flat colour.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-wikipedia",
+        "ref-nngroup"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "distribution": {
+          "value": "blocked_flat",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "flat colours"
+          }
+        },
+        "saturation": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-wikipedia",
+            "note": "iOS 7 brighter colours"
+          }
+        }
+      },
+      "composition": {
+        "depth": {
+          "value": "flat",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-nngroup",
+            "note": "absence of glossy or 3D effects"
+          }
+        },
+        "density": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "typography": {
+        "applicable": true,
+        "classification": {
+          "value": [
+            "sans_serif"
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "simple typography; Segoe in Metro"
+          }
+        },
+        "expressiveness": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "flat_clean",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-nngroup"
+          }
+        },
+        "craft": {
+          "value": "digital",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        }
+      },
+      "lighting": {
+        "applicable": true,
+        "shadow": {
+          "value": "none",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia",
+            "note": "pure flat; flat 2.0 adds subtle shadows"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Remove gloss, texture and 3D effects",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      },
+      {
+        "statement": "Simple elements, clear typography and flat colour",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Every clickable element keeps a clear signifier (flat 2.0)",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-nngroup"
+        }
+      },
+      {
+        "statement": "Streamlined interfaces that load fast and scale responsively",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "clickable elements indistinguishable from static ones",
+      "skeuomorphic textures",
+      "generic flat-icon plus pastel template look"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "high",
+      "rationale": "Definition, history and usability issues documented by both sources."
+    },
+    "references": [
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Flat design - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Flat_design",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      },
+      {
+        "id": "ref-nngroup",
+        "type": "web_page",
+        "title": "Flat Design: Its Origins, Its Problems, and Why Flat 2.0 Is Better for Users - NN/g (Kate Moran, 2015)",
+        "url": "https://www.nngroup.com/articles/flat-design/",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated"
+      }
+    ]
+  }
+}

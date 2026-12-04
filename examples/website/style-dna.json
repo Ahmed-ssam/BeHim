@@ -1,0 +1,684 @@
+{
+  "schema_version": "1.0.0",
+  "id": "tessel-swiss-organic",
+  "name": "Tessel: Swiss Organic",
+  "version": "1.1.1",
+  "source": {
+    "type": "blend",
+    "reference_ids": [
+      "ref-swiss-international-style-wikipedia-its",
+      "ref-swiss-international-style-wikipedia-swiss",
+      "ref-biomorphism-tate",
+      "ref-biomorphism-wikipedia"
+    ]
+  },
+  "visual_language": {
+    "color": {
+      "contrast": {
+        "value": "high",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "low"
+        }
+      },
+      "temperature": {
+        "value": "warm",
+        "evidence": {
+          "kind": "documented",
+          "method": "user_stated",
+          "confidence": "high",
+          "note": "hard constraint from the request"
+        }
+      },
+      "palette": {
+        "swatches": [
+          {
+            "hex": "#F3EEE4",
+            "role": "background",
+            "name": "oat paper"
+          },
+          {
+            "hex": "#1C1A17",
+            "role": "text",
+            "name": "warm black"
+          },
+          {
+            "hex": "#B8461B",
+            "role": "accent",
+            "name": "rust"
+          },
+          {
+            "hex": "#2F5D50",
+            "role": "secondary",
+            "name": "moss"
+          },
+          {
+            "hex": "#E4DACA",
+            "role": "neutral",
+            "name": "linen"
+          },
+          {
+            "hex": "#5A544B",
+            "role": "text",
+            "name": "muted text (derived)"
+          }
+        ],
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium",
+          "note": "palette authored by BeHim for the warm-temperature constraint; neither source profile defines colour"
+        }
+      },
+      "distribution": {
+        "value": "accent_spotting",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium",
+          "note": "Swiss restraint: one accent per view"
+        }
+      }
+    },
+    "composition": {
+      "balance": {
+        "value": "asymmetrical",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "low",
+          "note": "blended: shared"
+        }
+      },
+      "structure": {
+        "value": [
+          "modular_grid"
+        ],
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-swiss-international-style-wikipedia-swiss"
+        }
+      },
+      "alignment": {
+        "value": "flush_left",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-swiss-international-style-wikipedia-its"
+        }
+      },
+      "negative_space": {
+        "value": "high",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "medium",
+          "source": "ref-swiss-international-style-wikipedia-swiss",
+          "note": "white space"
+        }
+      },
+      "density": {
+        "value": "low",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium"
+        }
+      },
+      "hierarchy": {
+        "value": "typographic",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium"
+        }
+      },
+      "rhythm": {
+        "value": "flowing",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium"
+        }
+      }
+    },
+    "geometry": {
+      "dominant_form": {
+        "value": "geometric",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium",
+          "note": "blended: conflict_resolved"
+        }
+      },
+      "proportion_system": {
+        "value": "grid_units",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-swiss-international-style-wikipedia-its"
+        }
+      },
+      "primitives": {
+        "value": [
+          "blob"
+        ],
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "medium",
+          "source": "ref-biomorphism-wikipedia",
+          "note": "shapeless, vaguely spherical hints of biology"
+        }
+      },
+      "curvature": {
+        "value": "moderate",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium",
+          "note": "manual coherence edit: organic curvature bounded to image masks and section edges"
+        }
+      },
+      "angularity": {
+        "value": "moderate",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium",
+          "note": "manual coherence edit: grid and type stay rectilinear"
+        }
+      },
+      "complexity": {
+        "value": "low",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium",
+          "note": "abstracted rather than literal"
+        }
+      }
+    },
+    "typography": {
+      "applicable": true,
+      "classification": {
+        "value": [
+          "sans_serif",
+          "grotesque"
+        ],
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-swiss-international-style-wikipedia-its",
+          "note": "Akzidenz-Grotesk, Helvetica"
+        }
+      },
+      "alignment": {
+        "value": "flush_left",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-swiss-international-style-wikipedia-its",
+          "note": "flush left, ragged right"
+        }
+      },
+      "expressiveness": {
+        "value": "low",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium",
+          "source": "ref-swiss-international-style-wikipedia-its",
+          "note": "documented aim of objectivity"
+        }
+      },
+      "scale_contrast": {
+        "value": "high",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "low"
+        }
+      }
+    },
+    "texture": {
+      "surface": {
+        "value": "flat_clean",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium",
+          "source": "ref-swiss-international-style-wikipedia-its",
+          "note": "photography preferred over illustration"
+        }
+      },
+      "intensity": {
+        "value": "low",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "low",
+          "note": "smooth continuous surfaces are BeHim's reading; not documented"
+        }
+      }
+    },
+    "motion": {
+      "applicable": true,
+      "character": {
+        "value": "restrained",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium",
+          "note": "objective Swiss tone; motion only for feedback and orientation"
+        }
+      },
+      "duration_ms": {
+        "value": {
+          "min": 100,
+          "max": 280
+        },
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium",
+          "note": "within NN/g 100-500 ms guidance"
+        }
+      },
+      "easing": {
+        "value": [
+          "ease_out"
+        ],
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium",
+          "note": "NN/g: ease-out for entering elements"
+        }
+      },
+      "triggers": {
+        "value": [
+          "hover",
+          "focus",
+          "scroll"
+        ]
+      },
+      "transition_style": {
+        "value": [
+          "fade",
+          "slide"
+        ]
+      },
+      "scroll_behavior": {
+        "value": "reveal_on_enter"
+      },
+      "reduced_motion": {
+        "value": "static_equivalent",
+        "evidence": {
+          "kind": "inference",
+          "method": "expert_inference",
+          "confidence": "medium",
+          "note": "content shown in final state immediately"
+        }
+      }
+    }
+  },
+  "principles": [
+    {
+      "statement": "Information is presented objectively; the solution emerges from the content",
+      "category": "concept",
+      "evidence": {
+        "kind": "documented",
+        "method": "documented_source",
+        "confidence": "high",
+        "source": "ref-swiss-international-style-wikipedia-its"
+      },
+      "tier": "dominant",
+      "from": "swiss-international-style"
+    },
+    {
+      "statement": "Every layout begins with a mathematical, modular grid",
+      "category": "composition",
+      "evidence": {
+        "kind": "documented",
+        "method": "documented_source",
+        "confidence": "high",
+        "source": "ref-swiss-international-style-wikipedia-its"
+      },
+      "tier": "dominant",
+      "from": "swiss-international-style"
+    },
+    {
+      "statement": "Asymmetric layouts with flush-left, ragged-right sans-serif type",
+      "category": "typography",
+      "evidence": {
+        "kind": "documented",
+        "method": "documented_source",
+        "confidence": "high",
+        "source": "ref-swiss-international-style-wikipedia-its"
+      },
+      "tier": "dominant",
+      "from": "swiss-international-style"
+    },
+    {
+      "statement": "White space is an active part of the composition",
+      "category": "composition",
+      "evidence": {
+        "kind": "documented",
+        "method": "documented_source",
+        "confidence": "medium",
+        "source": "ref-swiss-international-style-wikipedia-swiss"
+      },
+      "tier": "dominant",
+      "from": "swiss-international-style"
+    },
+    {
+      "statement": "Photography is preferred to illustration",
+      "category": "concept",
+      "evidence": {
+        "kind": "documented",
+        "method": "documented_source",
+        "confidence": "high",
+        "source": "ref-swiss-international-style-wikipedia-its"
+      },
+      "tier": "dominant",
+      "from": "swiss-international-style"
+    },
+    {
+      "statement": "Organic forms appear only as photo masks and one section edge, never in layout or controls",
+      "category": "geometry",
+      "evidence": {
+        "kind": "inference",
+        "method": "expert_inference",
+        "confidence": "medium",
+        "note": "rewritten as a bounded influence to resolve tension with the dominant grid principle"
+      },
+      "tier": "secondary",
+      "from": "biomorphism"
+    },
+    {
+      "statement": "Design elements modelled on natural shapes and patterns",
+      "category": "geometry",
+      "evidence": {
+        "kind": "documented",
+        "method": "documented_source",
+        "confidence": "high",
+        "source": "ref-biomorphism-wikipedia"
+      },
+      "tier": "secondary",
+      "from": "biomorphism"
+    },
+    {
+      "statement": "Nature can be a subtle reference rather than a literal one",
+      "category": "concept",
+      "evidence": {
+        "kind": "documented",
+        "method": "documented_source",
+        "confidence": "high",
+        "source": "ref-biomorphism-wikipedia"
+      },
+      "tier": "secondary",
+      "from": "biomorphism"
+    }
+  ],
+  "originality": {
+    "mode": "transformative"
+  },
+  "confidence": {
+    "overall": "medium",
+    "rationale": "lowest overall confidence among the blended sources"
+  },
+  "avoid": [
+    "centred symmetrical layouts",
+    "decorative display type chosen for personality alone",
+    "illustration used as decoration",
+    "justified text with uneven spacing",
+    "recreating specific Muller-Brockmann posters",
+    "forcing natural shapes onto functional parts where they hurt use",
+    "generic random 'blob' backgrounds",
+    "recreating specific Arp, Miro or Hepworth works",
+    "centred hero with three icon cards",
+    "stock photos of people at laptops"
+  ],
+  "references": [
+    {
+      "id": "ref-swiss-international-style-wikipedia-its",
+      "type": "web_page",
+      "title": "International Typographic Style - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/International_Typographic_Style",
+      "accessed": "2026-12-03",
+      "permission": "analysis_only",
+      "provenance": "curated",
+      "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced",
+      "notes": "Theory section flagged as possible original research"
+    },
+    {
+      "id": "ref-swiss-international-style-wikipedia-swiss",
+      "type": "web_page",
+      "title": "Swiss Style (design) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Swiss_Style_(design)",
+      "accessed": "2026-12-03",
+      "permission": "analysis_only",
+      "provenance": "curated",
+      "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+    },
+    {
+      "id": "ref-biomorphism-tate",
+      "type": "web_page",
+      "title": "Biomorphic | Tate",
+      "url": "https://www.tate.org.uk/art/art-terms/b/biomorphic",
+      "accessed": "2026-12-04",
+      "permission": "analysis_only",
+      "provenance": "curated",
+      "notes": "Tate glossary entry"
+    },
+    {
+      "id": "ref-biomorphism-wikipedia",
+      "type": "web_page",
+      "title": "Biomorphism - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Biomorphism",
+      "accessed": "2026-12-04",
+      "permission": "analysis_only",
+      "provenance": "curated",
+      "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+    }
+  ],
+  "blend": {
+    "sources": [
+      {
+        "id": "swiss-international-style",
+        "weight": 0.7
+      },
+      {
+        "id": "biomorphism",
+        "weight": 0.3
+      }
+    ],
+    "decisions": [
+      {
+        "trait": "color.contrast",
+        "action": "single_source",
+        "result": "high",
+        "explanation": "only 'swiss-international-style' defines this trait"
+      },
+      {
+        "trait": "composition.balance",
+        "action": "shared",
+        "result": "asymmetrical",
+        "explanation": "all sources agree"
+      },
+      {
+        "trait": "composition.structure",
+        "action": "single_source",
+        "result": [
+          "modular_grid"
+        ],
+        "explanation": "only 'swiss-international-style' defines this trait"
+      },
+      {
+        "trait": "composition.alignment",
+        "action": "single_source",
+        "result": "flush_left",
+        "explanation": "only 'swiss-international-style' defines this trait"
+      },
+      {
+        "trait": "composition.negative_space",
+        "action": "single_source",
+        "result": "high",
+        "explanation": "only 'swiss-international-style' defines this trait"
+      },
+      {
+        "trait": "composition.density",
+        "action": "single_source",
+        "result": "low",
+        "explanation": "only 'swiss-international-style' defines this trait"
+      },
+      {
+        "trait": "composition.hierarchy",
+        "action": "single_source",
+        "result": "typographic",
+        "explanation": "only 'swiss-international-style' defines this trait"
+      },
+      {
+        "trait": "geometry.dominant_form",
+        "action": "conflict_resolved",
+        "result": "geometric",
+        "explanation": "'geometric' (weight 0.70) conflicts with ['organic']; higher-priority value kept",
+        "rejected": [
+          "organic"
+        ]
+      },
+      {
+        "trait": "geometry.proportion_system",
+        "action": "single_source",
+        "result": "grid_units",
+        "explanation": "only 'swiss-international-style' defines this trait"
+      },
+      {
+        "trait": "typography.classification",
+        "action": "single_source",
+        "result": [
+          "sans_serif",
+          "grotesque"
+        ],
+        "explanation": "only 'swiss-international-style' defines this trait"
+      },
+      {
+        "trait": "typography.alignment",
+        "action": "single_source",
+        "result": "flush_left",
+        "explanation": "only 'swiss-international-style' defines this trait"
+      },
+      {
+        "trait": "typography.expressiveness",
+        "action": "single_source",
+        "result": "low",
+        "explanation": "only 'swiss-international-style' defines this trait"
+      },
+      {
+        "trait": "typography.scale_contrast",
+        "action": "single_source",
+        "result": "high",
+        "explanation": "only 'swiss-international-style' defines this trait"
+      },
+      {
+        "trait": "texture.surface",
+        "action": "single_source",
+        "result": "flat_clean",
+        "explanation": "only 'swiss-international-style' defines this trait"
+      },
+      {
+        "trait": "geometry.primitives",
+        "action": "single_source",
+        "result": [
+          "blob"
+        ],
+        "explanation": "only 'biomorphism' defines this trait"
+      },
+      {
+        "trait": "geometry.curvature",
+        "action": "single_source",
+        "result": "very_high",
+        "explanation": "only 'biomorphism' defines this trait"
+      },
+      {
+        "trait": "geometry.angularity",
+        "action": "single_source",
+        "result": "very_low",
+        "explanation": "only 'biomorphism' defines this trait"
+      },
+      {
+        "trait": "geometry.complexity",
+        "action": "single_source",
+        "result": "low",
+        "explanation": "only 'biomorphism' defines this trait"
+      },
+      {
+        "trait": "composition.rhythm",
+        "action": "single_source",
+        "result": "flowing",
+        "explanation": "only 'biomorphism' defines this trait"
+      },
+      {
+        "trait": "texture.intensity",
+        "action": "single_source",
+        "result": "low",
+        "explanation": "only 'biomorphism' defines this trait"
+      },
+      {
+        "trait": "color.temperature",
+        "action": "constraint_override",
+        "result": "warm",
+        "rejected": null,
+        "explanation": "user requirement overrides style traits"
+      },
+      {
+        "trait": "geometry.curvature",
+        "action": "conflict_resolved",
+        "result": "moderate",
+        "rejected": "very_high",
+        "explanation": "Manual coherence edit: biomorphism's single-source very_high curvature contradicted the dominant geometric form; curves are allowed only in photo masks and one section edge."
+      },
+      {
+        "trait": "geometry.angularity",
+        "action": "conflict_resolved",
+        "result": "moderate",
+        "rejected": "very_low",
+        "explanation": "Manual coherence edit: layout, controls and type stay on the rectilinear Swiss grid."
+      },
+      {
+        "trait": "color.palette",
+        "action": "constraint_override",
+        "result": [
+          "#F3EEE4",
+          "#1C1A17",
+          "#B8461B",
+          "#2F5D50",
+          "#E4DACA"
+        ],
+        "explanation": "Manual addition: no source defines a palette; authored to satisfy the warm constraint with verified contrast."
+      },
+      {
+        "trait": "motion",
+        "action": "constraint_override",
+        "result": "restrained",
+        "explanation": "Manual addition: website brief needs motion; neither source defines it."
+      },
+      {
+        "trait": "color.palette",
+        "action": "constraint_override",
+        "result": "#5A544B",
+        "explanation": "Added after compare_palette flagged it as off-palette: a derived warm neutral for secondary text (6.48:1 on background) had been used in tokens.css without being recorded in the DNA."
+      }
+    ]
+  },
+  "summary": "Swiss grid objectivity (70%) with bounded biomorphic accents (30%), warm palette. Manually edited for coherence; see blend.decisions."
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "id": "fixture-organic",
+  "name": "Fixture Organic",
+  "version": "1.0.0",
+  "summary": "Synthetic test fixture: flowing, ornamental, warm, symmetrical language. Not a library profile.",
+  "source": { "type": "description", "reference_ids": ["ref-01"] },
+  "visual_language": {
+    "color": {
+      "temperature": { "value": "warm", "evidence": { "kind": "observation", "method": "visual_observation", "confidence": "low", "source": "ref-01" } },
+      "saturation": { "value": "low" },
+      "contrast": { "value": "moderate" },
+      "harmony": { "value": ["analogous"] },
+      "palette": {
+        "swatches": [
+          { "hex": "#E9DCC0", "role": "background" },
+          { "hex": "#5B6B3A", "role": "dominant" },
+          { "hex": "#B5793B", "role": "accent" }
+        ],
+        "evidence": { "kind": "observation", "method": "visual_observation", "confidence": "low" }
+      }
+    },
+    "composition": {
+      "balance": { "value": "symmetrical" },
+      "density": { "value": "high" },
+      "negative_space": { "value": "low" },
+      "structure": { "value": ["framed_panels", "central_axis"] },
+      "rhythm": { "value": "flowing" }
+    },
+    "geometry": {
+      "dominant_form": { "value": "organic" },
+      "angularity": { "value": "very_low" },
+      "curvature": { "value": "very_high" },
+      "primitives": { "value": ["whiplash_curve", "arc", "spiral"] }
+    },
+    "texture": {
+      "surface": { "value": "paper_print" },
+      "craft": { "value": "handcrafted" }
+    },
+    "motion": {
+      "applicable": true,
+      "character": { "value": "fluid_organic" },
+      "duration_ms": { "value": { "min": 300, "max": 700 } },
+      "easing": { "value": ["ease_in_out"] },
+      "reduced_motion": { "value": "reduce_to_fade" }
+    }
+  },
+  "principles": [
+    { "statement": "Line flows continuously between image and frame", "category": "geometry" },
+    { "statement": "Ornament integrates structure and decoration", "category": "concept" },
+    { "statement": "Earthy, harmonious, low-chroma colour", "category": "color" }
+  ],
+  "avoid": ["hard right angles everywhere"],
+  "originality": { "mode": "homage_with_distance", "constraints": ["no tracing of historical posters"] },
+  "confidence": { "overall": "low" },
+  "references": [
+    { "id": "ref-01", "type": "user_description", "provenance": "user_provided", "permission": "user_owned" }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0.0",
+  "id": "expressionism",
+  "name": "Expressionism",
+  "aliases": [],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1905,
+    "end": 1933,
+    "approximate": true,
+    "label": "Die Brucke 1905, Der Blaue Reiter 1911; predominant 1910-1930"
+  },
+  "summary": "Early-20th-century German-centred movement expressing inner emotion through distorted forms, intense non-naturalistic colour and free, textured paint.",
+  "tags": [
+    "emotional",
+    "distortion",
+    "intense-color",
+    "gestural",
+    "german",
+    "20th-century"
+  ],
+  "mediums": {
+    "web": "limited",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "good",
+    "illustration": "strong"
+  },
+  "relations": {
+    "influenced": [
+      "abstract-expressionism"
+    ],
+    "contrasts_with": [
+      "impressionism"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "expressionism",
+    "name": "Expressionism",
+    "version": "1.0.0",
+    "summary": "Early-20th-century German-centred movement expressing inner emotion through distorted forms, intense non-naturalistic colour and free, textured paint.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "saturation": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate",
+            "note": "intense, non-naturalistic colour"
+          }
+        },
+        "temperature": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        },
+        "contrast": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "composition": {
+        "balance": {
+          "value": "dynamic_diagonal",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        },
+        "hierarchy": {
+          "value": "clear_single_focus",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "geometry": {
+        "angularity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-tate",
+            "note": "distorted forms"
+          }
+        },
+        "dominant_form": {
+          "value": "organic",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "painterly",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate",
+            "note": "free brushwork; paint applied generously and highly textured"
+          }
+        },
+        "intensity": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "craft": {
+          "value": "handcrafted",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Express subjective emotion and inner experience over physical reality",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Distort form for emotional effect",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Intense, non-naturalistic colour",
+        "category": "color",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Free, generous, highly textured paint handling",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      }
+    ],
+    "avoid": [
+      "polite naturalism",
+      "decorative prettiness with no feeling",
+      "recreating specific Munch, Kirchner or Schiele works"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Tate gives clear visual traits; the movement is 'notoriously difficult to define' (Wikipedia)."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Expressionism | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/e/expressionism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Expressionism - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Expressionism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

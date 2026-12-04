@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0.0",
+  "id": "chiaroscuro",
+  "name": "Chiaroscuro",
+  "aliases": [
+    "Tenebrism"
+  ],
+  "kind": "technique",
+  "version": "1.0.0",
+  "summary": "Light-dark technique: strong tonal contrast and graded modelling to suggest volume; tenebrism lights a subject from one source out of darkness.",
+  "tags": [
+    "lighting",
+    "contrast",
+    "tonal",
+    "drama",
+    "modelling",
+    "tenebrism"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "limited",
+    "graphic": "good",
+    "print": "good",
+    "illustration": "strong"
+  },
+  "relations": {
+    "related": [
+      "baroque"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-03"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "chiaroscuro",
+    "name": "Chiaroscuro",
+    "version": "1.0.0",
+    "summary": "Light-dark technique: strong tonal contrast and graded modelling to suggest volume; tenebrism lights a subject from one source out of darkness.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "contrast": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia"
+          }
+        },
+        "value_key": {
+          "value": "low_key",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "note": "especially in tenebrism"
+          }
+        }
+      },
+      "composition": {
+        "focal_points": {
+          "value": "single",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "tenebrism: dark subject lit by a single source"
+          }
+        },
+        "hierarchy": {
+          "value": "clear_single_focus",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      },
+      "lighting": {
+        "applicable": true,
+        "direction": {
+          "value": "chiaroscuro",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate"
+          }
+        },
+        "quality": {
+          "value": "hard",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "shadow": {
+          "value": "deep_dramatic",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "tonal_range": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia"
+          }
+        },
+        "highlight": {
+          "value": "sparse_points",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Volume is modelled through graded light and shade",
+        "category": "lighting",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Strong light-dark contrast directs attention",
+        "category": "lighting",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Tenebrism: a single light source carves the subject out of darkness",
+        "category": "lighting",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "flat even lighting",
+      "many competing light sources",
+      "darkness used only as mood with no focal light"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "high",
+      "rationale": "Definition and characteristics documented consistently by Tate and Wikipedia."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Chiaroscuro | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/c/chiaroscuro",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Chiaroscuro - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chiaroscuro",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

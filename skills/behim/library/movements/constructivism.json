@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0.0",
+  "id": "constructivism",
+  "name": "Constructivism",
+  "aliases": [],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1915,
+    "end": 1934,
+    "approximate": true,
+    "label": "c.1915-1934 (sources differ on when it was suppressed)"
+  },
+  "summary": "Russian movement (c.1915-1934) of austere, industrial, purpose-driven art: geometric forms, bold lettering, bright colour and dynamic angles.",
+  "tags": [
+    "geometric",
+    "industrial",
+    "dynamic",
+    "bold-type",
+    "propaganda-poster",
+    "russian"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "good",
+    "graphic": "strong",
+    "print": "strong",
+    "illustration": "good"
+  },
+  "relations": {
+    "influenced": [
+      "bauhaus",
+      "de-stijl",
+      "swiss-international-style"
+    ],
+    "related": [
+      "de-stijl"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-03"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "constructivism",
+    "name": "Constructivism",
+    "version": "1.0.0",
+    "summary": "Russian movement (c.1915-1934) of austere, industrial, purpose-driven art: geometric forms, bold lettering, bright colour and dynamic angles.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "saturation": {
+          "value": "high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "bright colours in NEP-era advertising"
+          }
+        },
+        "contrast": {
+          "value": "high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "contrast documented for photography"
+          }
+        }
+      },
+      "composition": {
+        "balance": {
+          "value": "dynamic_diagonal",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "jagged angles documented in constructivist photography"
+          }
+        },
+        "hierarchy": {
+          "value": "typographic",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "geometric",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-wikipedia"
+          }
+        },
+        "angularity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "primitives": {
+          "value": [
+            "rectangle",
+            "triangle",
+            "line",
+            "circle"
+          ],
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "note": "geometric shapes are documented; the specific set is BeHim's reading"
+          }
+        }
+      },
+      "typography": {
+        "applicable": true,
+        "weight": {
+          "value": "heavy",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "bold lettering in advertising"
+          }
+        },
+        "expressiveness": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "orientation": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "texture": {
+        "craft": {
+          "value": "mechanical_print",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Art is the technical organisation of materials for a social purpose",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Geometric shapes, bold lettering and bright colour communicate directly",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "medium",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Dynamic angles and strong contrast create urgency",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "medium",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Decorative stylisation is rejected in favour of industrial construction",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "decoration for its own sake",
+      "soft, low-contrast pastel calm",
+      "reusing Soviet political symbols or specific Rodchenko/Lissitzky works"
+    ],
+    "originality": {
+      "mode": "transformative",
+      "constraints": [
+        "no political iconography unless the user's brief explicitly requires it"
+      ]
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Philosophy well documented; visual traits partly from Wikipedia sections on advertising and photography; Wikipedia page flagged as needing citations."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Constructivism | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/c/constructivism",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Constructivism (art) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Constructivism_(art)",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced",
+        "notes": "page carries a 'needs more citations' banner"
+      }
+    ]
+  }
+}

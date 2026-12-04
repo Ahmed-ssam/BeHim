@@ -1,0 +1,203 @@
+{
+  "schema_version": "1.0.0",
+  "id": "biomorphism",
+  "name": "Biomorphism",
+  "aliases": [
+    "Biomorphic",
+    "Organic design",
+    "Biomorphic design"
+  ],
+  "kind": "technique",
+  "version": "1.0.0",
+  "era": {
+    "start": 1935,
+    "end": null,
+    "approximate": true,
+    "label": "term from the 1930s (Grigson 1935); in design to the present"
+  },
+  "summary": "Abstract forms that evoke living things - plants and the body - used in 1930s art and in organic architecture and industrial design.",
+  "tags": [
+    "organic",
+    "biomorphic",
+    "abstract",
+    "soft-forms",
+    "nature",
+    "organic-design"
+  ],
+  "mediums": {
+    "web": "good",
+    "brand": "strong",
+    "graphic": "good",
+    "print": "good",
+    "illustration": "strong"
+  },
+  "relations": {
+    "related": [
+      "surrealism",
+      "art-nouveau"
+    ]
+  },
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-04"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "biomorphism",
+    "name": "Biomorphism",
+    "version": "1.0.0",
+    "summary": "Abstract forms that evoke living things - plants and the body - used in 1930s art and in organic architecture and industrial design.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "geometry": {
+        "dominant_form": {
+          "value": "organic",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate"
+          }
+        },
+        "primitives": {
+          "value": [
+            "blob"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "shapeless, vaguely spherical hints of biology"
+          }
+        },
+        "curvature": {
+          "value": "very_high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        },
+        "angularity": {
+          "value": "very_low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        },
+        "complexity": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium",
+            "note": "abstracted rather than literal"
+          }
+        }
+      },
+      "composition": {
+        "rhythm": {
+          "value": "flowing",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "balance": {
+          "value": "asymmetrical",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "texture": {
+        "intensity": {
+          "value": "low",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "note": "smooth continuous surfaces are BeHim's reading; not documented"
+          }
+        }
+      }
+    },
+    "principles": [
+      {
+        "statement": "Abstract forms that evoke living forms without depicting them",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Design elements modelled on natural shapes and patterns",
+        "category": "geometry",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Nature can be a subtle reference rather than a literal one",
+        "category": "concept",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "forcing natural shapes onto functional parts where they hurt use",
+      "generic random 'blob' backgrounds",
+      "recreating specific Arp, Miro or Hepworth works"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Definition well documented; colour, texture and lighting not covered."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Biomorphic | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/b/biomorphic",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Biomorphism - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Biomorphism",
+        "accessed": "2026-12-04",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

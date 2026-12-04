@@ -1,0 +1,25 @@
+name: Research correction
+description: A library profile gets a fact, trait or source wrong.
+labels: [documentation]
+body:
+  - type: input
+    id: profile
+    attributes:
+      label: Profile
+      description: The profile id, e.g. `bauhaus` or `swiss-international-style`.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong
+      description: The trait or statement, and what it should say instead.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Reliable sources that support the correction (museum, book, scholarly article). Corrections without sources can't be applied.
+    validations:
+      required: true

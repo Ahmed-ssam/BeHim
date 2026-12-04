@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.0.0",
+  "id": "impressionism",
+  "name": "Impressionism",
+  "aliases": [],
+  "kind": "movement",
+  "version": "1.0.0",
+  "era": {
+    "start": 1860,
+    "end": 1886,
+    "approximate": true,
+    "label": "early 1860s; group exhibitions 1874-1886"
+  },
+  "summary": "French painting movement (1860s-1886) capturing transient light out of doors with rapid, broken, visible brushwork and colour over line.",
+  "tags": [
+    "painterly",
+    "light",
+    "plein-air",
+    "broken-brushwork",
+    "atmosphere",
+    "french"
+  ],
+  "mediums": {
+    "web": "limited",
+    "brand": "limited",
+    "graphic": "good",
+    "print": "good",
+    "illustration": "strong"
+  },
+  "relations": {},
+  "review": {
+    "status": "reviewed",
+    "reviewed_on": "2026-12-03"
+  },
+  "dna": {
+    "schema_version": "1.0.0",
+    "id": "impressionism",
+    "name": "Impressionism",
+    "version": "1.0.0",
+    "summary": "French painting movement (1860s-1886) capturing transient light out of doors with rapid, broken, visible brushwork and colour over line.",
+    "source": {
+      "type": "curated",
+      "reference_ids": [
+        "ref-tate",
+        "ref-wikipedia"
+      ]
+    },
+    "visual_language": {
+      "color": {
+        "saturation": {
+          "value": "high",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "bold use of vivid synthetic pigments"
+          }
+        },
+        "temperature": {
+          "value": "mixed",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "value_key": {
+          "value": "high_key",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "note": "BeHim reading of sunlit subjects; not explicit in verbatim sources"
+          }
+        }
+      },
+      "composition": {
+        "structure": {
+          "value": [
+            "free_form"
+          ],
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "medium",
+            "source": "ref-wikipedia",
+            "note": "open composition"
+          }
+        },
+        "balance": {
+          "value": "asymmetrical",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low",
+            "source": "ref-wikipedia",
+            "note": "unusual angles documented"
+          }
+        }
+      },
+      "geometry": {
+        "dominant_form": {
+          "value": "organic",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "medium"
+          }
+        },
+        "complexity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "texture": {
+        "surface": {
+          "value": "painterly",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate",
+            "note": "rapid brushwork broken into separate dabs"
+          }
+        },
+        "intensity": {
+          "value": "high",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "high"
+          }
+        },
+        "craft": {
+          "value": "handcrafted",
+          "evidence": {
+            "kind": "documented",
+            "method": "documented_source",
+            "confidence": "high",
+            "source": "ref-tate"
+          }
+        }
+      },
+      "lighting": {
+        "applicable": true,
+        "quality": {
+          "value": "soft",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        },
+        "shadow": {
+          "value": "soft_modeled",
+          "evidence": {
+            "kind": "inference",
+            "method": "expert_inference",
+            "confidence": "low"
+          }
+        }
+      },
+      "typography": {
+        "applicable": false
+      }
+    },
+    "principles": [
+      {
+        "statement": "Capture the momentary, transient effects of light and atmosphere",
+        "category": "lighting",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-tate"
+        }
+      },
+      {
+        "statement": "Colour takes precedence over line",
+        "category": "color",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Visible, broken brushstrokes leave the artist's hand evident",
+        "category": "texture",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      },
+      {
+        "statement": "Ordinary subjects seen from unusual angles with open composition",
+        "category": "composition",
+        "evidence": {
+          "kind": "documented",
+          "method": "documented_source",
+          "confidence": "high",
+          "source": "ref-wikipedia"
+        }
+      }
+    ],
+    "avoid": [
+      "smooth academic blending that hides the hand",
+      "hard outlines",
+      "static, fully resolved studio lighting",
+      "recreating specific Monet or Renoir paintings"
+    ],
+    "originality": {
+      "mode": "transformative"
+    },
+    "confidence": {
+      "overall": "medium",
+      "rationale": "Technique and aims well documented; lighting specifics are BeHim interpretation."
+    },
+    "references": [
+      {
+        "id": "ref-tate",
+        "type": "web_page",
+        "title": "Impressionism | Tate",
+        "url": "https://www.tate.org.uk/art/art-terms/i/impressionism",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "notes": "Tate glossary entry"
+      },
+      {
+        "id": "ref-wikipedia",
+        "type": "web_page",
+        "title": "Impressionism - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Impressionism",
+        "accessed": "2026-12-03",
+        "permission": "analysis_only",
+        "provenance": "curated",
+        "license": "CC BY-SA 4.0 (text); paraphrased, not reproduced"
+      }
+    ]
+  }
+}

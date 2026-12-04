@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0.0",
+  "id": "fixture-geometric",
+  "name": "Fixture Geometric",
+  "version": "1.0.0",
+  "summary": "Synthetic test fixture: a strict, grid-based, primary-colour geometric language. Not a library profile.",
+  "source": {
+    "type": "description",
+    "reference_ids": [
+      "ref-01"
+    ]
+  },
+  "visual_language": {
+    "color": {
+      "temperature": {
+        "value": "neutral",
+        "evidence": {
+          "kind": "observation",
+          "method": "visual_observation",
+          "confidence": "medium",
+          "source": "ref-01"
+        }
+      },
+      "saturation": {
+        "value": "high"
+      },
+      "contrast": {
+        "value": "very_high"
+      },
+      "harmony": {
+        "value": [
+          "triadic",
+          "neutral_plus_accent"
+        ]
+      },
+      "distribution": {
+        "value": "blocked_flat"
+      },
+      "palette": {
+        "swatches": [
+          {
+            "hex": "#F2F0EA",
+            "role": "background",
+            "name": "paper",
+            "share": 0.55
+          },
+          {
+            "hex": "#111111",
+            "role": "text",
+            "share": 0.2
+          },
+          {
+            "hex": "#D7261E",
+            "role": "accent",
+            "share": 0.12
+          },
+          {
+            "hex": "#1F4E9C",
+            "role": "secondary",
+            "share": 0.08
+          },
+          {
+            "hex": "#F3C318",
+            "role": "accent",
+            "share": 0.05
+          }
+        ],
+        "evidence": {
+          "kind": "observation",
+          "method": "visual_observation",
+          "confidence": "high",
+          "source": "ref-01"
+        }
+      }
+    },
+    "composition": {
+      "balance": {
+        "value": "asymmetrical"
+      },
+      "density": {
+        "value": "low"
+      },
+      "negative_space": {
+        "value": "high"
+      },
+      "structure": {
+        "value": [
+          "modular_grid"
+        ]
+      },
+      "alignment": {
+        "value": "strict_grid"
+      }
+    },
+    "geometry": {
+      "dominant_form": {
+        "value": "geometric"
+      },
+      "angularity": {
+        "value": "high"
+      },
+      "curvature": {
+        "value": "low"
+      },
+      "primitives": {
+        "value": [
+          "circle",
+          "square",
+          "line"
+        ]
+      }
+    },
+    "typography": {
+      "applicable": true,
+      "classification": {
+        "value": [
+          "geometric_sans"
+        ]
+      },
+      "case_usage": {
+        "value": "lowercase"
+      },
+      "alignment": {
+        "value": "flush_left"
+      }
+    },
+    "motion": {
+      "applicable": true,
+      "character": {
+        "value": "precise_mechanical"
+      },
+      "density": {
+        "value": "low"
+      },
+      "duration_ms": {
+        "value": {
+          "min": 120,
+          "max": 240
+        }
+      },
+      "easing": {
+        "value": [
+          "linear",
+          "steps"
+        ]
+      },
+      "reduced_motion": {
+        "value": "remove"
+      }
+    }
+  },
+  "principles": [
+    {
+      "statement": "Form follows a visible modular grid",
+      "category": "composition",
+      "evidence": {
+        "kind": "inference",
+        "method": "expert_inference",
+        "confidence": "medium",
+        "source": "ref-01"
+      }
+    },
+    {
+      "statement": "Colour is used in flat functional blocks",
+      "category": "color"
+    },
+    {
+      "statement": "Ornament is replaced by geometric primitives",
+      "category": "geometry"
+    }
+  ],
+  "avoid": [
+    "soft gradients",
+    "decorative drop shadows"
+  ],
+  "originality": {
+    "mode": "transformative"
+  },
+  "confidence": {
+    "overall": "medium",
+    "rationale": "Synthetic fixture."
+  },
+  "references": [
+    {
+      "id": "ref-01",
+      "type": "user_description",
+      "title": "Fixture description",
+      "provenance": "user_provided",
+      "permission": "user_owned"
+    }
+  ]
+}

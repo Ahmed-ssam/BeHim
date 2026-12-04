@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" width="560" height="320">
+  <title>Generic decorative illustration (deliberately flawed fixture)</title>
+  <rect width="560" height="320" rx="12" fill="#EEF2FF"/>
+  <circle cx="120" cy="120" r="70" fill="#C4B5FD"/>
+  <circle cx="440" cy="200" r="90" fill="#93C5FD"/>
+  <rect x="190" y="90" width="180" height="120" rx="12" fill="#FFFFFF"/>
+  <rect x="210" y="110" width="140" height="12" rx="6" fill="#A78BFA"/>
+  <rect x="210" y="134" width="100" height="12" rx="6" fill="#DDD6FE"/>
+  <rect x="210" y="158" width="120" height="12" rx="6" fill="#BFDBFE"/>
+  <circle cx="250" cy="250" r="22" fill="#7C3AED"/>
+  <circle cx="310" cy="250" r="22" fill="#3B82F6"/>
+</svg>
