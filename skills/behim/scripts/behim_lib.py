@@ -10,6 +10,7 @@ Standard library only (Python >= 3.10). Provides:
 * Style DNA semantic checks that JSON Schema cannot express.
 * Library loading and profile Markdown checks.
 * A deterministic YAML emitter for JSON-compatible data (export only).
+* UTF-8 output: importing this module makes the script print UTF-8 everywhere.
 
 Nothing here touches the network, spawns processes or evaluates code.
 """
@@ -19,6 +20,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import sys
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -59,6 +61,29 @@ class InputError(Exception):
 
 
 # --------------------------------------------------------------------------- IO
+
+def utf8_output() -> None:
+    """Make stdout and stderr write UTF-8, whatever the platform.
+
+    Before Python 3.15, Windows writes piped or redirected output in the ANSI
+    code page (cp1252). A library's en dash then comes out as a byte that isn't
+    UTF-8, and a character outside that code page stops the script. Agents and
+    the tests read BeHim's output as UTF-8, so every script prints UTF-8.
+    Importing this module does it; a script that doesn't import it calls this.
+    """
+    for stream in (sys.stdout, sys.stderr):
+        encoding = (getattr(stream, "encoding", None) or "").lower().replace("-", "").replace("_", "")
+        reconfigure = getattr(stream, "reconfigure", None)
+        if reconfigure is None or encoding == "utf8":
+            continue
+        try:
+            reconfigure(encoding="utf-8")
+        except (ValueError, OSError):
+            pass
+
+
+utf8_output()
+
 
 def load_json(path: str | os.PathLike[str]) -> Any:
     """Load a JSON file with a size limit and readable errors."""

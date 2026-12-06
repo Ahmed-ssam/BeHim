@@ -555,4 +555,7 @@ def main(argv: list[str] | None = None) -> int:
 
 
 if __name__ == "__main__":
+    from behim_lib import utf8_output  # print UTF-8 on Windows too
+
+    utf8_output()
     sys.exit(main())

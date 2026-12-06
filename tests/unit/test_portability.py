@@ -4,10 +4,14 @@ These back three promises made in SKILL.md and DECISIONS.md (D-003):
   * scripts run on Python 3.10+ (checked against the 3.10 grammar, without needing 3.10 installed);
   * scripts import only the standard library (Pillow is allowed only as a guarded optional import);
   * text files are always opened with an explicit encoding, so behaviour does not change with the
-    platform's locale (e.g. cp1252 on Windows).
+    platform's locale (e.g. cp1252 on Windows);
+  * scripts print UTF-8 even where the locale says otherwise (Windows before Python 3.15).
 """
 
 import ast
+import json
+import os
+import subprocess
 import sys
 import unittest
 
@@ -96,6 +100,50 @@ class PortabilityTests(unittest.TestCase):
                 with self.subTest(file=path.name, line=node.lineno):
                     self.assertIn("encoding", kw, f"{path.name}:{node.lineno} {name}() without encoding=")
         self.assertGreater(checked, 5)
+
+    def test_runnable_scripts_print_utf8(self):
+        # A script with a command line either imports behim_lib (which switches the output to UTF-8)
+        # or calls behim_lib.utf8_output() itself.
+        runnable = 0
+        for path in sorted(SCRIPTS.glob("*.py")):
+            text = path.read_text(encoding="utf-8")
+            if path.name == "behim_lib.py" or '__name__ == "__main__"' not in text:
+                continue
+            runnable += 1
+            tree = ast.parse(text)
+            uses_lib = any(
+                (isinstance(n, ast.ImportFrom) and n.module == "behim_lib")
+                or (isinstance(n, ast.Import) and any(a.name == "behim_lib" for a in n.names))
+                for n in ast.walk(tree))
+            with self.subTest(script=path.name):
+                self.assertTrue(uses_lib, f"{path.name} prints in the locale's encoding: import behim_lib "
+                                          "or call behim_lib.utf8_output()")
+        self.assertGreater(runnable, 10)
+
+
+class Utf8OutputTests(unittest.TestCase):
+    """Windows before Python 3.15 writes piped output in cp1252. Agents and tests read UTF-8."""
+
+    def run_cp1252(self, args):
+        env = {**os.environ, "PYTHONIOENCODING": "cp1252", "PYTHONUTF8": "0"}
+        proc = subprocess.run([sys.executable, *args], capture_output=True, env=env, timeout=120)
+        return proc.returncode, proc.stdout.decode("utf-8"), proc.stderr.decode("utf-8", "replace")
+
+    def test_behim_lib_switches_output_to_utf8(self):
+        words = "900–700 BCE, café, 北斎"  # en dash, accent, and characters cp1252 lacks
+        code = ("import sys; sys.path.insert(0, sys.argv[1]); import behim_lib; "
+                "print(sys.argv[2]); print(sys.argv[2], file=sys.stderr)")
+        returncode, out, err = self.run_cp1252(["-c", code, str(SCRIPTS), words])
+        self.assertEqual(returncode, 0, err)
+        self.assertEqual(out.strip(), words)
+        self.assertEqual(err.strip(), words)
+
+    def test_search_output_is_utf8_json(self):
+        # The library has non-ASCII text (e.g. "900–700 BCE"); in cp1252 it broke the install tests.
+        code, out, err = self.run_cp1252([str(SCRIPTS / "search_library.py"), "geometric primary colours",
+                                          "--limit", "3", "--json"])
+        self.assertEqual(code, 0, err)
+        self.assertTrue(json.loads(out))
 
 
 if __name__ == "__main__":

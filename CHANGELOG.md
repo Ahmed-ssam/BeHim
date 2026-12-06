@@ -178,6 +178,16 @@ change formats.
   browser or reach the network, and exactly what each one sends.
 
 ### Fixed
+Found by CI on Windows (2026-12-06):
+- **Scripts printed in the Windows code page.** Before Python 3.15, Windows
+  writes piped output in cp1252. Since library batch 5, a search result held
+  an en dash ("900–700 BCE"). It came out as a byte that isn't UTF-8, and the
+  install tests, which read the output as UTF-8, failed on both Windows jobs.
+  A character cp1252 lacks would have stopped the script. Every script now
+  prints UTF-8: `behim_lib` switches the output when it's imported, and the
+  three scripts that don't import it call `utf8_output()`. New tests run the
+  scripts with a cp1252 locale.
+
 Found by a second test brief and the new masters (2026-12-05):
 - Text over the masters' own SVG artwork was never measured: the contrast
   probe skipped it. The new pixel check found real problems on two masters:
