@@ -1,0 +1,87 @@
+/* Surrealist dreamscape: a vast sky over a deep plain; the page descends from daylight ground to night. */
+body { --wrap: 74rem; background: var(--c-night); }
+.m-eyebrow { font-family: var(--f-text); font-style: italic; letter-spacing: .06em; text-transform: none; font-size: 1.08rem; }
+
+.nav { position: absolute; inset: 0 0 auto; color: var(--sky-text); background: linear-gradient(180deg, color-mix(in srgb, var(--sky-shade) 78%, transparent) 0 55%, transparent); }
+.nav .brand__name { font-size: 1.05rem; letter-spacing: .22em; text-transform: uppercase; font-weight: 400; }
+.nav .brand .mark { width: 30px; height: 30px; }
+.nav__links a { font-style: italic; font-size: 1rem; }
+.nav__cta { border: 1px solid currentColor; min-height: 44px; padding: .5rem 1rem; font-size: .85rem; letter-spacing: .12em; text-transform: uppercase; }
+@media (max-width: 880px) { .nav nav { background: var(--c-sky-top); color: var(--sky-text); } }
+
+.dr-hero { position: relative; min-height: max(44rem, 100svh); display: grid; color: var(--sky-text); overflow: hidden; background: var(--c-sky-top); }
+.dr-hero__scene { position: absolute; inset: 0; z-index: 0; }
+.dr-hero__scene .art--tall { display: none; }
+@media (max-aspect-ratio: 4/5) { .dr-hero__scene .art--wide { display: none; } .dr-hero__scene .art--tall { display: block; } }
+.dr-hero__text { position: relative; z-index: 1; align-self: start; justify-self: center; text-align: center; max-width: 64rem; padding: clamp(6.5rem, 15vh, 9rem) clamp(1.2rem, 5vw, 3rem) 0; isolation: isolate; }
+.dr-hero__text::before { content: ""; position: absolute; inset: 6% -10% -14%; z-index: -1; background: radial-gradient(closest-side, color-mix(in srgb, var(--sky-shade) 84%, transparent) 0 58%, transparent); }
+.dr-hero .m-h1 { margin-inline: auto; max-width: 20ch; }
+.dr-hero .m-lead { margin: 1.3rem auto 0; font-style: italic; max-width: 40rem; }
+.dr-hero .m-actions { justify-content: center; }
+.dr-hero .btn--quiet { font-style: italic; padding-inline: .8rem; background: color-mix(in srgb, var(--sky-shade) 60%, transparent); }
+.dr-labels { display: flex; flex-wrap: wrap; gap: .6rem 1rem; justify-content: center; margin-top: 1.7rem; font-size: .76rem; letter-spacing: .16em; text-transform: uppercase; }
+/* exhibit placards: paper labels standing on the plain, so they read wherever the horizon falls */
+.dr-labels li { padding: .4rem .75rem .35rem; background: var(--c-paper); color: var(--c-ink); box-shadow: 0 .5rem .9rem -.6rem color-mix(in srgb, var(--c-shadow) 70%, transparent); }
+.dr-fig { position: absolute; z-index: 1; right: clamp(1rem, 4vw, 3rem); bottom: 1rem; font-family: var(--f-accent); font-size: 1.7rem; color: var(--c-paper); text-shadow: 0 1px 2px color-mix(in srgb, var(--c-shadow) 60%, transparent); }
+
+.btn--placard { background: var(--c-paper); color: var(--c-ink); border: 1px solid var(--c-ink); box-shadow: inset 0 0 0 4px var(--c-paper), inset 0 0 0 5px color-mix(in srgb, var(--c-ink) 50%, transparent); font-family: var(--f-text); letter-spacing: .1em; text-transform: uppercase; font-size: .88rem; padding: .85rem 1.7rem; }
+.btn--placard:hover { background: var(--c-glow); }
+
+.m-sec { background: var(--bg); color: var(--fg); }
+.m-sec .m-intro { color: var(--mut); }
+.m-sec__head { text-align: center; max-width: 48rem; margin-inline: auto; }
+.m-sec__head .m-intro { margin-inline: auto; }
+.m-h2 { font-weight: 300; }
+.m-sec.is-night .m-h2 { font-weight: 200; }
+
+/* exhibits on the plain, captioned like a catalogue */
+.m-items--features { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: clamp(2.5rem, 4vw, 3.5rem) clamp(1.5rem, 3vw, 3rem); }
+@media (min-width: 760px) { .m-items--features .m-item:nth-child(even) { transform: translateY(3.2rem); } .m-sec--features { padding-bottom: clamp(7rem, 12vw, 11rem); } }
+.m-items--features .m-item__art { aspect-ratio: 3 / 2; overflow: hidden; box-shadow: 0 .9rem 1.6rem -1.1rem color-mix(in srgb, var(--c-shadow) 70%, transparent); }
+.m-items--features .m-item__num { display: block; font-family: var(--f-accent); font-size: 1.8rem; line-height: 1; margin: 1rem 0 .3rem; }
+.m-items--features h3 { font-weight: 400; }
+.m-items--features p { color: var(--mut); }
+
+/* steps: roman numerals, each with a shadow raked long across the ground */
+.m-items--steps { max-width: 50rem; margin-inline: auto; gap: 2.4rem; }
+.m-items--steps .m-item__body { display: grid; grid-template-columns: 5rem 1fr; column-gap: 1.6rem; position: relative; padding-bottom: 1.1rem; }
+.m-items--steps .m-item__body::after { content: ""; position: absolute; left: 1rem; right: 0; bottom: 0; height: 2px; background: linear-gradient(90deg, color-mix(in srgb, var(--fg) 45%, transparent), transparent 85%); }
+.m-items--steps .m-item__num { grid-row: span 2; font-family: var(--f-display); font-weight: 200; font-size: 3.4rem; line-height: .9; text-align: right; }
+.m-items--steps p { color: var(--mut); }
+
+.m-sec--statement .m-sec__in { text-align: center; }
+.m-statement { margin-inline: auto; font-weight: 300; }
+.m-statement mark { background: linear-gradient(90deg, color-mix(in srgb, var(--fg) 40%, transparent), transparent) no-repeat 0 94% / 100% .09em; }
+
+/* the table is a sheet standing on the plain, its shadow thrown long */
+.m-show { position: relative; max-width: 60rem; margin-inline: auto; background: var(--c-paper); color: var(--c-ink); padding: clamp(1rem, 3vw, 2rem); box-shadow: 4rem 2.6rem 2.6rem -1.8rem color-mix(in srgb, var(--c-shadow) 60%, transparent); }
+.m-show figcaption { font-family: var(--f-accent); font-size: 1.7rem; letter-spacing: 0; text-transform: none; }
+.m-show th { font-weight: 400; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; border-bottom: 1px solid var(--c-ink); }
+.m-show td { border-bottom: 1px solid color-mix(in srgb, var(--c-ink) 18%, transparent); }
+.m-tag { font-style: italic; }
+
+/* facts: museum labels */
+.m-facts { max-width: 62rem; margin-inline: auto; gap: 1.8rem; }
+.m-facts div { background: var(--c-paper); color: var(--c-ink); padding: 1.1rem 1.25rem; border: 1px solid color-mix(in srgb, var(--c-ink) 22%, transparent); box-shadow: 3rem 1.3rem 1.6rem -1.3rem color-mix(in srgb, var(--c-shadow) 60%, transparent); }
+.m-facts dt { color: var(--c-muted); }
+.m-facts dd { font-weight: 300; margin-top: .3rem; }
+.m-faq { margin-inline: auto; }
+.m-faq summary { font-weight: 400; }
+
+.dr-dusk { height: clamp(9rem, 22vw, 20rem); overflow: hidden; background: var(--c-night); }
+
+.closing { background: var(--c-night); color: var(--c-star); }
+.closing > .art--night { position: absolute; inset: 0; width: 100%; height: 100%; }
+.closing .close { text-align: center; margin-inline: auto; padding-bottom: clamp(4rem, 9vw, 8rem); }
+.closing .m-h2 { font-weight: 200; }
+.closing .foot { border-color: color-mix(in srgb, var(--c-star) 30%, transparent); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .dr-hero .dr-obj path[fill$="sh)"] { transform-box: fill-box; transform-origin: 0 0; animation: dr-shadow 2.8s cubic-bezier(.2, .7, .2, 1) .3s both; }
+  .dr-hero__text > * { animation: dr-rise 1.3s cubic-bezier(.2, .7, .2, 1) both; }
+  .dr-hero__text > :nth-child(2) { animation-delay: .12s; }
+  .dr-hero__text > :nth-child(3) { animation-delay: .24s; }
+  .dr-hero__text > :nth-child(n+4) { animation-delay: .36s; }
+}
+@keyframes dr-shadow { from { transform: scaleX(.3); opacity: .4; } to { transform: none; opacity: 1; } }
+@keyframes dr-rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }

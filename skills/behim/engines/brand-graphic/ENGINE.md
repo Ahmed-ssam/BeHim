@@ -28,8 +28,8 @@ Read with:
    personality words, competitors to stay distinct from, required
    applications (web, app icon, signage, packaging…), and fixed constraints
    (existing colours, legal text). If the strategy is missing, propose a
-   short one and get approval.
-2. **Style DNA** via the core workflow, then the **approval gate**.
+   short one and state it with the result.
+2. **Style DNA** via the core workflow, then state the direction (stage 5).
 3. **Concept routes.** Propose 2–3 distinct directions, each in one
    sentence, each tied to DNA principles and to the brand's meaning. The
    user picks one. Don't polish three logos.

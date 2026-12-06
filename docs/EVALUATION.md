@@ -73,7 +73,7 @@ python tools/context_cost.py
 ## 3. Behaviour evals and benchmark
 
 Fourteen `claude plugin eval` cases (triggering, analysis, translation,
-originality, three media, honesty, the approval gate and a blind critic run)
+originality, three media, honesty, building from a prompt without stopping, and a blind critic run)
 and an A/B/C benchmark protocol. Both use paid model usage and **have not
 been run**. See [BENCHMARK](BENCHMARK.md). A smaller visual pilot of the
 benchmark runs in your own Claude Code sessions instead, with a kit that

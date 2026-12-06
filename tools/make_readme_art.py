@@ -241,7 +241,7 @@ text{{font-family:{SANS}}}
 
 def pipeline() -> str:
     stages = [("Understand", "the brief"), ("Investigate", "references"), ("Select", "style or blend"),
-              ("Style DNA", "validated"), ("Approval", "you decide"), ("Execute", "one engine"),
+              ("Style DNA", "validated"), ("Direction", "stated, not asked"), ("Execute", "one engine"),
               ("Critique", "7 passes"), ("Refine", "up to 3 rounds"), ("Deliver", "linted report")]
     w, h, y, left, right, gate = 1280, 250, 128, 70.0, 1210.0, 4
     xs = [left + i * (right - left) / 8 for i in range(9)]
@@ -299,15 +299,15 @@ def pipeline() -> str:
 <path class="loop" d="M{n(xr)} {y - 30}C{n(xr)} {y - 72} {n(xc)} {y - 72} {n(xc)} {y - 34}" fill="none" stroke="{MUTED}" stroke-width="2"/>
 <path d="M{n(xc - 6)} {y - 41}L{n(xc)} {y - 31}L{n(xc + 6)} {y - 41}" fill="none" stroke="{MUTED}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text class="mono" x="{n((xr + xc) / 2)}" y="{y - 78}" text-anchor="middle" font-size="13" fill="{MUTED}">refine loop</text>
-<text class="mono" x="{n(xs[gate])}" y="{y - 46}" text-anchor="middle" font-size="13" letter-spacing="2" fill="{PURPLE_SOFT}">HARD GATE</text>
+<text class="mono" x="{n(xs[gate])}" y="{y - 46}" text-anchor="middle" font-size="13" letter-spacing="2" fill="{PURPLE_SOFT}">YOU STEER</text>
 <path d="{sparkle(1238, 40, 9, 11)}" fill="{CREAM}" opacity=".8"/>
 <g class="pulse"><circle cx="{n(left)}" cy="{y}" r="13" fill="{ORANGE}" opacity=".25"/><circle cx="{n(left)}" cy="{y}" r="6" fill="{ORANGE}"/></g>
 {"".join(nodes)}
 """
     desc = ("The nine stages: " + ", ".join(f"{i + 1} {s[0]} ({s[1]})" for i, s in enumerate(stages))
-            + ". A pulse moves along the track and waits at the approval gate before any creative work. "
-            "Refine loops back to Critique.")
-    return document(w, h, "How BeHim works: nine stages with a hard approval gate", desc, "\n".join(rules), body)
+            + ". A pulse moves along the track and pauses where BeHim states its direction, then builds without stopping; "
+            "the user steers with their next prompt. Refine loops back to Critique.")
+    return document(w, h, "How BeHim works: nine stages from a prompt to a checked result", desc, "\n".join(rules), body)
 
 
 # ---------------------------------------------------------------- buttons

@@ -1,0 +1,136 @@
+{
+  "schema": "behim.web-style/1",
+  "id": "art-nouveau",
+  "name": "Art Nouveau",
+  "profile": "movements/art-nouveau",
+  "basis": "Documented in the profile: asymmetrical balance, organic forms, whiplash curves, arcs and spirals. Interpreted for the web: tendril artwork, arched frames, muted botanical colour, an old-style serif.",
+  "interpretation": "Palettes, fonts, shapes, CSS and the motif grammar are BeHim's interpretation of the documented traits in the linked profile, not research.",
+  "kinds": {
+    "software": 1,
+    "product": 3,
+    "service": 2,
+    "place": 3,
+    "culture": 3,
+    "community": 2
+  },
+  "palettes": [
+    {
+      "id": "sage-gold",
+      "name": "Sage, gold and rust",
+      "dark": false,
+      "bg": "#efe8d8",
+      "surface": "#e2d8c2",
+      "ink": "#2b2a22",
+      "muted": "#5b5747",
+      "accent": "#7a531a",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#b07d2b",
+        "#6f8a5b",
+        "#b5523b",
+        "#2b2a22"
+      ]
+    },
+    {
+      "id": "plum-cream",
+      "name": "Plum on cream",
+      "dark": false,
+      "bg": "#f3ece2",
+      "surface": "#e7dccd",
+      "ink": "#2a2026",
+      "muted": "#5d5059",
+      "accent": "#6b2d4a",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#a8577a",
+        "#7f8c5a",
+        "#c9a14e",
+        "#2a2026"
+      ]
+    },
+    {
+      "id": "night-olive",
+      "name": "Night olive and gold",
+      "dark": true,
+      "bg": "#1f2219",
+      "surface": "#2a2e22",
+      "ink": "#efe6cf",
+      "muted": "#b9b39d",
+      "accent": "#d0a752",
+      "accent_ink": "#1f2219",
+      "motif": [
+        "#d0a752",
+        "#8aa070",
+        "#c46a4e",
+        "#efe6cf"
+      ]
+    }
+  ],
+  "type": [
+    {
+      "id": "oldstyle",
+      "display": "\"Palatino Linotype\", Palatino, \"Book Antiqua\", Georgia, serif",
+      "text": "Georgia, \"Times New Roman\", serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 500,
+      "display_tracking": "-0.01em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 1.05,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Cormorant Garamond\"",
+        "text": "\"EB Garamond\"",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=EB+Garamond:wght@400;500&display=swap"
+      },
+      "em": 0.5
+    },
+    {
+      "id": "oldstyle-italic",
+      "display": "\"Palatino Linotype\", Palatino, \"Book Antiqua\", Georgia, serif",
+      "text": "Georgia, \"Times New Roman\", serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 500,
+      "display_tracking": "0em",
+      "display_case": "none",
+      "display_style": "italic",
+      "display_leading": 1.05,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Cormorant Garamond\"",
+        "text": "\"EB Garamond\"",
+        "href": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=EB+Garamond:wght@400;500&display=swap"
+      },
+      "em": 0.47
+    }
+  ],
+  "shape": {
+    "radius": "22px",
+    "border": "1px",
+    "shadow": "none",
+    "rule": "1px"
+  },
+  "layout": {
+    "heroes": [
+      "frame",
+      "split"
+    ],
+    "nav": [
+      "centre",
+      "left"
+    ],
+    "features": [
+      "grid",
+      "rows"
+    ],
+    "steps": [
+      "line"
+    ],
+    "density": "medium",
+    "scale": 0.92
+  },
+  "css": [
+    ".hero__art { border-radius: 999px 999px var(--radius) var(--radius); overflow: hidden; }",
+    ".card { border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); border-radius: 60px 60px var(--radius) var(--radius); }"
+  ]
+}

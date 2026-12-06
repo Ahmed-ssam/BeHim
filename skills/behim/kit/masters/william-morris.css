@@ -1,0 +1,89 @@
+/* William Morris: a leaf of print in a woodcut border, laid on a dense repeat. Red for titles and shoulder-notes, black for text. */
+body { --wrap: 66rem; background: var(--c-paper); color: var(--c-ink); }
+.m-eyebrow { color: var(--c-red); font-size: .84rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: .6rem; }
+
+.nav { background: var(--c-paper); border-bottom: 4px double var(--c-ink); }
+.nav .brand__name { color: var(--c-red); font-size: 1.45rem; }
+.nav__links a { font-size: .98rem; }
+@media (max-width: 880px) { .nav nav { background: var(--c-paper); border-bottom: 4px double var(--c-ink); } }
+
+.btn--block { background: var(--c-ink); color: var(--c-paper); border-radius: 0; font-weight: 700; letter-spacing: .02em;
+  box-shadow: inset 0 0 0 3px var(--c-ink), inset 0 0 0 4px var(--c-paper); }
+.btn--block:hover { background: var(--c-red); box-shadow: inset 0 0 0 3px var(--c-red), inset 0 0 0 4px var(--c-paper); }
+.btn--quiet { color: var(--c-red); }
+
+/* the hero: the repeat fills the screen; one leaf of print lies on it, narrow inner margin, notes in the wide outer one */
+.mo-hero { position: relative; overflow: hidden; display: flex; align-items: center; min-height: calc(100svh - 4.4rem);
+  padding: clamp(1.5rem, 5vw, 4.5rem) clamp(.8rem, 4vw, 3rem); }
+.mo-field { position: absolute; inset: 0; }
+.mo-field .art { width: 100%; height: 100%; }
+.mo-leaf { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 10rem; column-gap: 1.6rem; max-width: 56rem;
+  margin-left: clamp(0rem, 4vw, 4rem); background: var(--c-paper); border: 34px solid var(--c-block); border-image: var(--mo-border) 60 round;
+  padding: clamp(1.4rem, 3vw, 2.4rem) clamp(1.4rem, 3.5vw, 2.8rem) clamp(1.4rem, 3vw, 2.4rem) clamp(1rem, 2vw, 1.5rem); }
+.mo-col { min-width: 0; }
+.mo-hero .m-h1 { color: var(--c-red); }
+.mo-hero .m-h1::first-letter, .mo-sec .m-intro::first-letter { float: left; color: var(--c-paper); background: var(--c-block) var(--init) center / cover no-repeat;
+  font-family: var(--f-display); font-weight: 600; }
+.mo-hero .m-h1::first-letter { font-size: 2.2em; line-height: 1; padding: .16em .22em .12em; margin: .05em .14em 0 0; }
+.mo-hero .m-lead { margin-top: 1.1rem; }
+.mo-notes { align-self: start; margin-top: 2.4rem; padding-left: 1rem; border-left: 1px solid color-mix(in srgb, var(--c-red) 50%, transparent);
+  color: var(--c-red); font-size: .92rem; line-height: 1.35; }
+.mo-notes li + li { margin-top: .9rem; }
+@media (max-width: 760px) {
+  .mo-leaf { grid-template-columns: 1fr; border-width: 22px; margin: 0; }
+  .mo-notes { border-left: 0; padding: 0; margin-top: 1.4rem; display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; }
+  .mo-notes li + li { margin-top: 0; }
+}
+
+/* sections: dense leaves of text with a shoulder-note in red in the outer margin */
+.mo-sec { padding-block: clamp(3rem, 7vw, 6rem); }
+.mo-sec .m-sec__in { display: grid; grid-template-columns: minmax(0, 1fr) 9rem; column-gap: clamp(1.5rem, 4vw, 3.5rem); max-width: 66rem; }
+.mo-text { min-width: 0; }
+.mo-shoulder { align-self: start; padding-top: .6rem; border-top: 1px solid color-mix(in srgb, var(--c-red) 50%, transparent); color: var(--c-red); font-size: .95rem; }
+.mo-shoulder:empty { border: 0; }
+.mo-sec .m-sec__head { margin-bottom: clamp(1.4rem, 3vw, 2.2rem); }
+.mo-sec .m-h2 { color: var(--c-red); }
+.mo-sec .m-intro { color: var(--c-ink); max-width: 40rem; }
+.mo-sec .m-intro::first-letter { font-size: 3.1em; line-height: 1; padding: .1em .16em .06em; margin: .06em .12em 0 0; }
+@media (max-width: 760px) { .mo-sec .m-sec__in { grid-template-columns: 1fr; } .mo-shoulder { order: -1; border-top: 0; padding: 0 0 .6rem; } }
+
+.mo-sec .m-items--features { gap: 1.8rem 1.6rem; }
+.mo-sec .m-item__art { width: 5.4rem; aspect-ratio: 1; margin-bottom: .8rem; }
+.mo-sec .m-items--features .m-item__num { display: block; color: var(--c-red); font-size: .82rem; letter-spacing: .12em; text-transform: uppercase; }
+.mo-sec .m-items--features h3 { color: var(--c-red); font-size: clamp(1.15rem, 1rem + .4vw, 1.4rem); }
+
+.mo-sec .m-items--steps { gap: 1.1rem; max-width: 44rem; }
+.mo-sec .m-items--steps .m-item__body { position: relative; padding-left: 3.4rem; }
+.mo-sec .m-items--steps .m-item__num { position: absolute; left: 0; top: .05rem; font-family: var(--f-display); color: var(--c-red); font-size: 1.5rem; line-height: 1; }
+.mo-sec .m-items--steps h3 { font-size: 1.2rem; }
+
+.mo-frame { border: 28px solid var(--c-block); border-image: var(--mo-border) 60 round; padding: clamp(1.5rem, 4vw, 3rem); background: var(--c-paper); }
+.mo-sec .m-statement { color: var(--c-ink); max-width: 26ch; }
+.mo-sec .m-statement mark { color: var(--c-red); }
+
+.mo-sec .m-facts { display: block; column-count: 2; column-gap: 2.6rem; column-rule: 1px solid var(--c-ink); }
+.mo-sec .m-facts div { break-inside: avoid; padding: .55rem 0; border-bottom: 1px solid color-mix(in srgb, var(--c-ink) 30%, transparent); }
+.mo-sec .m-facts dt { color: var(--c-red); letter-spacing: .1em; }
+.mo-sec .m-facts dd { font-size: clamp(1.15rem, 1rem + .5vw, 1.45rem); }
+@media (max-width: 560px) { .mo-sec .m-facts { column-count: 1; } }
+
+.mo-sec .m-faq details { border-color: var(--c-ink); }
+.mo-sec .m-faq summary::after { color: var(--c-red); }
+.mo-sec .m-show th { color: var(--c-red); border-bottom: 1px solid var(--c-ink); font-weight: 700; }
+.mo-sec .m-show td { border-bottom: 1px solid color-mix(in srgb, var(--c-ink) 30%, transparent); }
+.m-tag { display: inline-block; padding: 0 .45rem; border: 1px solid var(--c-red); color: var(--c-red); font-size: .86rem; }
+.mo-sec .m-visit .m-address { color: var(--c-red); }
+
+.mo-band { height: clamp(70px, 8vw, 120px); border-block: 4px double var(--c-ink); overflow: hidden; }
+.mo-band .art { height: 100%; }
+
+.closing { background: var(--c-paper); }
+.mo-band--close { height: clamp(120px, 15vw, 240px); border-top: 0; }
+.closing .m-h2 { color: var(--c-red); }
+.closing .foot { border-top: 4px double var(--c-ink); }
+.closing .brand__name { color: var(--c-red); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .mo-leaf { animation: mo-fade 1.1s ease-out both; }
+}
+@keyframes mo-fade { from { opacity: 0; } }

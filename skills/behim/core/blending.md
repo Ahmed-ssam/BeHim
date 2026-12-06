@@ -67,13 +67,13 @@ When one style fits, use it alone. Single-style mode is the default.
 8. **Edit by hand if needed, then re-validate.** For each flag you resolve,
    replace the `review` note with an `explanation` of what you decided.
    Deliver no DNA that still has unresolved `review` notes.
-9. **Present it for approval** in plain language:
+9. **State it with the result** in plain language:
    - the dominant principles and where each comes from
    - each conflict and how it was resolved
    - the palette
    - what the blend avoids
 
-   Let the user re-weight and re-run.
+   The user can re-weight it with their next prompt; then re-run.
 
 ## Built-in safety properties
 

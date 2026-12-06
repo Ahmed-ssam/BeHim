@@ -1,0 +1,138 @@
+{
+  "schema": "behim.web-style/1",
+  "id": "bauhaus",
+  "name": "Bauhaus",
+  "profile": "movements/bauhaus",
+  "basis": "Documented in the profile: geometric forms built from rectangles, circles and lines. Interpreted for the web: primary colours, one shape per grid cell as artwork, flat colour fields, a geometric sans.",
+  "interpretation": "Palettes, fonts, shapes, CSS and the motif grammar are BeHim's interpretation of the documented traits in the linked profile, not research.",
+  "kinds": {
+    "software": 2,
+    "product": 3,
+    "service": 2,
+    "place": 2,
+    "culture": 3,
+    "community": 2
+  },
+  "palettes": [
+    {
+      "id": "primary-cream",
+      "name": "Primaries on cream",
+      "dark": false,
+      "bg": "#f3ecdf",
+      "surface": "#e8dcc6",
+      "ink": "#1a1a1a",
+      "muted": "#57503f",
+      "accent": "#c8302a",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#c8302a",
+        "#f2b705",
+        "#1f4e9c",
+        "#1a1a1a"
+      ]
+    },
+    {
+      "id": "white-primaries",
+      "name": "Primaries on white",
+      "dark": false,
+      "bg": "#fafafa",
+      "surface": "#ececec",
+      "ink": "#111111",
+      "muted": "#545454",
+      "accent": "#1f4e9c",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#1f4e9c",
+        "#e2382b",
+        "#f5c400",
+        "#111111"
+      ]
+    },
+    {
+      "id": "night-primaries",
+      "name": "Primaries at night",
+      "dark": true,
+      "bg": "#171717",
+      "surface": "#242424",
+      "ink": "#f3ecdf",
+      "muted": "#b6ac9b",
+      "accent": "#f2b705",
+      "accent_ink": "#171717",
+      "motif": [
+        "#e0412f",
+        "#f2b705",
+        "#3a6ec8",
+        "#f3ecdf"
+      ]
+    }
+  ],
+  "type": [
+    {
+      "id": "geometric",
+      "display": "Futura, \"Futura PT\", \"Century Gothic\", \"Avenir Next\", \"Trebuchet MS\", sans-serif",
+      "text": "\"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 700,
+      "display_tracking": "-0.02em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 1.02,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Jost\"",
+        "text": "\"Jost\"",
+        "href": "https://fonts.googleapis.com/css2?family=Jost:wght@700&display=swap"
+      },
+      "em": 0.6
+    },
+    {
+      "id": "geometric-caps",
+      "display": "Futura, \"Futura PT\", \"Century Gothic\", \"Avenir Next\", \"Trebuchet MS\", sans-serif",
+      "text": "\"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 600,
+      "display_tracking": "0.02em",
+      "display_case": "uppercase",
+      "display_style": "normal",
+      "display_leading": 1.05,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Jost\"",
+        "text": "\"Jost\"",
+        "href": "https://fonts.googleapis.com/css2?family=Jost:wght@600&display=swap"
+      },
+      "em": 0.74
+    }
+  ],
+  "shape": {
+    "radius": "0px",
+    "border": "0px",
+    "shadow": "none",
+    "rule": "2px"
+  },
+  "layout": {
+    "heroes": [
+      "split",
+      "asymmetric",
+      "poster"
+    ],
+    "nav": [
+      "left"
+    ],
+    "features": [
+      "grid",
+      "numbered"
+    ],
+    "steps": [
+      "numbered",
+      "line"
+    ],
+    "density": "medium",
+    "scale": 1.0
+  },
+  "css": [
+    ".v-grid .card:nth-child(3n+1) .card__mark { background: var(--m1); }",
+    ".v-grid .card:nth-child(3n+2) .card__mark { background: var(--m2); border-radius: 50%; }",
+    ".v-grid .card:nth-child(3n) .card__mark { background: var(--m3); clip-path: polygon(50% 0, 100% 100%, 0 100%); }"
+  ]
+}

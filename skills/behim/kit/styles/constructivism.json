@@ -1,0 +1,135 @@
+{
+  "schema": "behim.web-style/1",
+  "id": "constructivism",
+  "name": "Constructivism",
+  "profile": "movements/constructivism",
+  "basis": "Documented in the profile: geometric forms, high saturation and high contrast, heavy type. Interpreted for the web: red and black, diagonal artwork, condensed capitals, red bars.",
+  "interpretation": "Palettes, fonts, shapes, CSS and the motif grammar are BeHim's interpretation of the documented traits in the linked profile, not research.",
+  "kinds": {
+    "software": 2,
+    "product": 2,
+    "service": 2,
+    "place": 1,
+    "culture": 3,
+    "community": 3
+  },
+  "palettes": [
+    {
+      "id": "red-black-paper",
+      "name": "Red and black on paper",
+      "dark": false,
+      "bg": "#efe6d2",
+      "surface": "#e2d6bd",
+      "ink": "#141210",
+      "muted": "#554d40",
+      "accent": "#b81419",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#b81419",
+        "#141210",
+        "#7a6f5d",
+        "#efe6d2"
+      ]
+    },
+    {
+      "id": "black-red",
+      "name": "Red on black",
+      "dark": true,
+      "bg": "#141210",
+      "surface": "#211e1b",
+      "ink": "#efe6d2",
+      "muted": "#b3a994",
+      "accent": "#e2311d",
+      "accent_ink": "#141210",
+      "motif": [
+        "#e2311d",
+        "#efe6d2",
+        "#6b6153",
+        "#141210"
+      ]
+    },
+    {
+      "id": "grey-red",
+      "name": "Red on concrete",
+      "dark": false,
+      "bg": "#dedbd4",
+      "surface": "#cfcbc2",
+      "ink": "#121212",
+      "muted": "#47443e",
+      "accent": "#b81419",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#b81419",
+        "#121212",
+        "#8a857b",
+        "#dedbd4"
+      ]
+    }
+  ],
+  "type": [
+    {
+      "id": "condensed-caps",
+      "display": "Impact, \"Haettenschweiler\", \"Arial Narrow Bold\", \"Franklin Gothic Medium\", sans-serif",
+      "text": "\"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 400,
+      "display_tracking": "0.01em",
+      "display_case": "uppercase",
+      "display_style": "normal",
+      "display_leading": 0.95,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Oswald\"",
+        "text": "\"IBM Plex Sans\"",
+        "href": "https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=IBM+Plex+Sans:wght@400;600&display=swap"
+      },
+      "em": 0.52
+    },
+    {
+      "id": "black-caps",
+      "display": "\"Arial Black\", \"Archivo Black\", \"Segoe UI Black\", Impact, sans-serif",
+      "text": "\"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 900,
+      "display_tracking": "-0.01em",
+      "display_case": "uppercase",
+      "display_style": "normal",
+      "display_leading": 0.95,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Archivo Black\"",
+        "text": "\"IBM Plex Sans\"",
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Black:wght@400&family=IBM+Plex+Sans:wght@400;600&display=swap"
+      },
+      "em": 0.88
+    }
+  ],
+  "shape": {
+    "radius": "0px",
+    "border": "0px",
+    "shadow": "none",
+    "rule": "8px"
+  },
+  "layout": {
+    "heroes": [
+      "poster",
+      "asymmetric"
+    ],
+    "nav": [
+      "left"
+    ],
+    "features": [
+      "numbered",
+      "grid"
+    ],
+    "steps": [
+      "numbered"
+    ],
+    "density": "medium",
+    "scale": 1.08
+  },
+  "css": [
+    ".sec__head .h2 { position: relative; padding-left: 1.2rem; } .sec__head .h2::before { content: \"\"; position: absolute; left: 0; top: 0.1em; bottom: 0.1em; width: var(--rule); background: var(--accent); }",
+    ".num { color: var(--accent); }"
+  ]
+}

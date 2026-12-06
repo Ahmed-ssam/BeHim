@@ -1,0 +1,137 @@
+{
+  "schema": "behim.web-style/1",
+  "id": "swiss-international-style",
+  "name": "Swiss / International Typographic Style",
+  "profile": "graphic-movements/swiss-international-style",
+  "basis": "Documented in the profile: asymmetrical layouts on a modular grid, flush-left alignment, high negative space, geometric forms, grotesque sans-serif type. Interpreted for the web: one strong accent, heavy rules above sections, large numerals.",
+  "interpretation": "Palettes, fonts, shapes, CSS and the motif grammar are BeHim's interpretation of the documented traits in the linked profile, not research.",
+  "kinds": {
+    "software": 3,
+    "product": 2,
+    "service": 3,
+    "place": 1,
+    "culture": 3,
+    "community": 2
+  },
+  "palettes": [
+    {
+      "id": "paper-red",
+      "name": "Paper and signal red",
+      "dark": false,
+      "bg": "#f4f2ee",
+      "surface": "#e7e4de",
+      "ink": "#111111",
+      "muted": "#55524d",
+      "accent": "#d1241b",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#d1241b",
+        "#111111",
+        "#a7a39c",
+        "#f4f2ee"
+      ]
+    },
+    {
+      "id": "white-blue",
+      "name": "White and process blue",
+      "dark": false,
+      "bg": "#ffffff",
+      "surface": "#efefef",
+      "ink": "#0a0a0a",
+      "muted": "#575757",
+      "accent": "#0047bb",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#0047bb",
+        "#0a0a0a",
+        "#c4c4c4",
+        "#ffffff"
+      ]
+    },
+    {
+      "id": "black-yellow",
+      "name": "Black and yellow",
+      "dark": true,
+      "bg": "#111111",
+      "surface": "#1e1e1e",
+      "ink": "#f2f2f2",
+      "muted": "#a8a8a8",
+      "accent": "#ffd400",
+      "accent_ink": "#111111",
+      "motif": [
+        "#ffd400",
+        "#f2f2f2",
+        "#5d5d5d",
+        "#111111"
+      ]
+    }
+  ],
+  "type": [
+    {
+      "id": "grotesk",
+      "display": "\"Helvetica Neue\", Helvetica, Arial, \"Nimbus Sans\", sans-serif",
+      "text": "\"Helvetica Neue\", Helvetica, Arial, \"Nimbus Sans\", sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 700,
+      "display_tracking": "-0.035em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 1.02,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Inter Tight\"",
+        "text": "\"Inter\"",
+        "href": "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap"
+      },
+      "em": 0.53
+    },
+    {
+      "id": "grotesk-light",
+      "display": "\"Helvetica Neue\", Helvetica, Arial, \"Nimbus Sans\", sans-serif",
+      "text": "\"Helvetica Neue\", Helvetica, Arial, \"Nimbus Sans\", sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 500,
+      "display_tracking": "-0.03em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 1.0,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Inter Tight\"",
+        "text": "\"Inter Tight\"",
+        "href": "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500&display=swap"
+      },
+      "em": 0.52
+    }
+  ],
+  "shape": {
+    "radius": "0px",
+    "border": "0px",
+    "shadow": "none",
+    "rule": "3px"
+  },
+  "layout": {
+    "heroes": [
+      "editorial",
+      "index",
+      "split"
+    ],
+    "nav": [
+      "left"
+    ],
+    "features": [
+      "ruled",
+      "numbered"
+    ],
+    "steps": [
+      "numbered"
+    ],
+    "density": "low",
+    "scale": 1.0
+  },
+  "css": [
+    ".sec__head { border-top: var(--rule) solid var(--ink); padding-top: 1.25rem; }",
+    ".v-ruled .card { border-top: 1px solid var(--ink); padding-top: 1rem; }",
+    ".num { color: var(--accent); }"
+  ]
+}

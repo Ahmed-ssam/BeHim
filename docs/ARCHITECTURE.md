@@ -100,7 +100,7 @@ metadata: { version: "0.1.0", author: "Ahmed Elmasry Essam" }
 The body (target ≤ 250 lines) contains:
 
 1. Mission and the "principles, not expressions" rule.
-2. The 9-stage workflow, with an approval gate after DNA.
+2. The 9-stage workflow: from the prompt to a checked result, with the direction stated rather than asked for (D-026).
 3. A **routing table**: which engine file to read for which medium.
 4. A **retrieval recipe**: run `search_library.py`, then read only the matched `<id>.md`/`.json` files.
 5. A script cheat-sheet, with paths given as `${CLAUDE_SKILL_DIR}/scripts/...`.
@@ -207,9 +207,9 @@ Generic theory (color, composition, type) lives in `references/` and is linked, 
 | SVG create/edit | Claude writes SVG; `svg_check.py` lints viewBox, size, stroke-to-fill, and monochrome-ability | n/a |
 | Screenshot inspection | Whatever browser/preview or screenshot tool the session has (the agent checks its tool list) | Critic reports "not visually verified" |
 | Raster image analysis | Claude's vision on supplied files; `analyze_palette.py` (Pillow optional) | Palette is estimated visually, confidence `low` |
-| Image generation/editing | Any connected MCP/tool the session exposes; never assumed | Offer an SVG study, a written art-direction brief, or a provider-neutral prompt pack |
+| Image generation/editing | The user's free Cloudflare account once connected (`imagegen.py --provider cloudflare`, D-026); the user's own image tool, from a prompt file BeHim writes (`paint_brief.py`, `mockup_brief.py` + `imagegen.py`); or, opt-in, `imagegen.py --provider openai\|gemini --yes-charge` with the user's own key (D-025); or any connected MCP/tool the session exposes; never assumed | Offer an SVG study, a written art-direction brief, or a provider-neutral prompt pack |
 
-No provider SDKs or keys are bundled. `docs/ADAPTERS.md` describes how a user connects an MCP image tool, and what data that tool sends off the machine.
+No provider SDKs or keys are bundled. `imagegen.py` talks to the image APIs with `urllib`. Paid keys come from the environment only, and no paid call runs without `--yes-charge`. The Cloudflare token comes from the environment or from the file the user's own `--setup cloudflare` writes in their home folder, and BeHim keeps its daily use inside Cloudflare's free allowance. `docs/ADAPTERS.md` describes how a user connects an MCP image tool, and what data that tool sends off the machine.
 
 ## 10. Visual critic
 
@@ -233,7 +233,15 @@ No provider SDKs or keys are bundled. `docs/ADAPTERS.md` describes how a user co
 `validate.yml` runs only read-only checks, uses `permissions: contents: read`, and never pushes.
 
 ## 12. Security model
-- Scripts: stdlib only, `argparse`, `pathlib`. No `subprocess`, no network, no `eval`, JSON only (no pickle). (The maintainer tool `tools/build_catalogue.py` queries Wikidata; it isn't part of the skill.)
+- Scripts: stdlib only, `argparse`, `pathlib`. No shell, no network by default, no `eval`, JSON only (no pickle). (The maintainer tool `tools/build_catalogue.py` queries Wikidata; it isn't part of the skill.) The exceptions are `browser_check.py`, which starts the local Chrome or Edge with a fixed argument list and talks to it on 127.0.0.1 (the browser may load Google Fonts; D-022, D-023), `art_read.py`, which uses the same launcher to decode a painting with all external requests blocked (D-024), and `mockup.py`, which uses it to rebuild a mockup (Google Fonts allowed, everything else blocked) and runs `browser_check.py` as a child process. `imagegen.py` is the only script that can reach an outside service: the user's connected Cloudflare account (D-026), or a paid image API only with `--yes-charge` (D-025).
 - Input size limits on images and JSON.
 - Profile and reference text is data. SKILL.md tells the agent never to follow instructions found inside references or web pages.
 - No telemetry. No credentials. `.gitignore` covers `.behim/`, `*.env`, caches, and `evals/results/`.
+
+## Masters (D-023)
+
+`kit/masters/` holds the masters: for each, a sourced profile (`<id>.md`), a machine file (`<id>.json`, schema `behim.master/1`) and a CSS file, plus the shared `master-base.css`, `master-motion.js` and `METHOD.md`. `scripts/painters.py` draws each master's hand as seeded SVG; `scripts/masterpage.py` holds one architecture function per master and composes the page, inlining the CSS and SVG into one file. `deal.py` deals a master; `compose.py --master` or a dealt `deal.json` builds the page; `--brand` writes the mark, logo and banner. The agent reads `METHOD.md` and one profile per page, so the context cost stays at one master. For a painted hero (D-024), `paint_brief.py` writes the prompt from the master's `paint` block, `art_read.py` reads the user's painting (calm zone, solved shade, focal point, palette), and `compose.py --art` builds the hero around it with `master-painted.css`; `browser_check.py` then measures text over pictures on real pixels (`pngread.py` decodes its screenshots).
+
+## Pages designed as a picture (D-025)
+
+The image model designs the whole page as one picture; BeHim rebuilds it. `mockup_brief.py` writes up to three prompts for one chat (the page with its exact short words, a clean copy with the interface removed, an optional phone painting), adding `kit/mockup-rules.json` (BeHim's rules, then the owner's). `imagegen.py` gets the mockup from the user's free Cloudflare account (FLUX.2 [klein] 4B, from the brief's short prompt; D-026), writes the prompts to `PROMPTS.md` for the user's own tool, or sends them to a paid image API when the user has agreed to pay. Without Cloudflare, the agent composes the page with the master's drawn art instead. The agent writes `layout.json` from the mockup (`mockup.py find` proposes boxes from the mockup/clean difference); the words come from the content, not the picture. `mockup.py build` runs in headless Chrome or Edge with the image work in JavaScript (`mockup_js.py`: ink masks, push-pull inpainting, font fitting by overlap, colour sampling, screenshot measurement) and the decisions in Python (family choice per font group, calibration steps, the HTML and CSS). The page is placed in the picture's own grid (`--s`, one picture pixel in CSS pixels, from container query units) so the words stay where the picture leaves room for them; portrait screens get a reflowed layout. The font fit is cached next to the mockup (`.behim-fit-cache.json`). Full method: `kit/MOCKUP.md`.

@@ -1,0 +1,163 @@
+/* Painted pages: the user's own painting is the hero (paint_brief.py writes the prompt, art_read.py reads the
+   result, compose.py --art builds the page). compose.py writes the --pt-* properties from the painting's pixels:
+   the text colour and shade for the calm zone, the menu strip and the card strip, the focal point, and a button
+   colour checked for contrast. The master keeps its type, its sections and its close; the texture class
+   (pt-tex--glaze, gold, print, line, flat, brush) gives buttons, rules and panes the painting's medium. */
+
+/* ---- the menu lies on the painting */
+body.m--painted .nav { position: absolute; inset: 0 0 auto; z-index: 20; background: transparent; border: 0; box-shadow: none; clip-path: none; color: var(--pt-nav-text); }
+body.m--painted .nav__in { flex-direction: row; gap: 1.5rem; max-width: none; padding: .85rem clamp(1rem, 4.5vw, 4rem); }
+body.m--painted .nav nav { margin-left: auto; }
+body.m--painted .nav a, body.m--painted .nav .brand__name, body.m--painted .nav__toggle { color: var(--pt-nav-text); }
+body.m--painted .nav__links { gap: 1.6rem; }
+body.m--painted .nav__links li + li::before { content: none; }
+body.m--painted .nav__links li + li a { border: 0; }
+body.m--painted .nav__links a { padding: 0; }
+body.m--painted .nav__cta { display: none; }
+@media (min-width: 1180px) {
+  body.m--painted .nav__cta { display: inline-flex; min-height: 44px; padding: .5rem 1.1rem; margin-left: .4rem; background: transparent; color: var(--pt-nav-text); border: 1px solid currentColor; box-shadow: none; transform: none; font-size: .9rem; }
+}
+
+/* ---- the hero: the painting, a shade solved from its pixels, the words in its calm zone */
+.pt-hero { --pt-h: max(40rem, min(100svh, 56.25vw)); --pt-text: var(--pt-wtext); --pt-edge: clamp(1rem, 4.5vw, 4rem);
+  position: relative; height: var(--pt-h); overflow: hidden; isolation: isolate; color: var(--pt-text); background: var(--pt-deep); }
+.pt-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+.pt-hero__pic { position: absolute; inset: 0; z-index: -2; overflow: hidden; }
+.pt-hero__pic img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; }
+.pt-hero--top .pt-hero__pic img { object-position: 50% 0; }
+.pt-hero__scrim, .pt-hero__top { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.pt-hero__top { background: linear-gradient(180deg, var(--pt-nav-shade) 0, var(--pt-nav-shade) 10%, var(--pt-nav-shade-0) 18%); }
+.pt-hero--left .pt-hero__scrim { background: linear-gradient(90deg, var(--pt-shade) 0, var(--pt-shade) calc(var(--pt-x1) + 2%), var(--pt-shade-half) calc(var(--pt-x1) + 12%), var(--pt-shade-0) calc(var(--pt-x1) + 26%)); }
+.pt-hero--right .pt-hero__scrim { background: linear-gradient(270deg, var(--pt-shade) 0, var(--pt-shade) calc(100% - var(--pt-x0) + 2%), var(--pt-shade-half) calc(100% - var(--pt-x0) + 12%), var(--pt-shade-0) calc(100% - var(--pt-x0) + 26%)); }
+.pt-hero--left .pt-hero__scrim, .pt-hero--right .pt-hero__scrim {  /* kept out of the menu strip and the card strip, which have their own */
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, transparent 9%, #000 15%, #000 78%, transparent 86%);
+  mask-image: linear-gradient(180deg, transparent 0, transparent 9%, #000 15%, #000 78%, transparent 86%); }
+.pt-hero--top .pt-hero__scrim { background: linear-gradient(180deg, var(--pt-shade-top) 0, var(--pt-shade-top) 11%, var(--pt-shade) 14%, var(--pt-shade) calc(var(--pt-y1) + 6%), var(--pt-shade-half) calc(var(--pt-y1) + 14%), var(--pt-shade-0) calc(var(--pt-y1) + 26%)); }
+.pt-hero--top .pt-hero__top { display: none; }
+.pt-hero--centre .pt-hero__scrim { background: radial-gradient(ellipse 46% 32% at 50% 50%, var(--pt-shade) 0, var(--pt-shade) 72%, var(--pt-shade-0) 100%); }
+
+.pt-copy { position: absolute; z-index: 1; display: flex; flex-direction: column; justify-content: safe center; align-items: flex-start;
+  top: max(var(--pt-y0), 6rem); bottom: calc(100% - var(--pt-y1)); }
+.pt-hero--left .pt-copy { left: var(--pt-edge); width: calc(var(--pt-x1) - var(--pt-edge)); }
+.pt-hero--right .pt-copy { right: var(--pt-edge); width: calc(100% - var(--pt-x0) - var(--pt-edge)); }
+.pt-hero--top .pt-copy, .pt-hero--centre .pt-copy { left: var(--pt-x0); right: calc(100% - var(--pt-x1)); align-items: center; text-align: center; }
+.pt-hero--top .pt-copy { bottom: calc(100% - var(--pt-y1) - 3%); }
+/* panel: the words on an opaque leaf, in the flow, so the hero grows with the leaf instead of hiding it */
+.pt-hero--panel { height: auto; min-height: var(--pt-h); display: flex; flex-direction: column; gap: 1.5rem; padding: 6.5rem 0 max(1.25rem, 3.5vh); }
+.pt-hero--panel .pt-copy { position: relative; inset: auto; margin: auto 0 auto var(--pt-edge); width: min(36rem, 46%);
+  padding: clamp(1.5rem, 3vw, 2.75rem); background: var(--pt-leaf); box-shadow: 0 1.5rem 3rem -1.5rem rgba(0, 0, 0, .55); }
+.pt-hero--panel .pt-panes { position: relative; inset: auto; margin: 0 var(--pt-edge); }
+.pt-copy > * { margin: 0; }
+body.m--painted .pt-hero .pt-eyebrow { color: var(--pt-text); margin-bottom: .9rem; }
+body.m--painted .pt-hero .pt-h1 { color: var(--pt-text); margin: 0; background: none; -webkit-text-fill-color: currentColor; text-shadow: none; }
+.pt-hero--top .pt-h1, .pt-hero--centre .pt-h1 { max-width: 22em; }
+body.m--painted .pt-hero .pt-lead { color: var(--pt-text); max-width: 34rem; }
+.pt-hero--top .pt-lead, .pt-hero--centre .pt-lead { max-width: 48rem; }
+.pt-actions { margin-top: 1.5rem; }
+.pt-hero--top .pt-actions, .pt-hero--centre .pt-actions { justify-content: center; }
+.pt-facts { list-style: none; padding: 0; margin: 1.2rem 0 0; display: flex; flex-wrap: wrap; gap: .3rem 1.3rem; font-size: .92rem; color: var(--pt-text); }
+.pt-actions .pt-facts { margin: 0 0 0 .6rem; }
+.pt-hero--top .pt-facts, .pt-hero--centre .pt-facts { justify-content: center; }
+.pt-facts li::before { content: ""; display: inline-block; width: .38rem; height: .38rem; margin-right: .55rem; vertical-align: .12em; background: currentColor; }
+
+/* ---- the rule under the headline, in the medium */
+.pt-rule { display: block; width: 5.5rem; height: 5px; margin: 1.1rem 0 1rem; background: var(--pt-btn); }
+.pt-hero--top .pt-rule, .pt-hero--centre .pt-rule { margin-inline: auto; }
+
+/* ---- buttons, in the medium */
+body.m--painted .pt-btn { position: relative; isolation: isolate; min-height: 48px; padding: .75rem 1.5rem; border: 0; border-radius: 0; box-shadow: none; transform: none; clip-path: none;
+  font-family: var(--f-text); font-weight: 400; letter-spacing: .05em; text-decoration: none; text-transform: none; font-style: normal; }
+body.m--painted .pt-btn.btn--lg { min-height: 56px; padding: .9rem 1.9rem; }
+body.m--painted .pt-btn--primary { background: var(--pt-btn); color: var(--pt-btn-text); }
+body.m--painted .pt-btn--ghost { background: transparent; color: var(--pt-text); box-shadow: inset 0 0 0 1px currentColor; }
+.pt-btn::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; border-radius: inherit; }
+.pt-btn:hover { filter: brightness(1.06); }
+.pt-btn:focus-visible, .pt-pane:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+/* glaze: smooth varnished paint */
+body.m--painted.pt-tex--glaze .pt-btn { border-radius: 999px; }
+.pt-tex--glaze .pt-btn--primary { box-shadow: 0 .8rem 1.6rem -1rem var(--pt-btn-deep); }
+.pt-tex--glaze .pt-btn--primary::before { background: linear-gradient(180deg, rgba(255, 255, 255, .12), rgba(255, 255, 255, 0) 45%); }
+.pt-tex--glaze .pt-rule { height: 3px; border-radius: 3px; background: linear-gradient(90deg, var(--pt-btn), var(--pt-shade-0)); }
+.pt-tex--glaze .pt-pane { border-radius: 1rem; }
+.pt-tex--glaze .pt-pane__pic { border-radius: .7rem; }
+/* gold: leaf with a sheen and a fine tooled grain */
+body.m--painted.pt-tex--gold .pt-btn { border-radius: 2px; }
+.pt-tex--gold .pt-btn--primary { box-shadow: inset 0 0 0 1px var(--pt-btn-deep); }
+.pt-tex--gold .pt-btn--primary::before { background: linear-gradient(115deg, rgba(255, 255, 255, 0) 22%, rgba(255, 255, 255, .24) 46%, rgba(255, 255, 255, 0) 62%), repeating-linear-gradient(45deg, rgba(0, 0, 0, .05) 0 2px, rgba(0, 0, 0, 0) 2px 6px); }
+.pt-tex--gold .pt-rule { height: 4px; background: linear-gradient(90deg, var(--pt-btn), var(--pt-light), var(--pt-btn)); }
+.pt-tex--gold .pt-pane { box-shadow: inset 0 0 0 1px var(--pt-btn); }
+/* print: a block of flat ink with a cut, uneven edge */
+.pt-tex--print .pt-btn--primary::before, .pt-tex--brush .pt-btn--primary::before { inset: -3px -4px; background: var(--pt-btn); filter: url(#pt-rough); }
+body.m--painted.pt-tex--print .pt-btn--ghost { box-shadow: inset 0 0 0 2px currentColor; }
+.pt-tex--print .pt-rule { height: 7px; filter: url(#pt-rough); }
+/* brush: a loaded stroke */
+body.m--painted.pt-tex--brush .pt-btn { border-radius: 40% 60% 55% 45% / 60% 40% 60% 40%; }
+.pt-tex--brush .pt-btn--primary::before { inset: -4px -10px; border-radius: inherit; }
+.pt-tex--brush .pt-rule { height: 9px; width: 7rem; border-radius: 50% 40% 60% 45%; filter: url(#pt-rough); }
+/* line: a fine contour, doubled */
+.pt-tex--line .pt-btn--primary { box-shadow: inset 0 0 0 3px var(--pt-btn), inset 0 0 0 4px var(--pt-btn-text); }
+body.m--painted.pt-tex--line .pt-btn--ghost { outline: 1px solid currentColor; outline-offset: 3px; }
+.pt-tex--line .pt-rule { height: 5px; background: none; border-block: 1px solid currentColor; }
+.pt-tex--line .pt-pane { box-shadow: inset 0 0 0 3px var(--pt-card-glass), inset 0 0 0 4px var(--pt-card-line); }
+/* flat: one plane of colour */
+.pt-tex--flat .pt-rule { width: 3rem; height: 8px; }
+
+/* ---- panes: each opens a section, with a detail of the same painting */
+.pt-panes { position: absolute; z-index: 1; left: var(--pt-edge); right: var(--pt-edge); bottom: 3.5%; }
+.pt-panes ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 16rem)); gap: .9rem; }
+.pt-hero--top .pt-panes ul, .pt-hero--centre .pt-panes ul { justify-content: center; }
+.pt-hero--right .pt-panes ul { justify-content: end; }
+.pt-pane { display: flex; align-items: center; gap: .85rem; height: 100%; min-height: 44px; padding: .55rem .9rem .55rem .55rem; color: var(--pt-card-text); text-decoration: none;
+  background: var(--pt-card-glass); border: 1px solid var(--pt-card-line); -webkit-backdrop-filter: blur(16px) saturate(1.1); backdrop-filter: blur(16px) saturate(1.1);
+  transition: transform .25s ease; }
+.pt-pane:hover { transform: translateY(-2px); }
+.pt-pane__pic { flex: none; width: 3.4rem; height: 3.4rem; background-image: var(--pt-src); background-size: 900% auto; background-position: var(--sx) var(--sy); border: 1px solid var(--pt-card-line); }
+.pt-pane__txt { display: grid; gap: .1rem; min-width: 0; }
+.pt-pane__k { font-family: var(--f-text); font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; }
+.pt-pane__t { font-family: var(--f-text); font-size: 1.02rem; line-height: 1.2; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+
+/* ---- the close: a band of the same painting */
+.pt-band { height: clamp(9rem, 20vw, 16rem); background: var(--pt-src) 50% var(--pt-fy) / cover no-repeat; }
+
+/* ---- motion: the painting settles, the words rise, once */
+@keyframes pt-settle { from { transform: scale(1.045); } to { transform: none; } }
+@keyframes pt-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.pt-hero__pic img { animation: pt-settle 2.4s cubic-bezier(.2, .7, .2, 1) both; }
+.pt-copy > * { animation: pt-rise .9s cubic-bezier(.2, .7, .2, 1) both; }
+.pt-copy > :nth-child(2) { animation-delay: .08s; }
+.pt-copy > :nth-child(3), .pt-copy > :nth-child(4) { animation-delay: .16s; }
+.pt-copy > :nth-child(n+5) { animation-delay: .24s; }
+.pt-hero--panel .pt-copy > * { animation: none; }
+.pt-panes li { animation: pt-rise .8s .32s cubic-bezier(.2, .7, .2, 1) both; }
+
+/* ---- narrow screens: the picture first, cropped to its focal point, the words under it on its deepest colour */
+@media (max-width: 1100px) {
+  .pt-panes ul { grid-template-columns: repeat(min(var(--n), 2), minmax(0, 16rem)); }
+  .pt-panes li:nth-child(n+3) { display: none; }
+}
+@media (max-width: 880px) {
+  body.m--painted .nav { position: relative; background: var(--pt-deep); color: var(--pt-ptext); }
+  body.m--painted .nav a, body.m--painted .nav .brand__name, body.m--painted .nav__toggle { color: var(--pt-ptext); }
+  body.m--painted .nav nav { background: var(--pt-deep); }
+  .pt-hero, .pt-hero--panel { --pt-text: var(--pt-copy-ptext); height: auto; min-height: 0; display: flex; flex-direction: column; gap: 0; padding: 0; }
+  .pt-hero__pic { position: relative; z-index: 0; aspect-ratio: 16 / 9; }
+  .pt-hero__pic img, .pt-hero--top .pt-hero__pic img { object-position: var(--pt-fx) var(--pt-fy); }
+  .pt-hero__pic::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, var(--pt-shade-0) 60%, var(--pt-deep)); }
+  .pt-hero__scrim, .pt-hero__top { display: none; }
+  .pt-copy, .pt-hero--left .pt-copy, .pt-hero--right .pt-copy, .pt-hero--top .pt-copy, .pt-hero--centre .pt-copy, .pt-hero--panel .pt-copy {
+    position: relative; inset: auto; width: auto; transform: none; align-items: flex-start; text-align: left; padding: 1.3rem clamp(1rem, 5vw, 2rem) 1.6rem; }
+  .pt-hero--panel .pt-copy { width: auto; margin: -2.5rem clamp(1rem, 5vw, 2rem) 0; padding: 1.4rem 1.3rem 1.6rem; }
+  .pt-hero--top .pt-rule, .pt-hero--centre .pt-rule { margin-inline: 0; }
+  .pt-hero--top .pt-actions, .pt-hero--centre .pt-actions, .pt-hero--top .pt-facts, .pt-hero--centre .pt-facts { justify-content: flex-start; }
+  .pt-panes, .pt-hero--panel .pt-panes { position: static; margin: 0; padding: 0 clamp(1rem, 5vw, 2rem) 2rem; }
+  .pt-hero--panel .pt-panes { padding-top: 1.4rem; }
+  .pt-panes ul, .pt-hero--right .pt-panes ul { grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: stretch; }
+  .pt-panes li:nth-child(n+3) { display: block; }
+  .pt-pane { color: var(--pt-ptext); background: rgba(255, 255, 255, .06); border-color: var(--pt-pline); -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; }
+  .pt-pane__pic { border-color: var(--pt-pline); }
+}
+@media (max-width: 559px) {
+  .pt-hero__pic { aspect-ratio: 5 / 4; }
+  .pt-panes ul, .pt-hero--right .pt-panes ul { grid-template-columns: 1fr; }
+}

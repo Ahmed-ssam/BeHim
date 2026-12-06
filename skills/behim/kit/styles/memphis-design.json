@@ -1,0 +1,135 @@
+{
+  "schema": "behim.web-style/1",
+  "id": "memphis-design",
+  "name": "Memphis Design",
+  "profile": "graphic-movements/memphis-design",
+  "basis": "Documented in the profile: very high saturation, many colours at once, asymmetrical balance, geometric forms and triangles, patterned surfaces. Interpreted for the web: confetti artwork, dotted grounds, rounded heavy type, coloured offsets.",
+  "interpretation": "Palettes, fonts, shapes, CSS and the motif grammar are BeHim's interpretation of the documented traits in the linked profile, not research.",
+  "kinds": {
+    "software": 2,
+    "product": 3,
+    "service": 1,
+    "place": 3,
+    "culture": 3,
+    "community": 3
+  },
+  "palettes": [
+    {
+      "id": "pastel-pop",
+      "name": "Pastel pop",
+      "dark": false,
+      "bg": "#fff7ec",
+      "surface": "#ffe9cf",
+      "ink": "#141414",
+      "muted": "#4f4a44",
+      "accent": "#141414",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#ff5fa2",
+        "#2ec4b6",
+        "#ffd23f",
+        "#5b5bd6"
+      ]
+    },
+    {
+      "id": "mint-coral",
+      "name": "Mint and coral",
+      "dark": false,
+      "bg": "#e9fbf4",
+      "surface": "#d3f3e6",
+      "ink": "#141414",
+      "muted": "#46524d",
+      "accent": "#141414",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#ff6f59",
+        "#2563eb",
+        "#ffd23f",
+        "#ff5fa2"
+      ]
+    },
+    {
+      "id": "black-confetti",
+      "name": "Confetti on black",
+      "dark": true,
+      "bg": "#141414",
+      "surface": "#232323",
+      "ink": "#fff7ec",
+      "muted": "#bcb3a7",
+      "accent": "#ffd23f",
+      "accent_ink": "#141414",
+      "motif": [
+        "#ff5fa2",
+        "#2ec4b6",
+        "#ffd23f",
+        "#8b8bf0"
+      ]
+    }
+  ],
+  "type": [
+    {
+      "id": "rounded",
+      "display": "\"Arial Rounded MT Bold\", \"Varela Round\", Nunito, \"Trebuchet MS\", sans-serif",
+      "text": "\"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 800,
+      "display_tracking": "-0.02em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 1.0,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Rubik\"",
+        "text": "\"Rubik\"",
+        "href": "https://fonts.googleapis.com/css2?family=Rubik:wght@800&display=swap"
+      },
+      "em": 0.6
+    },
+    {
+      "id": "black",
+      "display": "\"Arial Black\", \"Archivo Black\", \"Segoe UI Black\", Impact, sans-serif",
+      "text": "\"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 900,
+      "display_tracking": "-0.01em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 0.98,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Archivo Black\"",
+        "text": "\"Rubik\"",
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Black:wght@400&family=Rubik:wght@400;500&display=swap"
+      },
+      "em": 0.72
+    }
+  ],
+  "shape": {
+    "radius": "16px",
+    "border": "3px",
+    "shadow": "none",
+    "rule": "3px"
+  },
+  "layout": {
+    "heroes": [
+      "poster",
+      "split"
+    ],
+    "nav": [
+      "left"
+    ],
+    "features": [
+      "grid"
+    ],
+    "steps": [
+      "numbered"
+    ],
+    "density": "medium",
+    "scale": 1.0
+  },
+  "css": [
+    ".sec:nth-of-type(even) { background-image: radial-gradient(color-mix(in srgb, var(--ink) 14%, transparent) 1.5px, transparent 1.6px); background-size: 22px 22px; }",
+    ".card { border: var(--bw) solid var(--ink); }",
+    ".card:nth-child(4n+1) { box-shadow: 8px 8px 0 var(--m1); } .card:nth-child(4n+2) { box-shadow: 8px 8px 0 var(--m2); } .card:nth-child(4n+3) { box-shadow: 8px 8px 0 var(--m3); } .card:nth-child(4n) { box-shadow: 8px 8px 0 var(--m4); }"
+  ]
+}

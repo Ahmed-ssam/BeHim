@@ -1,0 +1,134 @@
+{
+  "schema": "behim.master/1",
+  "id": "henri-de-toulouse-lautrec",
+  "name": "Henri de Toulouse-Lautrec",
+  "kind": "creator",
+  "years": "1864 to 1901",
+  "mode": "homage_with_distance",
+  "library": "",
+  "basis": "Documented (Wikipedia, read 2026-12-04): posters commissioned for the Moulin Rouge from 1889 and other Paris cafe-concerts; a linear approach that emphasises contours; lithographs combining crayon, brush, spatter and scraper; influence of Japanese woodblock prints; died 1901. Interpreted for the web: the hero as a poster where lettering is part of the picture, flat stone colours with hand-cut edges, a steep floor diagonal, spatter, and a cropped black foreground form.",
+  "architecture": "poster",
+  "kinds": {
+    "software": 1,
+    "product": 2,
+    "service": 2,
+    "place": 3,
+    "culture": 3,
+    "community": 3
+  },
+  "palettes": [
+    {
+      "id": "cabaret",
+      "name": "Cabaret",
+      "colours": {
+        "paper": "#f0e4c8",
+        "yellow": "#e2b33c",
+        "olive": "#6e6a2e",
+        "vermilion": "#c4381e",
+        "black": "#17130f",
+        "flesh": "#ebc9a2",
+        "slate": "#56677e",
+        "ink": "#17130f",
+        "muted": "#4c4337",
+        "accent": "#c4381e",
+        "accent_ink": "#fbf3e2"
+      }
+    },
+    {
+      "id": "absinthe",
+      "name": "Absinthe",
+      "colours": {
+        "paper": "#ece5cc",
+        "yellow": "#d9c25b",
+        "olive": "#4f6b3a",
+        "vermilion": "#b5302a",
+        "black": "#141210",
+        "flesh": "#e7c6a9",
+        "slate": "#3f5b6f",
+        "ink": "#141210",
+        "muted": "#4a4639",
+        "accent": "#b5302a",
+        "accent_ink": "#fbf3e2"
+      }
+    }
+  ],
+  "type": [
+    {
+      "id": "henny-della",
+      "display": {
+        "family": "Henny Penny",
+        "rank": 1153,
+        "role": "display: hand-drawn letters of uneven weight and baseline, like lettering drawn on the stone",
+        "fallback": "'Cooper Black', Georgia, serif",
+        "weight": 400,
+        "tracking": "0",
+        "case": "none",
+        "leading": 1.08,
+        "em": 0.66
+      },
+      "text": {
+        "family": "Della Respira",
+        "rank": 912,
+        "role": "text: a Belle Epoque roman",
+        "fallback": "Georgia, serif"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Henny+Penny&family=Della+Respira&display=swap"
+    },
+    {
+      "id": "galindo-average",
+      "display": {
+        "family": "Galindo",
+        "rank": 1420,
+        "role": "display: chunky hand-cut letters",
+        "fallback": "'Cooper Black', serif",
+        "weight": 400,
+        "tracking": "0",
+        "case": "none",
+        "leading": 1.0,
+        "em": 0.62
+      },
+      "text": {
+        "family": "Average",
+        "rank": 935,
+        "role": "text: an even, readable roman",
+        "fallback": "Georgia, serif"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Galindo&family=Average&display=swap"
+    }
+  ],
+  "devices": [
+    "lettering as part of the picture, set on an uneven baseline",
+    "flat stone colours with hand-cut edges",
+    "a steep floor diagonal with plank lines",
+    "spatter fields where one flat meets another",
+    "a cropped black foreground form at the edge (here the brand initial)",
+    "a red letter printed a little off register behind the black",
+    "a gaslight globe with halo rings",
+    "sections as bills on a wall"
+  ],
+  "avoid": [
+    "redrawing La Goulue, Jane Avril, Aristide Bruant or the Divan Japonais compositions",
+    "the artist's own monogram",
+    "can-can dancers as decoration"
+  ],
+  "motion": "Headline words drop onto the stone one by one with a slight tilt, once.",
+  "fonts_note": "Google Fonts popularity rank, read from fonts.google.com/metadata/fonts on 2026-12-04, out of 1,961 families. Each is marked open source in that metadata and served free by Google Fonts; check its own licence before shipping it outside the web.",
+  "paint": {
+    "named": true,
+    "named_as": "Henri de Toulouse-Lautrec",
+    "manner": "an 1890s Paris colour lithograph poster",
+    "medium": "colour lithography: flat stone colours with crayon and brush line, spatter fields and blank paper showing",
+    "hand": "bold flat shapes with hand-cut edges, expressive black contour drawn with brush and crayon, spatter where one flat colour meets another",
+    "light": "theatrical gaslight; shapes stay flat, without modelling",
+    "composition": "a steep floor diagonal, forms cropped at the edges, one big flat black silhouette in the foreground; the brief's own setting and objects, no recognisable performers",
+    "zone": "left",
+    "zone_tone": "light",
+    "texture": "print",
+    "avoid": [
+      "can-can dancers",
+      "copies of known posters or performers",
+      "any lettering or monogram",
+      "a real person's likeness"
+    ]
+  }
+}

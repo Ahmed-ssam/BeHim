@@ -1,0 +1,82 @@
+/* Gustav Klimt: a square gold panel with a dark window for the words; panels framed in gold with checker borders. */
+body { --wrap: 72rem; background: var(--c-ground); color: var(--c-ink); }
+.m-eyebrow { font-family: var(--f-display); letter-spacing: .32em; font-size: .78rem; color: var(--gold-text); }
+
+.nav { position: relative; background: var(--c-ground); border-bottom: 1px solid var(--gold-text); }
+.nav__in { flex-direction: column; gap: .2rem; padding-block: 1.1rem .5rem; }
+.nav .brand__name { font-size: 1.45rem; letter-spacing: .34em; text-transform: uppercase; color: var(--gold-text); }
+.nav nav { margin: 0; }
+.nav__links { gap: 2.2rem; }
+.nav__links a { font-size: .82rem; letter-spacing: .22em; text-transform: uppercase; }
+.nav__cta { display: none; }
+@media (max-width: 880px) { .nav__in { flex-direction: row; } .nav nav { background: var(--c-ground); border-bottom: 1px solid var(--gold-text); } }
+
+.kl-hero { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: clamp(1rem, 2.5vw, 2.2rem); max-width: 84rem; margin: 0 auto; padding: clamp(1.4rem, 3vw, 2.4rem) clamp(1rem, 4vw, 2.5rem) clamp(3rem, 6vw, 5rem); align-items: stretch; }
+.kl-strip { writing-mode: vertical-rl; font-family: var(--f-display); letter-spacing: .4em; text-transform: uppercase; font-size: .86rem; color: var(--gold-text); text-align: center; border-inline: 1px solid var(--gold-text); padding: 1.2rem .55rem; justify-self: end; }
+.kl-strip--l { transform: rotate(180deg); }
+.kl-strip--r { justify-self: start; }
+.kl-square { position: relative; width: min(calc(100vw - 13rem), calc(100svh - 9rem), 50rem); aspect-ratio: 1 / 1; }
+.kl-square > .art { position: absolute; inset: 0; }
+.kl-window { position: absolute; left: 7%; right: 7%; top: 7%; padding: clamp(1.4rem, 2.6vw, 2.4rem); background: var(--c-ground); color: var(--c-ink); border: 1px solid var(--gold-text); box-shadow: 0 0 0 6px var(--c-ground), 0 0 0 7px color-mix(in srgb, var(--gold-text) 60%, transparent); }
+.kl-window .m-h1 { color: var(--c-ink); }
+.kl-window .m-lead { margin-top: 1.1rem; color: var(--c-muted); font-size: clamp(1rem, .95rem + .3vw, 1.18rem); }
+@media (max-width: 900px) {
+  .kl-hero { grid-template-columns: 1fr; }
+  .kl-strip { writing-mode: horizontal-tb; transform: none; border-inline: 0; border-block: 1px solid var(--gold-text); padding: .5rem; justify-self: stretch; letter-spacing: .24em; font-size: .72rem; }
+  .kl-strip--l { order: 0; } .kl-square { order: 1; width: 100%; } .kl-strip--r { order: 2; }
+  /* the gold and the window share one cell, so the box is as tall as the taller of them and the facts strip follows the gold */
+  .kl-square { display: grid; aspect-ratio: auto; }
+  .kl-square > .art { position: relative; inset: auto; grid-area: 1 / 1; width: 100%; aspect-ratio: 1 / 1; height: auto; }
+  .kl-window { grid-area: 1 / 1; align-self: start; position: relative; left: auto; right: auto; top: auto; width: 90%; margin: 52% auto 0; }
+}
+
+.btn--gold { background: linear-gradient(135deg, var(--c-gold2), var(--c-gold3) 50%, var(--c-gold4)); color: var(--c-black); letter-spacing: .16em; text-transform: uppercase; font-family: var(--f-text); font-weight: 600; font-size: .82rem; }
+.btn--gold:hover { filter: brightness(1.08); }
+.kl-window .btn--quiet, .kl-panel .btn--quiet { color: var(--c-ink); }
+
+.kl-panel { padding: clamp(3rem, 7vw, 6rem) clamp(1rem, 4vw, 2.5rem); }
+.kl-panel .m-sec__in { border: 1px solid var(--gold-text); padding: clamp(1.6rem, 4.4vw, 3.6rem); background: var(--c-panel); margin-top: 14px; }
+.kl-panel .m-sec__in::before { content: ""; position: absolute; inset: 6px; border: 1px solid color-mix(in srgb, var(--gold-text) 45%, transparent); pointer-events: none; }
+.kl-panel .m-sec__in::after { content: ""; position: absolute; left: -1px; right: -1px; top: -15px; height: 14px; background: repeating-conic-gradient(var(--c-black) 0 25%, var(--c-ivory) 0 50%) 0 0 / 14px 14px; border: 1px solid var(--gold-text); }
+.kl-panel .m-h2 { color: var(--gold-text); text-transform: uppercase; letter-spacing: .14em; font-size: clamp(1.5rem, 1rem + 2vw, 2.6rem); }
+.kl-panel .m-intro, .kl-panel .m-item p { color: var(--c-muted); }
+.m-item__num { display: block; font-family: var(--f-display); letter-spacing: .3em; color: var(--gold-text); font-size: .86rem; margin-bottom: .5rem; }
+
+.kl-panel .m-items--features { gap: 0; border: 1px solid color-mix(in srgb, var(--gold-text) 55%, transparent); }
+.kl-panel .m-items--features .m-item { border: 1px solid color-mix(in srgb, var(--gold-text) 30%, transparent); padding: 1.4rem; }
+/* the last tile widens to close the mosaic: a short last row never leaves an empty cell */
+@media (min-width: 620px) and (max-width: 1019px) { .kl-panel .m-items--features[data-cols] > :last-child { grid-column: span var(--last-span-mid); } }
+@media (min-width: 1020px) { .kl-panel .m-items--features[data-cols] > :last-child { grid-column: span var(--last-span); } }
+.kl-panel .m-item__art { width: 6.5rem; aspect-ratio: 1; margin-bottom: 1.1rem; }
+.kl-panel .m-items--steps .m-item__body { display: grid; grid-template-columns: 3.4rem 1fr; gap: 0 1.2rem; }
+.kl-panel .m-items--steps .m-item__num { grid-row: span 2; width: 3.4rem; height: 3.4rem; display: grid; place-items: center; background: linear-gradient(135deg, var(--c-gold1), var(--c-gold3) 55%, var(--c-gold4)); color: var(--c-black); letter-spacing: .08em; margin: 0; }
+
+.kl-band { height: clamp(4rem, 8vw, 7rem); margin: calc(-1 * clamp(1.6rem, 4.4vw, 3.6rem)) calc(-1 * clamp(1.6rem, 4.4vw, 3.6rem)) 2.4rem; overflow: hidden; }
+.m-sec--statement .m-sec__head { margin-bottom: 0; }
+.m-sec--statement .m-statement { color: var(--gold-text); text-transform: uppercase; letter-spacing: .12em; font-size: clamp(1.5rem, 1rem + 2.3vw, 2.9rem); max-width: 30ch; margin: 0 auto; text-align: center; line-height: 1.3; }
+.m-statement mark { color: var(--c-ink); border-bottom: 2px solid var(--gold-text); }
+
+.kl-panel .m-show th { color: var(--gold-text); font-family: var(--f-display); letter-spacing: .18em; text-transform: uppercase; font-weight: 400; font-size: .8rem; border-bottom: 1px solid var(--gold-text); }
+.kl-panel .m-show td { border-bottom: 1px solid color-mix(in srgb, var(--gold-text) 25%, transparent); }
+.kl-panel .m-show figcaption { color: var(--gold-text); font-family: var(--f-display); letter-spacing: .24em; }
+.m-tag { display: inline-block; padding: .1rem .55rem; border: 1px solid var(--gold-text); color: var(--gold-text); font-size: .84rem; }
+
+.kl-panel .m-facts { gap: 0; border: 1px solid color-mix(in srgb, var(--gold-text) 55%, transparent); }
+.kl-panel .m-facts div { padding: 1.3rem; border: 1px solid color-mix(in srgb, var(--gold-text) 28%, transparent); }
+.kl-panel .m-facts dt { color: var(--gold-text); font-family: var(--f-display); letter-spacing: .24em; }
+.kl-panel .m-facts dd { color: var(--c-ink); margin-top: .4rem; }
+.kl-panel .m-faq details, .kl-panel .m-faq details:last-child { border-color: color-mix(in srgb, var(--gold-text) 50%, transparent); }
+.kl-panel .m-faq summary::before { content: ""; flex: none; width: .55rem; height: .55rem; background: var(--gold-text); transform: rotate(45deg); margin-right: 1rem; }
+
+.closing { background: var(--c-ground); color: var(--c-ink); }
+.kl-close-art { height: clamp(6rem, 14vw, 12rem); overflow: hidden; border-block: 1px solid var(--gold-text); }
+.closing .m-h2 { color: var(--gold-text); text-transform: uppercase; letter-spacing: .16em; }
+.closing .foot { border-color: var(--gold-text); }
+.closing .brand__name { color: var(--gold-text); letter-spacing: .3em; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .kl-shine { transform-box: fill-box; animation: kl-shine 3.6s ease-in-out .5s both; }
+  .kl-window { animation: kl-open 1.1s cubic-bezier(.2, .7, .2, 1) both; }
+}
+@keyframes kl-shine { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+@keyframes kl-open { from { opacity: 0; clip-path: inset(0 0 100% 0); } to { opacity: 1; clip-path: inset(0); } }

@@ -69,16 +69,18 @@ as a style direction document.
 ## How it works
 
 <div align="center">
-<img src="assets/pipeline.svg" alt="Nine stages: 1 Understand, 2 Investigate, 3 Select, 4 Style DNA, 5 Approval (a hard gate: you decide), 6 Execute, 7 Critique, 8 Refine (loops back to Critique, up to 3 rounds), 9 Deliver." width="100%">
+<img src="assets/pipeline.svg" alt="Nine stages: 1 Understand, 2 Investigate, 3 Select, 4 Style DNA, 5 Direction (stated, not asked: you steer with your next prompt), 6 Execute, 7 Critique, 8 Refine (loops back to Critique, up to 3 rounds), 9 Deliver." width="100%">
 </div>
 
 1. **Understand** the medium, the audience and what's missing.
 2. **Investigate** your references, and search the curated library.
 3. **Select** a curated style, your references, a custom profile, or a weighted blend.
 4. **Create the Style DNA** and validate it with a script.
-5. **Approval.** You see the direction in plain language (key principles, palette,
-   type, what it will avoid, open uncertainties) and approve, change or re-weight it.
-   No major creative work happens before this.
+5. **Direction.** BeHim decides it and builds straight away; you only type
+   prompts. The result comes with the direction in plain language (key
+   principles, palette, type, what it avoids, open uncertainties), and your next
+   prompt changes anything. Facts you didn't give are marked `[confirm: …]`,
+   never invented.
 6. **Execute** with the one medium engine the job needs.
 7. **Critique** in seven passes: mechanical, render, fidelity, genericness,
    function, honesty and originality. Every finding names its method.
@@ -96,6 +98,7 @@ BeHim/
 │   ├── SKILL.md             entry point (≤ 250 lines)
 │   ├── core/                analysis, Style DNA, blending, originality, provenance, execution, critic
 │   ├── engines/             digital-experience/, brand-graphic/, art-direction/
+│   ├── kit/                 masters/ (six artists' profiles, page architectures and CSS), styles/ (movement web translations), base CSS and motion
 │   ├── library/             37 researched style profiles (.json DNA + .md research), index.json, catalogue.json
 │   ├── references/          colour, hierarchy, typography, accessibility, motion, print
 │   ├── schemas/             JSON Schemas for Style DNA, profiles and blend requests
@@ -123,11 +126,37 @@ More detail: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 - **Two-layer library:** 37 researched profiles, plus a catalogue of 1,591 more
   visual styles known by name, retrieved progressively: search, then open only
   the hits.
+- **Masters, not movements.** Nine masters (Klimt, Hokusai, Toulouse-Lautrec,
+  Beardsley, af Klint, Mucha, Mondrian, Morris, and a Surrealist dreamscape at
+  movement level), each
+  with a sourced profile of the hand, composition, colour and lettering, its
+  own page architecture, generated SVG artwork, a logo mark and a share
+  banner, and rare Google Fonts chosen by measured popularity rank.
+- **Dealt and browser-checked pages.** `deal.py` picks a master for the kind
+  of client, away from recent deals; `compose.py` writes a single-file page;
+  `browser_check.py` checks it in a real Chrome or Edge at four widths.
+- **Painted heroes, art-directed.** BeHim draws in SVG, and an image model
+  paints far better. So BeHim directs: `paint_brief.py` writes the prompt in the
+  master's medium and light, with a calm area kept for the words. You paint it
+  in your own image tool. `compose.py --art` then builds the page around the
+  painting: words where it is calm, colours taken from it, buttons in its
+  medium. `browser_check.py` measures the contrast on the real pixels.
+- **From a prompt to a website, designed as a picture.** An image model
+  can design the whole page at once, art and interface together, but it can't
+  make it work. `mockup_brief.py` writes the prompt with the page's own short
+  words, and `imagegen.py` gets the picture in the background from your free
+  Cloudflare account (connect it once with `--setup cloudflare`, in your own
+  terminal). Without Cloudflare, BeHim composes the page with its own drawn
+  art. Your own image tool and paid APIs (only after you agree to pay) still
+  work. `mockup.py` then rebuilds the picture as real HTML in your Chrome or Edge:
+  it fits free fonts to the lettering, samples the colours, places everything
+  in the picture's own grid with a phone layout, corrects each line against
+  the picture by screenshot, and runs `browser_check.py`.
 - **Three medium engines**, each with translation rules (DNA → medium decisions)
   and pre-delivery checklists.
 - **Visual Critic** with seven passes, severities, three-round refinement and
   claims discipline.
-- **Deterministic helper scripts** (standard library only):
+- **Helper scripts** (standard library only):
 
 | Script | What it does |
 |---|---|
@@ -141,6 +170,15 @@ More detail: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 | `svg_check.py` | Lint an SVG or logo (unsafe content, missing title or viewBox, logo-readiness such as strokes, text and colour count) |
 | `critic_scan.py` | Static scan of a web page for accessibility, generic and off-DNA patterns, and product claims the brief doesn't make |
 | `report_check.py` | Lint an evaluation report for claims it can't back up |
+| `deal.py` | Deal a web direction: a master (default) or a movement style, with palette, type and seed, away from recent deals |
+| `paint_brief.py` | Write the painting brief for a master page: an image prompt with the master's medium, hand, light and palette, the brief's subject, and a calm zone for the words |
+| `art_read.py` | Read a painting in your Chrome or Edge: the calm zone, the text colour and the shade it needs, the focal point, a palette with roles, and any blank strip at the edges |
+| `compose.py` | Compose a single-file page from a content file and a deal or `--master`; `--art IMAGE` makes a painting the hero; `--brand DIR` writes a mark, logo and banner |
+| `browser_check.py` | Check a page in your Chrome or Edge at 1440, 1024, 768 and 390: layout, overlapping text, contrast (on real pixels for text over pictures), targets, fonts, motion; saves screenshots |
+| `mockup_brief.py` | Write the prompts that get a page designed as one picture: the page with its exact short words, a clean copy without the interface, and an optional phone painting |
+| `imagegen.py` | Get those pictures: free from Cloudflare Workers AI once connected (`--setup cloudflare`, `--status`; BeHim stops at 9,000 of the 10,000 free daily neurons), `PROMPTS.md` for your own image tool, or the OpenAI or Gemini image API with your own key, only with `--yes-charge`; checks the pictures' sizes |
+| `mockup.py` | Rebuild a mockup picture as a real page: paints the words out (or uses the clean copy), fits free Google Fonts, samples colours, calibrates every line against the picture by screenshot, and runs `browser_check.py` |
+| `motifs.py` | Draw a movement style's generative SVG motifs from a seed |
 | `validate_library.py`, `build_index.py` | Library checks (maintainers) |
 
 ## The Style Library

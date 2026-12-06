@@ -25,7 +25,7 @@ Read with:
    - In an empty project, prefer plain semantic HTML and CSS, with JavaScript
      only where interaction needs it.
 2. **Get the Style DNA** using the core workflow: library, references,
-   custom profile or blend. Stage 5 approval comes **before** step 7.
+   custom profile or blend. State the direction (stage 5), then go on.
 3. **Translate the DNA into a design spec**, following `translation.md`:
    - color tokens with roles and verified contrast
    - type system and scale

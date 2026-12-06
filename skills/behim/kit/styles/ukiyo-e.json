@@ -1,0 +1,135 @@
+{
+  "schema": "behim.web-style/1",
+  "id": "ukiyo-e",
+  "name": "Ukiyo-e",
+  "profile": "movements/ukiyo-e",
+  "basis": "Documented in the profile: flat, blocked colour, a paper print surface, handcrafted work; outlined forms (research notes). Interpreted for the web: layered outlined hills, flat colour, a serif display face. No seals, no Mount Fuji, no imitation Japanese text.",
+  "interpretation": "Palettes, fonts, shapes, CSS and the motif grammar are BeHim's interpretation of the documented traits in the linked profile, not research.",
+  "kinds": {
+    "software": 1,
+    "product": 3,
+    "service": 2,
+    "place": 3,
+    "culture": 3,
+    "community": 2
+  },
+  "palettes": [
+    {
+      "id": "indigo-vermilion",
+      "name": "Indigo and vermilion on paper",
+      "dark": false,
+      "bg": "#f3ead8",
+      "surface": "#e8dbc0",
+      "ink": "#1d2433",
+      "muted": "#4f5564",
+      "accent": "#b53b24",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#c8442b",
+        "#23406e",
+        "#6f91b3",
+        "#b9cbd6"
+      ]
+    },
+    {
+      "id": "pine-ochre",
+      "name": "Pine and ochre",
+      "dark": false,
+      "bg": "#f1e7d0",
+      "surface": "#e5d8ba",
+      "ink": "#20261f",
+      "muted": "#525a4f",
+      "accent": "#8f4d1d",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#b5652a",
+        "#2f4f3a",
+        "#6f8f6a",
+        "#c9c39a"
+      ]
+    },
+    {
+      "id": "night-indigo",
+      "name": "Night indigo",
+      "dark": true,
+      "bg": "#141c2b",
+      "surface": "#1d2840",
+      "ink": "#f1e7d0",
+      "muted": "#b3ad9d",
+      "accent": "#e0613f",
+      "accent_ink": "#141c2b",
+      "motif": [
+        "#e0613f",
+        "#3d5f94",
+        "#7f9fc4",
+        "#c9d6e2"
+      ]
+    }
+  ],
+  "type": [
+    {
+      "id": "mincho",
+      "display": "\"Hiragino Mincho ProN\", \"Yu Mincho\", \"Palatino Linotype\", \"Book Antiqua\", Georgia, serif",
+      "text": "Georgia, \"Times New Roman\", serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 600,
+      "display_tracking": "0em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 1.08,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Shippori Mincho\"",
+        "text": "\"Shippori Mincho\"",
+        "href": "https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700&display=swap"
+      },
+      "em": 0.53
+    },
+    {
+      "id": "oldstyle",
+      "display": "\"Palatino Linotype\", Palatino, \"Book Antiqua\", Georgia, serif",
+      "text": "\"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 600,
+      "display_tracking": "-0.01em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 1.06,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Shippori Mincho\"",
+        "text": "\"Source Sans 3\"",
+        "href": "https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700&family=Source+Sans+3:wght@400;600&display=swap"
+      },
+      "em": 0.52
+    }
+  ],
+  "shape": {
+    "radius": "2px",
+    "border": "2px",
+    "shadow": "none",
+    "rule": "2px"
+  },
+  "layout": {
+    "heroes": [
+      "split",
+      "poster"
+    ],
+    "nav": [
+      "left"
+    ],
+    "features": [
+      "grid",
+      "rows"
+    ],
+    "steps": [
+      "line"
+    ],
+    "density": "medium",
+    "scale": 0.94
+  },
+  "css": [
+    ".card, .hero__art, .showcase__frame { border: var(--bw) solid var(--ink); }",
+    ".card { background: var(--surface); }"
+  ]
+}

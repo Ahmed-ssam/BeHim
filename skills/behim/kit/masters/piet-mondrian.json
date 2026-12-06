@@ -1,0 +1,148 @@
+{
+  "schema": "behim.master/1",
+  "id": "piet-mondrian",
+  "name": "Piet Mondrian",
+  "kind": "creator",
+  "years": "1872 to 1944; grid compositions from about 1918",
+  "mode": "homage_with_distance",
+  "library": "creators/piet-mondrian",
+  "basis": "Documented (Wikipedia and Tate, read 2026-12-04 and 2026-12-05): three primary colours, black, white and grey, and only horizontal and vertical lines; thick black lines around 1920 to 1921, later thinner, with some early lines stopping short of the edge and later ones running to it; fewer, larger planes with more white over time; square canvases turned 45 degrees (lozenges) from the mid-1920s; in New York, coloured lines and lines broken into small coloured blocks, after the city grid and boogie-woogie; coloured paper rearranged on his studio walls. Interpreted for the web: the page is one composition of unequal planes; words live in the white planes.",
+  "architecture": "composition",
+  "kinds": {
+    "software": 3,
+    "product": 2,
+    "service": 2,
+    "place": 1,
+    "culture": 3,
+    "community": 1
+  },
+  "palettes": [
+    {
+      "id": "primaries",
+      "name": "Primaries on white",
+      "colours": {
+        "white": "#f6f4ee",
+        "paper": "#f6f4ee",
+        "ground": "#f6f4ee",
+        "black": "#111111",
+        "ink": "#111111",
+        "line": "#111111",
+        "red": "#c22a22",
+        "yellow": "#f1c232",
+        "blue": "#23439b",
+        "grey": "#d6d4cd",
+        "muted": "#474641",
+        "accent": "#111111",
+        "accent_ink": "#f6f4ee"
+      }
+    },
+    {
+      "id": "new-york",
+      "name": "Yellow lines (the late manner)",
+      "colours": {
+        "white": "#f3f0e6",
+        "paper": "#f3f0e6",
+        "ground": "#f3f0e6",
+        "black": "#1a1a1a",
+        "ink": "#1a1a1a",
+        "line": "#e8b91c",
+        "red": "#c63a2f",
+        "yellow": "#e8b91c",
+        "blue": "#2f5ba6",
+        "grey": "#c9c6bd",
+        "muted": "#47443d",
+        "accent": "#1a1a1a",
+        "accent_ink": "#f3f0e6"
+      }
+    }
+  ],
+  "type": [
+    {
+      "id": "lexend",
+      "display": {
+        "family": "Lexend Mega",
+        "rank": 1336,
+        "role": "display: a wide, even geometric sans that lies flat along a line",
+        "fallback": "Verdana, sans-serif",
+        "weight": 500,
+        "tracking": "-0.02em",
+        "case": "none",
+        "leading": 1.08,
+        "em": 0.78
+      },
+      "text": {
+        "family": "Duru Sans",
+        "rank": 1098,
+        "role": "text: a plain, open sans",
+        "fallback": "Verdana, sans-serif"
+      },
+      "accent": {
+        "family": "Reddit Mono",
+        "rank": 1029,
+        "role": "accent: numbers and labels, set like measurements",
+        "fallback": "monospace"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Lexend+Mega:wght@300..800&family=Duru+Sans&family=Reddit+Mono:wght@400..700&display=swap"
+    },
+    {
+      "id": "nova",
+      "display": {
+        "family": "Nova Square",
+        "rank": 997,
+        "role": "display: letters built from squared strokes",
+        "fallback": "Verdana, sans-serif",
+        "weight": 400,
+        "tracking": "0.01em",
+        "case": "none",
+        "leading": 1.08,
+        "em": 0.66
+      },
+      "text": {
+        "family": "Average Sans",
+        "rank": 807,
+        "role": "text: a quiet humanist sans",
+        "fallback": "Verdana, sans-serif"
+      },
+      "accent": {
+        "family": "Reddit Mono",
+        "rank": 1029,
+        "role": "accent: numbers and labels",
+        "fallback": "monospace"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Nova+Square&family=Average+Sans&family=Reddit+Mono:wght@400..700&display=swap"
+    }
+  ],
+  "devices": [
+    "one composition of unequal planes; words live in the white planes",
+    "black lines of one weight that run to the edges",
+    "most planes white, a few grey, one to three primary",
+    "asymmetric balance: the largest plane is never centred",
+    "a lozenge: a square turned 45 degrees",
+    "the late manner: coloured lines broken into small blocks"
+  ],
+  "avoid": [
+    "recreating any composition, lozenge or boogie-woogie painting",
+    "diagonals, curves, gradients, shadows and rounded corners",
+    "primaries as text colours, or text on red or blue",
+    "centred, symmetrical grids"
+  ],
+  "motion": "Planes fill with colour one after another, as if placed by hand, once.",
+  "fonts_note": "Google Fonts popularity rank, read from fonts.google.com/metadata/fonts on 2026-12-04, out of 1,961 families. Each is marked open source in that metadata and served free by Google Fonts; check its own licence before shipping it outside the web.",
+  "paint": {
+    "named": false,
+    "manner": "a De Stijl abstract painting built only from horizontal and vertical lines",
+    "medium": "oil on canvas: the black lines flattest, coloured planes brushed in one direction, the whites built up in layers",
+    "hand": "straight black lines of one weight running to the edges, enclosing unequal rectangles; most rectangles white, a few grey, one to three in pure red, yellow or blue",
+    "light": "none: flat, even gallery light",
+    "composition": "asymmetric balance of unequal rectangles; the largest white plane left of centre and empty",
+    "zone": "left",
+    "zone_tone": "light",
+    "texture": "flat",
+    "avoid": [
+      "diagonals",
+      "curves",
+      "gradients and shadows",
+      "copies of any known composition or lozenge"
+    ]
+  }
+}

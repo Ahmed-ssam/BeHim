@@ -1,0 +1,161 @@
+{
+  "schema": "behim.master/1",
+  "id": "surrealist-dreamscape",
+  "name": "Surrealist dreamscape",
+  "kind": "movement",
+  "years": "1924 to the 1950s",
+  "mode": "homage_with_distance",
+  "library": "movements/surrealism",
+  "why_not_a_person": "The painters most people picture here (Dali, Magritte, Tanguy) have protected estates, so BeHim's originality policy keeps them principle-only. This master works at movement level: devices shared across Surrealism, never one painter's signature motifs (no melting clocks, bowler hats, floating apples).",
+  "basis": "Documented in the library profile (Tate; Wikipedia): surprise, unexpected juxtapositions, illogical or dreamlike scenes, the uncanny. Interpreted for the web: a deep illusionistic plain, a low sun raking long shadows, small hard objects against soft cloth, an opening that holds the night, the brief's own objects placed where they should not be.",
+  "architecture": "plain",
+  "kinds": {
+    "software": 2,
+    "product": 3,
+    "service": 2,
+    "place": 2,
+    "culture": 3,
+    "community": 1
+  },
+  "palettes": [
+    {
+      "id": "dusk",
+      "name": "Dusk on the plain",
+      "colours": {
+        "sky_top": "#22345f",
+        "sky_mid": "#4c6590",
+        "glow": "#f0d9a8",
+        "plain_far": "#c7955a",
+        "plain_near": "#6e4424",
+        "shadow": "#2b1d16",
+        "stone": "#e9dcc3",
+        "cloth": "#f4efe4",
+        "night": "#0f1a33",
+        "star": "#f3e6c4",
+        "ink": "#1c1814",
+        "paper": "#f6efe0",
+        "muted": "#584c40",
+        "accent": "#22345f",
+        "accent_ink": "#f6efe0"
+      }
+    },
+    {
+      "id": "noon",
+      "name": "White noon",
+      "colours": {
+        "sky_top": "#5f8db3",
+        "sky_mid": "#b5ccd8",
+        "glow": "#f4efd9",
+        "plain_far": "#d6bf96",
+        "plain_near": "#9a6f45",
+        "shadow": "#3f3038",
+        "stone": "#efe6d3",
+        "cloth": "#ffffff",
+        "night": "#1b2440",
+        "star": "#f5ecd2",
+        "ink": "#1d1a17",
+        "paper": "#faf6ec",
+        "muted": "#5a544c",
+        "accent": "#7f2b1b",
+        "accent_ink": "#faf6ec"
+      }
+    }
+  ],
+  "type": [
+    {
+      "id": "kalnia-fanwood",
+      "display": {
+        "family": "Kalnia",
+        "rank": 1025,
+        "role": "display: a high-contrast theatrical didone; the hairlines read as hyper-precise finish",
+        "fallback": "Didot, 'Bodoni 72', Georgia, serif",
+        "weight": 300,
+        "tracking": "0.01em",
+        "case": "none",
+        "leading": 1.02,
+        "em": 0.56
+      },
+      "text": {
+        "family": "Fanwood Text",
+        "rank": 875,
+        "role": "text: a quiet old-style roman with italic, like a catalogue entry",
+        "fallback": "Georgia, 'Times New Roman', serif"
+      },
+      "accent": {
+        "family": "Monsieur La Doulaise",
+        "rank": 716,
+        "role": "accent: copperplate flourish for figure numbers only, never for a signature",
+        "fallback": "cursive"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Kalnia:wdth,wght@100..125,100..700&family=Fanwood+Text:ital@0;1&family=Monsieur+La+Doulaise&display=swap"
+    },
+    {
+      "id": "castoro-linden",
+      "display": {
+        "family": "Castoro Titling",
+        "rank": 1390,
+        "role": "display: inscriptional capitals, monumental and still",
+        "fallback": "'Trajan Pro', Georgia, serif",
+        "weight": 400,
+        "tracking": "0.06em",
+        "case": "upper",
+        "leading": 1.05,
+        "em": 0.74
+      },
+      "text": {
+        "family": "Linden Hill",
+        "rank": 1419,
+        "role": "text: a warm 1920s book face with italic",
+        "fallback": "Georgia, serif"
+      },
+      "accent": {
+        "family": "Monsieur La Doulaise",
+        "rank": 716,
+        "role": "accent: figure numbers",
+        "fallback": "cursive"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Castoro+Titling&family=Linden+Hill:ital@0;1&family=Monsieur+La+Doulaise&display=swap"
+    }
+  ],
+  "devices": [
+    "a deep plain with a horizon low enough to leave a vast sky",
+    "a low sun: every shadow is many times longer than its object, all raked the same way",
+    "small hard objects (block, sphere, wall, stair) set far apart in silence",
+    "soft against hard: cloth laid over stone",
+    "an opening (door, window) that holds the night in daylight",
+    "a shadow whose object is out of frame",
+    "a day passing down the page: noon at the top, night at the close",
+    "figure numbers in copperplate, captions like a museum catalogue"
+  ],
+  "avoid": [
+    "melting clocks, bowler hats, floating apples, crutches, elephants on stilts, lobster telephones, ants: specific artists' signature motifs",
+    "steeply receding arcades with mannequins (Metaphysical painting's signature)",
+    "copying any painting's composition",
+    "purple-blue tech gradients",
+    "a dreamy blur instead of hard, precise light"
+  ],
+  "motion": "Shadows lengthen as the page loads; the sky darkens from noon to night as you scroll. Nothing loops.",
+  "fonts_note": "Google Fonts popularity rank, read from fonts.google.com/metadata/fonts on 2026-12-04, out of 1,961 families. Each is marked open source in that metadata and served free by Google Fonts; check its own licence before shipping it outside the web.",
+  "paint": {
+    "named": false,
+    "manner": "a Surrealist dream painting of the 1930s, made with the movement's shared methods",
+    "medium": "oil on panel with a smooth, glazed academic finish: brushwork almost invisible",
+    "hand": "hyper-precise, hard-edged rendering of impossible things; meticulous small objects against a vast smooth sky",
+    "light": "a low sun raking from one side: every shadow is many times longer than its object and all fall the same way; a clear, deepening sky",
+    "composition": "a deep empty plain under a low horizon and a vast sky; a few hard objects from the brief's own world set far apart in silence; one dreamlike juxtaposition (soft against hard, an opening that holds the night in daylight, a shadow whose object is out of frame)",
+    "zone": "left",
+    "zone_tone": "dark",
+    "texture": "glaze",
+    "avoid": [
+      "melting or soft clocks",
+      "ants",
+      "crutches",
+      "elephants or animals on long thin legs",
+      "men in bowler hats",
+      "floating apples",
+      "lobster telephones",
+      "moustached faces or any real person's likeness",
+      "receding arcades with mannequins"
+    ]
+  }
+}

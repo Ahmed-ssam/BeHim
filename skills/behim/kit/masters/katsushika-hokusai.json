@@ -1,0 +1,141 @@
+{
+  "schema": "behim.master/1",
+  "id": "katsushika-hokusai",
+  "name": "Katsushika Hokusai",
+  "kind": "creator",
+  "years": "1760 to 1849",
+  "mode": "homage_with_distance",
+  "library": "movements/ukiyo-e",
+  "basis": "Documented (Wikipedia, read 2026-12-04): an ukiyo-e artist; the series Thirty-Six Views of Mount Fuji, its first print dated c. 1829-1832; influenced van Gogh and Monet during Japonisme; died 1849. Interpreted for the web: the page as an album of prints on fibrous paper; a key block of outlines with colour blocks printed in order, slightly off register; graded bokashi skies, mist bands, wood grain, a title cartouche and a red seal.",
+  "architecture": "album",
+  "kinds": {
+    "software": 2,
+    "product": 2,
+    "service": 2,
+    "place": 3,
+    "culture": 3,
+    "community": 2
+  },
+  "palettes": [
+    {
+      "id": "prussian",
+      "name": "Prussian blue and paper",
+      "colours": {
+        "paper": "#efe5cf",
+        "paper_shade": "#e3d5b6",
+        "ink": "#1d1b18",
+        "prussian": "#1f3d5e",
+        "prussian_mid": "#4f7393",
+        "prussian_pale": "#a9bfcc",
+        "sky": "#dfe4dc",
+        "mist": "#e9c9ad",
+        "ochre": "#c79a52",
+        "green": "#8d9b6a",
+        "seal": "#b3302a",
+        "muted": "#5c5448",
+        "accent": "#b3302a",
+        "accent_ink": "#fbf5e8"
+      }
+    },
+    {
+      "id": "indigo-dusk",
+      "name": "Indigo dusk",
+      "colours": {
+        "paper": "#ebe0c8",
+        "paper_shade": "#ddcfb0",
+        "ink": "#1b1917",
+        "prussian": "#253552",
+        "prussian_mid": "#5d6f93",
+        "prussian_pale": "#b6bfd3",
+        "sky": "#f0d9c4",
+        "mist": "#d8b9c3",
+        "ochre": "#b98a4a",
+        "green": "#7e8c63",
+        "seal": "#a8291f",
+        "muted": "#584f45",
+        "accent": "#a8291f",
+        "accent_ink": "#fbf5e8"
+      }
+    }
+  ],
+  "type": [
+    {
+      "id": "zen-antique-kaisei",
+      "display": {
+        "family": "Zen Antique",
+        "rank": 824,
+        "role": "display: an antique mincho with sturdy, slightly irregular Latin, like type set for a woodblock title",
+        "fallback": "'Yu Mincho', Georgia, serif",
+        "weight": 400,
+        "tracking": "0.01em",
+        "case": "none",
+        "leading": 1.12,
+        "em": 0.6
+      },
+      "text": {
+        "family": "Kaisei Opti",
+        "rank": 856,
+        "role": "text: a calm mincho with readable Latin",
+        "fallback": "'Yu Mincho', Georgia, serif"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Zen+Antique&family=Kaisei+Opti:wght@400;500;700&display=swap"
+    },
+    {
+      "id": "syuku-hina",
+      "display": {
+        "family": "Yuji Syuku",
+        "rank": 777,
+        "role": "display: brush-edged mincho with wide, airy Latin",
+        "fallback": "'Yu Mincho', Georgia, serif",
+        "weight": 400,
+        "tracking": "0.08em",
+        "case": "none",
+        "leading": 1.1,
+        "em": 0.66
+      },
+      "text": {
+        "family": "Hina Mincho",
+        "rank": 697,
+        "role": "text: a fine-lined mincho with old-style Latin",
+        "fallback": "'Yu Mincho', Georgia, serif"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Yuji+Syuku&family=Hina+Mincho&display=swap"
+    }
+  ],
+  "devices": [
+    "each section is a print with a keyline border and a wide paper margin",
+    "a title cartouche with a double rule; a red seal with the brand initial",
+    "colour blocks a little off register from the key block",
+    "ichimonji bokashi: a dark band graded into the top of the sky",
+    "mist bands with rounded ends crossing the scene",
+    "white foam lines inside the waves, spray as dots",
+    "wood grain in flat skies; paper fibre over everything",
+    "the printing order as motion: key block first, then each colour block"
+  ],
+  "avoid": [
+    "redrawing The Great Wave off Kanagawa's claw wave or Fine Wind, Clear Morning's red mountain",
+    "brush-script fonts pretending to be Japanese",
+    "cherry blossoms and torii gates as decoration"
+  ],
+  "motion": "The print pulls itself: outlines first, then the colour blocks one by one. Nothing loops.",
+  "fonts_note": "Google Fonts popularity rank, read from fonts.google.com/metadata/fonts on 2026-12-04, out of 1,961 families. Each is marked open source in that metadata and served free by Google Fonts; check its own licence before shipping it outside the web.",
+  "paint": {
+    "named": true,
+    "named_as": "Katsushika Hokusai",
+    "manner": "an Edo-period Japanese woodblock landscape print",
+    "medium": "a colour woodblock print on fibrous paper: a black key block of outlines, flat colour blocks printed a little off register",
+    "hand": "crisp key-block outlines, flat colour, Prussian blue graded into the top of the sky (bokashi), mist bands with rounded ends, white foam lines in water, visible wood grain and paper fibre",
+    "light": "no cast shadows: flat, even daylight; depth from overlapping planes, mist and graded colour",
+    "composition": "a landscape from the brief's own world with a strong diagonal or a framing foreground form; small figures at work if any, seen from afar, no faces",
+    "zone": "top",
+    "zone_tone": "light",
+    "texture": "print",
+    "avoid": [
+      "a great curling wave with claw-like foam",
+      "a red mountain",
+      "Mount Fuji unless the brief is about it",
+      "cherry blossoms or torii gates as decoration",
+      "any Japanese or other writing, seals or signatures"
+    ]
+  }
+}

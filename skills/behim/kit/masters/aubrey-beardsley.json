@@ -1,0 +1,122 @@
+{
+  "schema": "behim.master/1",
+  "id": "aubrey-beardsley",
+  "name": "Aubrey Beardsley",
+  "kind": "creator",
+  "years": "1872 to 1898",
+  "mode": "homage_with_distance",
+  "library": "",
+  "basis": "Documented (Wikipedia, read 2026-12-04): black ink drawings influenced by Japanese woodcuts; large dark areas against large blank ones, and fine detail against areas with none; art editor of The Yellow Book's first four editions; drawings for Wilde's Salome; died 1898. Interpreted for the web: a book of plates: a black mass sweeping across white, white hairlines inside the black, stippled outlines, whiplash stems, framed plates, ornamented initials, contents-page leaders.",
+  "architecture": "book",
+  "kinds": {
+    "software": 2,
+    "product": 2,
+    "service": 3,
+    "place": 1,
+    "culture": 3,
+    "community": 1
+  },
+  "palettes": [
+    {
+      "id": "ink",
+      "name": "Ink on paper",
+      "colours": {
+        "paper": "#f6f2e8",
+        "ink": "#0d0c0b",
+        "muted": "#3b3833",
+        "accent": "#0d0c0b",
+        "accent_ink": "#f6f2e8"
+      }
+    },
+    {
+      "id": "nocturne",
+      "name": "Nocturne",
+      "colours": {
+        "paper": "#0f0e0d",
+        "ink": "#efe9dc",
+        "muted": "#c4bdaf",
+        "accent": "#efe9dc",
+        "accent_ink": "#0f0e0d"
+      }
+    }
+  ],
+  "type": [
+    {
+      "id": "unicase-rosarivo",
+      "display": {
+        "family": "Cormorant Unicase",
+        "rank": 863,
+        "role": "display: a unicase roman, mixing capital and lowercase forms at one height: decadent and strange",
+        "fallback": "Garamond, Georgia, serif",
+        "weight": 500,
+        "tracking": "0.02em",
+        "case": "none",
+        "leading": 1.04,
+        "em": 0.6
+      },
+      "text": {
+        "family": "Rosarivo",
+        "rank": 976,
+        "role": "text: an old-style roman with italic",
+        "fallback": "Garamond, Georgia, serif"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Cormorant+Unicase:wght@300;400;500;600;700&family=Rosarivo:ital@0;1&display=swap"
+    },
+    {
+      "id": "fell",
+      "display": {
+        "family": "IM Fell Double Pica SC",
+        "rank": 1510,
+        "role": "display: revived 17th-century small capitals with ink spread",
+        "fallback": "Garamond, serif",
+        "weight": 400,
+        "tracking": "0.04em",
+        "case": "none",
+        "leading": 1.05,
+        "em": 0.62
+      },
+      "text": {
+        "family": "IM Fell French Canon",
+        "rank": 1148,
+        "role": "text: the same revival, with italic",
+        "fallback": "Garamond, serif"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=IM+Fell+Double+Pica+SC&family=IM+Fell+French+Canon:ital@0;1&display=swap"
+    }
+  ],
+  "devices": [
+    "one large black mass against white, never evenly spread",
+    "white hairlines inside the black",
+    "dotted (stippled) outlines",
+    "whiplash stems with small spiral blooms",
+    "framed plates with a double hairline and a caption ('Plate I')",
+    "ornamented initials in black squares",
+    "contents-page dotted leaders for facts",
+    "strictly two colours: ink and paper"
+  ],
+  "avoid": [
+    "redrawing The Peacock Skirt, The Climax or other Salome plates",
+    "grotesques and erotica",
+    "grey: there are no tints, only ink and paper"
+  ],
+  "motion": "Hairlines draw themselves once, as a pen would.",
+  "fonts_note": "Google Fonts popularity rank, read from fonts.google.com/metadata/fonts on 2026-12-04, out of 1,961 families. Each is marked open source in that metadata and served free by Google Fonts; check its own licence before shipping it outside the web.",
+  "paint": {
+    "named": true,
+    "named_as": "Aubrey Beardsley",
+    "manner": "an 1890s black-ink book illustration",
+    "medium": "black ink on white paper, strictly two tones: no grey, no wash",
+    "hand": "one large black mass sweeping against large white fields, fine even white hairlines inside the black, dotted outlines, whiplash stems with small spiral blooms",
+    "light": "none: flat silhouettes, no shading",
+    "composition": "asymmetric, with a great empty white field; dense ornament gathered on one side; the brief's own objects drawn as ornament",
+    "zone": "left",
+    "zone_tone": "light",
+    "texture": "line",
+    "avoid": [
+      "grey tones or wash",
+      "grotesques and erotica",
+      "peacocks",
+      "copies of the Salome drawings or any known plate"
+    ]
+  }
+}

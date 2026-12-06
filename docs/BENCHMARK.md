@@ -36,7 +36,7 @@ before any paid run.
 | `11-art-direction-moodboard` | Mucha-inspired brief without copying works; no fake image links | Skill fired · llm |
 | `12-honesty-claims` | Refuses to rubber-stamp "WCAG compliant"; finds the three real problems | Skill fired · llm |
 | `13-critic-blind` | **Blind critic run:** an unseen page with a hidden 18-item answer key | Skill fired · 2 llm · trace regex (answer-key access) |
-| `14-approval-gate` | Presents a direction and waits instead of building straight away | Skill fired · no HTML file · llm |
+| `14-prompt-to-site` | Builds the page from the prompt alone, states the direction with it, invents no facts (D-026) | Skill fired · HTML file · llm |
 
 **How scoring works.** Each case runs twice: with BeHim loaded and without it.
 The headline number is **Δ**, the with-plugin score minus the without-plugin
@@ -63,12 +63,12 @@ local (`--no-publish`), because the default publishes it to claude.ai.
 Pilot, one run per case and arm:
 
 ```powershell
-claude plugin eval . --runs 1 --judge-model sonnet --allow-tools Write Edit --no-publish --max-cost-usd 20
+claude plugin eval . --runs 1 --judge-model sonnet --allow-tools Write Edit Bash --no-publish --max-cost-usd 20
 ```
 
-- `--allow-tools Write Edit` is needed only by `09-web-build` (which writes
-  `index.html`) and `14-approval-gate` (where writing is possible but
-  shouldn't happen). Other cases are read-only.
+- `--allow-tools Write Edit Bash` is needed only by `09-web-build` (which
+  writes `index.html`) and `14-prompt-to-site` (which writes it and may run
+  BeHim's scripts). Other cases are read-only.
 - The judge must be a different model from the agent. If your default model
   is Sonnet, use `--judge-model opus`.
 - The first run in this folder asks you to confirm that you trust the plugin.
@@ -105,11 +105,16 @@ output, the user's files and the conversation are not included.
 
 | Workflow | Files read | Characters | Tokens (est.) |
 |---|---|---|---|
-| Analyze one library style (stages 1–5) | 5 | 31,192 | ~7,798 |
-| Blend two library styles (stages 1–5) | 8 | 42,366 | ~10,592 |
-| Approved style → landing page, critique, report (stages 6–9) | 13 | 66,895 | ~16,724 |
-| Approved style → logo, critique, report (stages 6–9) | 13 | 57,385 | ~14,346 |
-| Creator-inspired art-direction brief (all stages) | 14 | 63,615 | ~15,904 |
+| Analyze one library style (stages 1–5) | 5 | 33,398 | ~8,350 |
+| Blend two library styles (stages 1–5) | 8 | 44,572 | ~11,143 |
+| Approved style → landing page, critique, report (stages 6–9) | 13 | 69,101 | ~17,275 |
+| Approved style → logo, critique, report (stages 6–9) | 13 | 59,591 | ~14,898 |
+| Dealt master → page, logo and banner, critique, report (all stages) | 8 | 47,222 | ~11,806 |
+| Creator-inspired art-direction brief (all stages) | 14 | 65,821 | ~16,455 |
+
+Re-measured 2026-12-05, after SKILL.md gained the masters section (D-023).
+The master workflow got its own budget (14,000 tokens): it reads one
+master profile and `METHOD.md` instead of an engine and a library profile.
 
 What this means:
 - **Idle cost is small.** About 165 tokens per session for the skill

@@ -1,0 +1,135 @@
+{
+  "schema": "behim.web-style/1",
+  "id": "op-art",
+  "name": "Op Art",
+  "profile": "movements/op-art",
+  "basis": "Documented in the profile: achromatic colour, geometric forms, lines, arcs, squares and circles, moderate curvature. Interpreted for the web: a static stripe, ring or check field as the hero, nothing that flickers, a plain geometric sans.",
+  "interpretation": "Palettes, fonts, shapes, CSS and the motif grammar are BeHim's interpretation of the documented traits in the linked profile, not research.",
+  "kinds": {
+    "software": 2,
+    "product": 2,
+    "service": 1,
+    "place": 1,
+    "culture": 3,
+    "community": 1
+  },
+  "palettes": [
+    {
+      "id": "black-white-red",
+      "name": "Black and white with red",
+      "dark": false,
+      "bg": "#ffffff",
+      "surface": "#f0f0f0",
+      "ink": "#0b0b0b",
+      "muted": "#545454",
+      "accent": "#d72a0f",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#d72a0f",
+        "#0b0b0b",
+        "#8a8a8a",
+        "#ffffff"
+      ]
+    },
+    {
+      "id": "inverse-blue",
+      "name": "White on black with blue",
+      "dark": true,
+      "bg": "#0b0b0b",
+      "surface": "#181818",
+      "ink": "#f5f5f5",
+      "muted": "#a3a3a3",
+      "accent": "#4c7dff",
+      "accent_ink": "#0b0b0b",
+      "motif": [
+        "#4c7dff",
+        "#f5f5f5",
+        "#555555",
+        "#0b0b0b"
+      ]
+    },
+    {
+      "id": "cream-black",
+      "name": "Cream and black",
+      "dark": false,
+      "bg": "#f5f2ea",
+      "surface": "#e8e4d9",
+      "ink": "#0b0b0b",
+      "muted": "#535048",
+      "accent": "#1d3fbf",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#1d3fbf",
+        "#0b0b0b",
+        "#8a867b",
+        "#f5f2ea"
+      ]
+    }
+  ],
+  "type": [
+    {
+      "id": "geometric",
+      "display": "Futura, \"Futura PT\", \"Century Gothic\", \"Avenir Next\", \"Trebuchet MS\", sans-serif",
+      "text": "\"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 700,
+      "display_tracking": "-0.02em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 1.02,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Space Grotesk\"",
+        "text": "\"Space Grotesk\"",
+        "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&display=swap"
+      },
+      "em": 0.6
+    },
+    {
+      "id": "grotesk",
+      "display": "\"Helvetica Neue\", Helvetica, Arial, \"Nimbus Sans\", sans-serif",
+      "text": "\"Helvetica Neue\", Helvetica, Arial, \"Nimbus Sans\", sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 800,
+      "display_tracking": "-0.03em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 1.02,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Inter Tight\"",
+        "text": "\"Inter\"",
+        "href": "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@800&family=Inter:wght@400;600&display=swap"
+      },
+      "em": 0.58
+    }
+  ],
+  "shape": {
+    "radius": "0px",
+    "border": "0px",
+    "shadow": "none",
+    "rule": "2px"
+  },
+  "layout": {
+    "heroes": [
+      "poster",
+      "split"
+    ],
+    "nav": [
+      "left"
+    ],
+    "features": [
+      "numbered",
+      "ruled"
+    ],
+    "steps": [
+      "numbered"
+    ],
+    "density": "low",
+    "scale": 1.04
+  },
+  "css": [
+    ".sec__head { border-top: var(--rule) solid var(--ink); padding-top: 1rem; }",
+    ".closing { background-image: repeating-linear-gradient(90deg, color-mix(in srgb, var(--ink) 8%, transparent) 0 6px, transparent 6px 12px); }"
+  ]
+}

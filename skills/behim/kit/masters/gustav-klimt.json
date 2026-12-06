@@ -1,0 +1,145 @@
+{
+  "schema": "behim.master/1",
+  "id": "gustav-klimt",
+  "name": "Gustav Klimt",
+  "kind": "creator",
+  "years": "1862 to 1918; golden phase about 1898 to 1910",
+  "mode": "homage_with_distance",
+  "library": "catalogue: vienna-secession",
+  "basis": "Documented (Wikipedia, read 2026-12-04): founding member and president of the Vienna Secession in 1897; a golden phase in which many works include gold leaf; trips to Venice and Ravenna, known for mosaics, likely inspired the gold technique; died 1918. Interpreted for the web: gold laid as leaf in slightly crooked squares, ornament set into the gold in streams, a dark flat window where the words live, square formats, Secession-style lettering.",
+  "architecture": "gilded",
+  "kinds": {
+    "software": 1,
+    "product": 3,
+    "service": 2,
+    "place": 2,
+    "culture": 3,
+    "community": 1
+  },
+  "palettes": [
+    {
+      "id": "gold-night",
+      "name": "Gold on night",
+      "colours": {
+        "ground": "#15110b",
+        "panel": "#221b12",
+        "gold1": "#7d5b17",
+        "gold2": "#c69c3a",
+        "gold3": "#f1d87e",
+        "gold4": "#a37a28",
+        "ivory": "#f2e8cc",
+        "black": "#0b0906",
+        "oxblood": "#7a2a1d",
+        "malachite": "#2e6a4d",
+        "lapis": "#2b4f8c",
+        "rose": "#d8a3a0",
+        "ink": "#f2e8cc",
+        "paper": "#15110b",
+        "muted": "#cdbf9b",
+        "accent": "#f1d87e",
+        "accent_ink": "#15110b"
+      }
+    },
+    {
+      "id": "ivory-gold",
+      "name": "Ivory and gold",
+      "colours": {
+        "ground": "#efe6cf",
+        "panel": "#f8f2e1",
+        "gold1": "#7d5b17",
+        "gold2": "#c69c3a",
+        "gold3": "#f1d87e",
+        "gold4": "#a37a28",
+        "ivory": "#f8f2e1",
+        "black": "#14100a",
+        "oxblood": "#7a2a1d",
+        "malachite": "#2e6a4d",
+        "lapis": "#2b4f8c",
+        "rose": "#d8a3a0",
+        "ink": "#1d160c",
+        "paper": "#efe6cf",
+        "muted": "#5a4c35",
+        "accent": "#1d160c",
+        "accent_ink": "#f1d87e"
+      }
+    }
+  ],
+  "type": [
+    {
+      "id": "megrim-wittgenstein",
+      "display": {
+        "family": "Megrim",
+        "rank": 898,
+        "role": "display: thin squared capitals in the spirit of Viennese Secession lettering",
+        "fallback": "'Poiret One', 'Futura', sans-serif",
+        "weight": 400,
+        "tracking": "0.14em",
+        "case": "upper",
+        "leading": 1.08,
+        "em": 0.86
+      },
+      "text": {
+        "family": "Wittgenstein",
+        "rank": 1348,
+        "role": "text: a sturdy book serif named after the Viennese family Klimt painted for",
+        "fallback": "Georgia, serif"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Megrim&family=Wittgenstein:ital,wght@0,400..900;1,400..900&display=swap"
+    },
+    {
+      "id": "bigelow-bona",
+      "display": {
+        "family": "Bigelow Rules",
+        "rank": 1440,
+        "role": "display: tall condensed Jugendstil lettering with a curled g",
+        "fallback": "'Arial Narrow', sans-serif",
+        "weight": 400,
+        "tracking": "0.02em",
+        "case": "none",
+        "leading": 1.0,
+        "em": 0.4
+      },
+      "text": {
+        "family": "Bona Nova",
+        "rank": 1006,
+        "role": "text: a lively Polish book roman with italic",
+        "fallback": "Georgia, serif"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Bigelow+Rules&family=Bona+Nova:ital,wght@0,400;0,700;1,400&display=swap"
+    }
+  ],
+  "devices": [
+    "gold laid in square leaves with visible seams and tilt",
+    "ornament in flowing vertical streams: stacked rectangles, spirals, eyes, ringed flowers",
+    "one flat dark window inside the gold where the words live, as faces and hands sit inside the pattern",
+    "square panels",
+    "checker borders of black and ivory",
+    "a vertical band of lettering beside the panel"
+  ],
+  "avoid": [
+    "copying The Kiss, the Beethoven Frieze, Adele Bloch-Bauer I or the Stoclet tree of life",
+    "flat yellow standing in for gold",
+    "gold everywhere: the dark ground is what makes it glow"
+  ],
+  "motion": "One slow sweep of light crosses the gold on load, as if a candle passed. Nothing loops.",
+  "fonts_note": "Google Fonts popularity rank, read from fonts.google.com/metadata/fonts on 2026-12-04, out of 1,961 families. Each is marked open source in that metadata and served free by Google Fonts; check its own licence before shipping it outside the web.",
+  "paint": {
+    "named": true,
+    "named_as": "Gustav Klimt",
+    "manner": "a Vienna Secession decorative painting from the golden phase",
+    "medium": "oil with applied gold leaf laid in slightly crooked square leaves with visible seams",
+    "hand": "flat ornament set into the gold in flowing vertical streams (stacked rectangles, spirals, eyes, ringed flowers), beside small passages of softly modelled naturalistic painting",
+    "light": "even and glowing: the gold catches the light, no cast shadows; a deep dark ground makes the gold shine",
+    "composition": "large flat fields of ornament around one flat, dark, plain window; the brief's own subject drawn into the ornament, not a portrait",
+    "zone": "left",
+    "zone_tone": "dark",
+    "texture": "gold",
+    "avoid": [
+      "an embracing couple",
+      "a woman in a gold robe",
+      "a tree of life with spiral branches",
+      "copies of The Kiss, the Beethoven Frieze or any portrait",
+      "flat yellow standing in for gold"
+    ]
+  }
+}

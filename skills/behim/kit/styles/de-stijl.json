@@ -1,0 +1,137 @@
+{
+  "schema": "behim.web-style/1",
+  "id": "de-stijl",
+  "name": "De Stijl",
+  "profile": "movements/de-stijl",
+  "basis": "Documented in the profile: triadic and achromatic colour, asymmetrical balance, rectangles, squares and lines, almost no curves. Interpreted for the web: thick black bars between blocks, colour only inside rectangles.",
+  "interpretation": "Palettes, fonts, shapes, CSS and the motif grammar are BeHim's interpretation of the documented traits in the linked profile, not research.",
+  "kinds": {
+    "software": 2,
+    "product": 2,
+    "service": 2,
+    "place": 1,
+    "culture": 3,
+    "community": 2
+  },
+  "palettes": [
+    {
+      "id": "white-red",
+      "name": "White with red, yellow and blue",
+      "dark": false,
+      "bg": "#f7f5f0",
+      "surface": "#e9e6df",
+      "ink": "#111111",
+      "muted": "#535048",
+      "accent": "#c8102e",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#c8102e",
+        "#f6c700",
+        "#0a3d91",
+        "#111111"
+      ]
+    },
+    {
+      "id": "white-blue",
+      "name": "White with blue first",
+      "dark": false,
+      "bg": "#ffffff",
+      "surface": "#ebebeb",
+      "ink": "#111111",
+      "muted": "#525252",
+      "accent": "#0a3d91",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#0a3d91",
+        "#c8102e",
+        "#f6c700",
+        "#111111"
+      ]
+    },
+    {
+      "id": "grey-yellow",
+      "name": "Grey with yellow first",
+      "dark": false,
+      "bg": "#eceae4",
+      "surface": "#dedbd3",
+      "ink": "#111111",
+      "muted": "#4f4c45",
+      "accent": "#111111",
+      "accent_ink": "#f6c700",
+      "motif": [
+        "#f6c700",
+        "#0a3d91",
+        "#c8102e",
+        "#111111"
+      ]
+    }
+  ],
+  "type": [
+    {
+      "id": "block-caps",
+      "display": "\"Arial Black\", \"Archivo Black\", \"Segoe UI Black\", Impact, sans-serif",
+      "text": "\"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 900,
+      "display_tracking": "0.01em",
+      "display_case": "uppercase",
+      "display_style": "normal",
+      "display_leading": 0.98,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Archivo Black\"",
+        "text": "\"Archivo\"",
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Black:wght@400&family=Archivo:wght@400;600&display=swap"
+      },
+      "em": 0.88
+    },
+    {
+      "id": "grotesk",
+      "display": "\"Helvetica Neue\", Helvetica, Arial, \"Nimbus Sans\", sans-serif",
+      "text": "\"Helvetica Neue\", Helvetica, Arial, \"Nimbus Sans\", sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 700,
+      "display_tracking": "-0.02em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 1.02,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Archivo\"",
+        "text": "\"Archivo\"",
+        "href": "https://fonts.googleapis.com/css2?family=Archivo:wght@800&display=swap"
+      },
+      "em": 0.56
+    }
+  ],
+  "shape": {
+    "radius": "0px",
+    "border": "6px",
+    "shadow": "none",
+    "rule": "6px"
+  },
+  "layout": {
+    "heroes": [
+      "split",
+      "asymmetric"
+    ],
+    "nav": [
+      "left"
+    ],
+    "features": [
+      "grid"
+    ],
+    "steps": [
+      "numbered"
+    ],
+    "density": "medium",
+    "scale": 1.0
+  },
+  "css": [
+    ".v-grid .features { gap: 0; border: var(--bw) solid var(--ink); }",
+    ".v-grid .card { border: calc(var(--bw) / 2) solid var(--ink); }",
+    ".v-grid .card:nth-child(4n+1) { background: var(--m1); color: #fff; }",
+    ".v-grid .card:nth-child(4n+1) p { color: #fff; }",
+    ".hero__art { border: var(--bw) solid var(--ink); }"
+  ]
+}

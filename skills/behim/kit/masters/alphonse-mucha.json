@@ -1,0 +1,154 @@
+{
+  "schema": "behim.master/1",
+  "id": "alphonse-mucha",
+  "name": "Alphonse Mucha",
+  "kind": "creator",
+  "years": "1860 to 1939; Paris posters from 1894",
+  "mode": "homage_with_distance",
+  "library": "creators/alphonse-mucha",
+  "basis": "Documented (Wikipedia and Cambridge University Library blog, read 2026-12-04 and 2026-12-05): tall theatre posters (Gismonda a little over two metres high) with a rainbow-shaped arch behind the head that recurs in his later theatre posters, Byzantine mosaic tiles behind the head, a richly ornamented title at the top and only the theatre's name at the foot; fine draftsmanship and delicate pastel colours; decorative panels without text in series (The Seasons, The Flowers, The Arts); Documents decoratifs (1902), 72 plates of arabesques and plant forms. Interpreted for the web: a screen of tall arched panels, a halo behind the headline, whiplash stems in fine contour, a band at the foot.",
+  "architecture": "panel",
+  "kinds": {
+    "software": 1,
+    "product": 3,
+    "service": 2,
+    "place": 2,
+    "culture": 3,
+    "community": 2
+  },
+  "palettes": [
+    {
+      "id": "pastel",
+      "name": "Pastel and honey",
+      "colours": {
+        "ground": "#efe4cd",
+        "ground2": "#f6efe0",
+        "panel": "#e8d9bb",
+        "line": "#5b3d2b",
+        "ink": "#2f231b",
+        "muted": "#584737",
+        "paper": "#f8f2e6",
+        "rose": "#d79a8c",
+        "blush": "#ecc4b3",
+        "honey": "#d9aa5f",
+        "sage": "#a3b18a",
+        "sage2": "#8e9f78",
+        "sky": "#a9bfc6",
+        "lilac": "#c3b1cf",
+        "accent": "#7a4a35",
+        "accent_ink": "#f8f2e6"
+      }
+    },
+    {
+      "id": "dusk",
+      "name": "Lavender and sea green",
+      "colours": {
+        "ground": "#e6dde6",
+        "ground2": "#f2edf0",
+        "panel": "#ddd0d8",
+        "line": "#3f3346",
+        "ink": "#26202b",
+        "muted": "#4c4252",
+        "paper": "#f7f3f5",
+        "rose": "#c98f98",
+        "blush": "#e6c0c3",
+        "honey": "#d6b06a",
+        "sage": "#93ad9f",
+        "sage2": "#7b978a",
+        "sky": "#9db8c8",
+        "lilac": "#b7a3c9",
+        "accent": "#4d3a5a",
+        "accent_ink": "#f7f3f5"
+      }
+    }
+  ],
+  "type": [
+    {
+      "id": "macondo",
+      "display": {
+        "family": "Macondo Swash Caps",
+        "rank": 1353,
+        "role": "display: soft hand-drawn capitals with swashes",
+        "fallback": "Georgia, serif",
+        "weight": 400,
+        "tracking": "0.01em",
+        "case": "none",
+        "leading": 1.12,
+        "em": 0.56
+      },
+      "text": {
+        "family": "Rosarivo",
+        "rank": 976,
+        "role": "text: a gentle old-style serif with an italic",
+        "fallback": "Georgia, serif"
+      },
+      "accent": {
+        "family": "Della Respira",
+        "rank": 912,
+        "role": "accent: tall, open capitals for bands and labels",
+        "fallback": "Georgia, serif"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Macondo+Swash+Caps&family=Rosarivo:ital@0;1&family=Della+Respira&display=swap"
+    },
+    {
+      "id": "federant",
+      "display": {
+        "family": "Federant",
+        "rank": 1298,
+        "role": "display: heavy decorative capitals with a Jugendstil cut",
+        "fallback": "Georgia, serif",
+        "weight": 400,
+        "tracking": "0.02em",
+        "case": "none",
+        "leading": 1.1,
+        "em": 0.6
+      },
+      "text": {
+        "family": "Habibi",
+        "rank": 1201,
+        "role": "text: a calm old-style serif",
+        "fallback": "Georgia, serif"
+      },
+      "accent": {
+        "family": "Della Respira",
+        "rank": 912,
+        "role": "accent: tall, open capitals for bands and labels",
+        "fallback": "Georgia, serif"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Federant&family=Habibi&family=Della+Respira&display=swap"
+    }
+  ],
+  "devices": [
+    "a screen of tall panels with arched tops",
+    "a halo behind the headline: rainbow bands over a ring of mosaic tiles",
+    "whiplash stems that climb and end in a curl, leaves and flowers in fine contour",
+    "flat pastel colour inside a warm brown line",
+    "an ornamented title band at the top, the name alone in a band at the foot",
+    "decorative panels in a series"
+  ],
+  "avoid": [
+    "any figure, above all the long-haired woman",
+    "recreating a poster, panel or plate",
+    "gold leaf and black grounds (that is Klimt)",
+    "pastel text: body text stays in the deep brown or ink"
+  ],
+  "motion": "The halo turns a few degrees into place and the panels rise in turn, once.",
+  "fonts_note": "Google Fonts popularity rank, read from fonts.google.com/metadata/fonts on 2026-12-04, out of 1,961 families. Each is marked open source in that metadata and served free by Google Fonts; check its own licence before shipping it outside the web.",
+  "paint": {
+    "named": false,
+    "manner": "an Art Nouveau decorative lithograph panel, Paris, 1890s",
+    "medium": "colour lithograph: flat, delicate pastel colours inside a fine contour",
+    "hand": "fine, even contour in warm brown, never black; whiplash stems that rise in a slow S and end in a curl; stylised flowers; a halo of rainbow bands over a ring of small square mosaic tiles",
+    "light": "soft and even; no hard shadows",
+    "composition": "arched panels and floral framing around a calm central band; ornament symmetrical about the centre; plants and objects from the brief's own world",
+    "zone": "centre",
+    "zone_tone": "light",
+    "texture": "line",
+    "avoid": [
+      "any woman or figure",
+      "long flowing hair",
+      "copies of known posters or panels",
+      "gold leaf and black grounds"
+    ]
+  }
+}

@@ -29,7 +29,7 @@ WRITE_TOOLS = {"Write", "Edit"}
 REQUIRED_CATEGORIES = {
     "trigger": "trigger", "non-trigger": "nontrigger", "analysis": "analysis", "translation": "translation",
     "originality": "originality", "web": "web", "brand": "brand", "art-direction": "art-direction",
-    "honesty": "honesty", "critic": "critic", "scope": "scope", "approval gate": "approval-gate",
+    "honesty": "honesty", "critic": "critic", "scope": "scope", "prompt only": "prompt-to-site",
 }
 
 

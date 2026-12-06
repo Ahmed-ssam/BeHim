@@ -1,0 +1,134 @@
+{
+  "schema": "behim.web-style/1",
+  "id": "minimalism",
+  "name": "Minimalism",
+  "profile": "movements/minimalism",
+  "basis": "Documented in the profile: achromatic colour or neutrals with one accent, geometric forms, squares and rectangles. Interpreted for the web: one form in a lot of space, hairline rules, light large type.",
+  "interpretation": "Palettes, fonts, shapes, CSS and the motif grammar are BeHim's interpretation of the documented traits in the linked profile, not research.",
+  "kinds": {
+    "software": 3,
+    "product": 3,
+    "service": 3,
+    "place": 2,
+    "culture": 3,
+    "community": 1
+  },
+  "palettes": [
+    {
+      "id": "white-rust",
+      "name": "White and rust",
+      "dark": false,
+      "bg": "#fafaf8",
+      "surface": "#f0efec",
+      "ink": "#141414",
+      "muted": "#5f5c57",
+      "accent": "#a7430a",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#a7430a",
+        "#141414",
+        "#d8d5cf",
+        "#fafaf8"
+      ]
+    },
+    {
+      "id": "stone-slate",
+      "name": "Stone and slate",
+      "dark": false,
+      "bg": "#e9e6e0",
+      "surface": "#dcd8d0",
+      "ink": "#1c1b19",
+      "muted": "#55524c",
+      "accent": "#2f4f4f",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#2f4f4f",
+        "#1c1b19",
+        "#bdb8ae",
+        "#e9e6e0"
+      ]
+    },
+    {
+      "id": "black-sand",
+      "name": "Black and sand",
+      "dark": true,
+      "bg": "#0f0f0f",
+      "surface": "#1a1a1a",
+      "ink": "#ececec",
+      "muted": "#9e9e9e",
+      "accent": "#d4c5a9",
+      "accent_ink": "#0f0f0f",
+      "motif": [
+        "#d4c5a9",
+        "#ececec",
+        "#3a3a3a",
+        "#0f0f0f"
+      ]
+    }
+  ],
+  "type": [
+    {
+      "id": "light-grotesk",
+      "display": "\"Helvetica Neue\", Helvetica, Arial, \"Nimbus Sans\", sans-serif",
+      "text": "\"Helvetica Neue\", Helvetica, Arial, \"Nimbus Sans\", sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 300,
+      "display_tracking": "-0.035em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 1.02,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Inter\"",
+        "text": "\"Inter\"",
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300&display=swap"
+      },
+      "em": 0.5
+    },
+    {
+      "id": "system",
+      "display": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "text": "system-ui, -apple-system, \"Segoe UI\", Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 400,
+      "display_tracking": "-0.03em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 1.04,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Inter\"",
+        "text": "\"Inter\"",
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400&display=swap"
+      },
+      "em": 0.52
+    }
+  ],
+  "shape": {
+    "radius": "0px",
+    "border": "0px",
+    "shadow": "none",
+    "rule": "1px"
+  },
+  "layout": {
+    "heroes": [
+      "centre",
+      "editorial"
+    ],
+    "nav": [
+      "left"
+    ],
+    "features": [
+      "ruled",
+      "numbered"
+    ],
+    "steps": [
+      "line"
+    ],
+    "density": "low",
+    "scale": 0.94
+  },
+  "css": [
+    ".sec__head { border-top: 1px solid color-mix(in srgb, var(--ink) 25%, transparent); padding-top: 1.25rem; }"
+  ]
+}

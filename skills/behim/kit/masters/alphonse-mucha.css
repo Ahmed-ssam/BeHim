@@ -1,0 +1,116 @@
+/* Alphonse Mucha: a screen of tall arched panels. The title lies like a lintel across a halo; stems climb in fine contour. */
+body { --wrap: 74rem; background: var(--c-ground); color: var(--c-ink); }
+.m-eyebrow { font-family: var(--f-accent); letter-spacing: .24em; font-size: .78rem; color: var(--c-line); margin-bottom: .6rem; }
+
+.nav { background: var(--c-ground); border-bottom: 3px double var(--c-line); }
+.nav .brand__name { font-size: 1.5rem; color: var(--c-line); }
+.nav__links a { font-family: var(--f-accent); letter-spacing: .14em; font-size: .8rem; text-transform: uppercase; }
+.nav__cta { margin-left: .6rem; }
+@media (max-width: 880px) { .nav nav { background: var(--c-ground); border-bottom: 3px double var(--c-line); } }
+
+.btn--panel { background: var(--c-accent); color: var(--c-accent-ink); border-radius: 1.6rem 1.6rem .25rem .25rem; padding-inline: 1.7rem;
+  font-family: var(--f-accent); letter-spacing: .16em; font-size: .86rem; text-transform: uppercase;
+  box-shadow: inset 0 0 0 3px var(--c-accent), inset 0 0 0 4px var(--c-accent-ink); }
+.btn--panel:hover { background: var(--c-line); box-shadow: inset 0 0 0 3px var(--c-line), inset 0 0 0 4px var(--c-accent-ink); }
+.btn--quiet { color: var(--c-line); }
+
+/* the hero: three panels like a folding screen; the middle one carries the words */
+.mu-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr) minmax(0, 1fr); gap: clamp(.8rem, 1.8vw, 1.5rem);
+  max-width: 82rem; margin: 0 auto; padding: clamp(1.2rem, 3vw, 2.2rem) clamp(1rem, 4vw, 2.5rem) clamp(3rem, 6vw, 5rem); align-items: stretch; }
+.mu-side { position: relative; min-height: 100%; }
+.mu-side .art { position: absolute; inset: 0; width: 100%; height: 100%; } /* the middle panel sets the height; the side panels follow it */
+/* the side panel is cropped at the foot when the row is short: close it with the frame's double line */
+.mu-side::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 9px; background: var(--c-ground2);
+  border-top: 1px solid var(--c-line); border-bottom: 2px solid var(--c-line); box-shadow: inset 2px 0 0 var(--c-line), inset -2px 0 0 var(--c-line); }
+.mu-wrap { container-type: inline-size; display: flex; }
+.mu-main { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center;
+  background: var(--c-panel); border: 2px solid var(--c-line); border-radius: 50cqi 50cqi 0 0; padding: 0 7cqi;
+  outline: 1px solid var(--c-line); outline-offset: -10px; }
+.mu-halo { position: absolute; top: 3.5cqi; left: 6cqi; width: 88cqi; aspect-ratio: 2 / 1; overflow: hidden; z-index: 0; }
+.mu-halo .art { width: 100%; height: auto; aspect-ratio: 1; }
+.mu-title { position: relative; z-index: 1; margin-top: 40cqi; width: calc(100% + 14cqi); padding: 1rem 6cqi 1.1rem;
+  background: var(--c-ground2); border-block: 4px double var(--c-line); }
+.mu-title .m-h1 { color: var(--c-line); margin-inline: auto; }
+.mu-main .m-lead { margin: 1.3rem auto 0; color: var(--c-ink); }
+.mu-main .m-actions { justify-content: center; margin-top: 1.3rem; }
+.mu-foot { margin-top: auto; width: calc(100% + 14cqi); padding: .75rem 6cqi; margin-bottom: 0; border-top: 4px double var(--c-line);
+  background: var(--c-ground2); display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem 0;
+  font-family: var(--f-accent); text-transform: uppercase; letter-spacing: .16em; font-size: .76rem; color: var(--c-line); }
+.mu-main .m-actions { margin-bottom: 1.6rem; }
+.mu-foot li + li::before { content: "\2022"; padding: 0 .8rem; }
+@media (max-width: 900px) {
+  .mu-hero { grid-template-columns: 1fr; padding-top: 1rem; }
+  .mu-side { display: none; }
+}
+
+/* sections: framed panels, each title in a band under a small flower */
+.mu-sec { --sec-bg: var(--c-ground); background: var(--sec-bg); }
+.mu-sec--alt { --sec-bg: var(--c-ground2); }
+.mu-sec .m-sec__head { text-align: center; max-width: 44rem; margin-inline: auto; }
+.mu-orn { width: 10rem; margin: 0 auto .7rem; }
+.mu-sec .m-h2 { color: var(--c-line); }
+.mu-sec .m-intro { margin-inline: auto; color: var(--c-muted); }
+
+/* features: decorative panels in a series, arched at the top, a halo in each */
+.mu-sec .m-items--features .m-item { display: flex; flex-direction: column; align-items: center; text-align: center;
+  background: var(--c-panel); border: 1.5px solid var(--c-line); border-radius: 50% 50% .3rem .3rem / 8rem 8rem .3rem .3rem;
+  padding: 1rem .9rem 1.4rem; outline: 1px solid var(--c-line); outline-offset: -7px; }
+.mu-sec .m-item__art { width: 84%; aspect-ratio: 1; margin-top: .3rem; }
+@media (max-width: 619px) { /* on phones the series pairs up, and an odd last panel stands centred */
+  .mu-sec .m-items--features { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem .8rem; }
+  .mu-sec .m-items--features .m-item { flex: 0 1 calc(50% - .4rem); }
+  .mu-sec .m-items--features p { font-size: .92rem; }
+}
+.mu-sec .m-items--features .m-item__num { display: block; font-family: var(--f-accent); letter-spacing: .24em; font-size: .76rem; color: var(--c-line); margin: .5rem 0 .25rem; }
+.mu-sec .m-items--features h3 { color: var(--c-line); }
+.mu-sec .m-item p { color: var(--c-muted); }
+
+/* steps: medallions threaded on one stem */
+.mu-sec .m-items--steps { max-width: 44rem; margin-inline: auto; position: relative; gap: 1.9rem; }
+.mu-sec .m-items--steps::before { content: ""; position: absolute; left: 1.7rem; top: .4rem; bottom: .4rem; width: 2px; background: var(--c-sage2); }
+.mu-sec .m-items--steps .m-item__body { position: relative; padding-left: 5.2rem; min-height: 3.4rem; }
+.mu-sec .m-items--steps .m-item__num { position: absolute; left: 0; top: -.2rem; width: 3.4rem; height: 3.4rem; border-radius: 50%; display: grid; place-items: center;
+  background: var(--c-panel); border: 2px solid var(--c-line); box-shadow: 0 0 0 4px var(--sec-bg), 0 0 0 5px var(--c-line);
+  font-family: var(--f-display); color: var(--c-line); font-size: 1.1rem; }
+.mu-sec .m-items--steps h3 { color: var(--c-line); }
+
+/* the statement stands under an arch of colour */
+.m-sec--statement .m-sec__in { text-align: center; }
+.mu-arch { width: min(30rem, 84%); aspect-ratio: 2 / 1; overflow: hidden; margin: 0 auto 1.4rem; }
+.mu-arch .art { width: 100%; height: auto; aspect-ratio: 1; }
+.mu-sec .m-statement { margin-inline: auto; color: var(--c-line); }
+.mu-sec .m-statement mark { background: linear-gradient(transparent 62%, color-mix(in srgb, var(--c-blush) 90%, transparent) 0); }
+
+/* facts: plaques with a strip of mosaic along the top */
+.mu-sec .m-facts div { position: relative; background: var(--c-panel); border: 1.5px solid var(--c-line); padding: 1.3rem 1.1rem 1rem; text-align: center; }
+.mu-sec .m-facts div::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 7px;
+  background: repeating-linear-gradient(90deg, var(--c-honey) 0 7px, var(--c-sky) 7px 14px, var(--c-blush) 14px 21px, var(--c-sage) 21px 28px); border-bottom: 1px solid var(--c-line); }
+.mu-sec .m-facts dt { font-family: var(--f-accent); color: var(--c-muted); }
+.mu-sec .m-facts dd { color: var(--c-line); }
+
+.mu-sec .m-faq, .mu-sec .m-prose, .mu-sec .m-visit { margin-inline: auto; max-width: 44rem; }
+.mu-sec .m-faq summary { color: var(--c-line); }
+.mu-sec .m-faq details { border-color: var(--c-line); }
+.mu-sec .m-show { max-width: 60rem; margin-inline: auto; background: var(--c-panel); border: 1.5px solid var(--c-line); padding: 1rem 1.2rem; }
+.mu-sec .m-show th { border-bottom: 1px solid var(--c-line); font-family: var(--f-accent); font-weight: 400; letter-spacing: .1em; text-transform: uppercase; font-size: .82rem; }
+.mu-sec .m-show td { border-bottom: 1px solid color-mix(in srgb, var(--c-line) 35%, transparent); }
+.m-tag { display: inline-block; padding: .05rem .6rem; border-radius: 1rem 1rem .2rem .2rem; background: var(--c-ground2); border: 1px solid var(--c-line); font-size: .86rem; }
+.mu-sec .m-hours li { border-color: color-mix(in srgb, var(--c-line) 40%, transparent); }
+
+.mu-frieze { height: clamp(64px, 7vw, 100px); overflow: hidden; }
+.mu-frieze .art { height: 100%; }
+
+.closing { background: var(--c-panel); color: var(--c-ink); text-align: center; }
+.closing .close { margin-inline: auto; }
+.closing .m-h2 { color: var(--c-line); }
+.closing .foot { justify-content: center; border-top: 3px double var(--c-line); }
+.closing .foot__legal { margin-left: 0; }
+.closing .brand__name { color: var(--c-line); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .mu-halo .art { animation: mu-turn 2.2s cubic-bezier(.2, .7, .2, 1) both; transform-origin: 50% 50%; }
+  .mu-side { animation: mu-rise 1.3s cubic-bezier(.2, .7, .2, 1) both; }
+  .mu-side--r { animation-delay: .2s; }
+}
+@keyframes mu-turn { from { opacity: 0; transform: rotate(-14deg) scale(.96); } to { opacity: 1; transform: none; } }
+@keyframes mu-rise { from { opacity: 0; transform: translateY(1.2rem); } to { opacity: 1; transform: none; } }

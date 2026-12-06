@@ -1,0 +1,16 @@
+{
+  "schema": "behim.mockup-rules/1",
+  "about": "Rules added to every page-mockup prompt (mockup_brief.py). 'rules' are BeHim's own, learned from the first mockup rebuild (2026-12-05). 'owner' holds the owner's skill rules; mockup_brief.py adds both, owner rules last so they win a conflict.",
+  "rules": [
+    {"id": "flat", "text": "Show the page flat and full-screen, exactly as the browser viewport would: no browser window, no device, no perspective, no shadow around the page."},
+    {"id": "art-fills", "text": "The art fills the whole page edge to edge, behind the interface; there is no plain page background anywhere."},
+    {"id": "calm-words", "text": "Keep the area behind the headline and the short line calm (open sky, shadow or plain ground) so the words read clearly."},
+    {"id": "type", "text": "Use a refined serif for the headline and the card titles and a clean sans-serif for the menu, the short line and the buttons; the logo may be a script. No other typefaces."},
+    {"id": "controls", "text": "Draw buttons as solid pill shapes with dark lettering; draw cards as dark translucent glass with a thin light border and rounded corners."},
+    {"id": "margins", "text": "Keep generous margins: nothing touches the edges of the page, and the headline starts about a tenth of the width in from the left."},
+    {"id": "spelling", "text": "Spell every quoted word exactly as written. Draw no other text anywhere: no placeholder text, no extra labels, no numbers, no watermark, no signature."},
+    {"id": "no-real", "text": "No real brand logos, and no likeness of any real person."},
+    {"id": "original", "text": "The art is a new, original composition, not a copy of any existing artwork."}
+  ],
+  "owner": []
+}

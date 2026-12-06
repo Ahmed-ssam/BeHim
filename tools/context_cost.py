@@ -65,6 +65,11 @@ SCENARIOS: dict[str, dict] = {
            "engines/brand-graphic/checks.md", "references/typography.md",
            "references/accessibility.md", "references/color-harmony.md"] + CRITIC,
     },
+    "master-web": {
+        "what": "Dealt master -> page, logo and banner, with critique and report (all stages)",
+        "files": SKILL_MD + ["core/originality-policy.md", "kit/masters/METHOD.md", "kit/masters/gustav-klimt.md"]
+        + ["references/accessibility.md"] + CRITIC,
+    },
     "art-direction": {
         "what": "Creator-inspired art-direction brief (all stages; real artist, so originality policy)",
         "files": SKILL_MD + ANALYSIS + ["core/originality-policy.md"] + profile("creators/alphonse-mucha")

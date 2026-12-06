@@ -1,0 +1,134 @@
+{
+  "schema": "behim.web-style/1",
+  "id": "pop-art",
+  "name": "Pop Art",
+  "profile": "movements/pop-art",
+  "basis": "Documented in the profile: very high saturation, high repetition, mechanical print and patterned surfaces. Interpreted for the web: halftone fields, a burst with a heavy outline, impact capitals, hard shadows.",
+  "interpretation": "Palettes, fonts, shapes, CSS and the motif grammar are BeHim's interpretation of the documented traits in the linked profile, not research.",
+  "kinds": {
+    "software": 2,
+    "product": 3,
+    "service": 1,
+    "place": 3,
+    "culture": 3,
+    "community": 2
+  },
+  "palettes": [
+    {
+      "id": "comic-primary",
+      "name": "Red dots on yellow",
+      "dark": false,
+      "bg": "#fff8e7",
+      "surface": "#ffffff",
+      "ink": "#111111",
+      "muted": "#444444",
+      "accent": "#d90026",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#e4002b",
+        "#ffde00",
+        "#00a2e8",
+        "#111111"
+      ]
+    },
+    {
+      "id": "pink-cyan",
+      "name": "Pink dots on cyan",
+      "dark": false,
+      "bg": "#fff4f8",
+      "surface": "#ffffff",
+      "ink": "#111111",
+      "muted": "#454545",
+      "accent": "#c2005f",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#ff2e88",
+        "#7fe3ff",
+        "#ffe600",
+        "#111111"
+      ]
+    },
+    {
+      "id": "night-yellow",
+      "name": "Yellow at night",
+      "dark": true,
+      "bg": "#111111",
+      "surface": "#1f1f1f",
+      "ink": "#fff8e7",
+      "muted": "#b8b0a0",
+      "accent": "#ffde00",
+      "accent_ink": "#111111",
+      "motif": [
+        "#e4002b",
+        "#ffde00",
+        "#00a2e8",
+        "#fff8e7"
+      ]
+    }
+  ],
+  "type": [
+    {
+      "id": "impact-caps",
+      "display": "Impact, \"Haettenschweiler\", \"Arial Narrow Bold\", \"Franklin Gothic Medium\", sans-serif",
+      "text": "\"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 400,
+      "display_tracking": "0.01em",
+      "display_case": "uppercase",
+      "display_style": "normal",
+      "display_leading": 0.95,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Anton\"",
+        "text": "\"Archivo\"",
+        "href": "https://fonts.googleapis.com/css2?family=Anton:wght@400&family=Archivo:wght@400;600&display=swap"
+      },
+      "em": 0.52
+    },
+    {
+      "id": "black",
+      "display": "\"Arial Black\", \"Archivo Black\", \"Segoe UI Black\", Impact, sans-serif",
+      "text": "\"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 900,
+      "display_tracking": "-0.02em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 0.98,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Archivo Black\"",
+        "text": "\"Archivo\"",
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Black:wght@400&family=Archivo:wght@400;600&display=swap"
+      },
+      "em": 0.72
+    }
+  ],
+  "shape": {
+    "radius": "0px",
+    "border": "3px",
+    "shadow": "hard",
+    "rule": "3px"
+  },
+  "layout": {
+    "heroes": [
+      "poster",
+      "split"
+    ],
+    "nav": [
+      "left"
+    ],
+    "features": [
+      "grid"
+    ],
+    "steps": [
+      "numbered"
+    ],
+    "density": "medium",
+    "scale": 1.06
+  },
+  "css": [
+    ".card, .hero__art, .showcase__frame { border: var(--bw) solid var(--ink); box-shadow: 6px 6px 0 var(--ink); }",
+    ".sec:nth-of-type(odd) { background-image: radial-gradient(color-mix(in srgb, var(--m1) 22%, transparent) 2px, transparent 2.2px); background-size: 14px 14px; }"
+  ]
+}

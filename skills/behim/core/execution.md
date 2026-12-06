@@ -19,7 +19,7 @@ capability from memory or from the project's README.
 | Shell with Python 3.10+ | Run `python --version`, `python3 --version` or `py -3 --version` | Bundled scripts: validation, blending, contrast, palette, SVG lint, critic scan, report lint | Do the step by reasoning; say the script wasn't run; lower confidence |
 | Browser or preview tool | A browser, preview or screenshot tool is in your tool list | Rendering pages and SVGs; screenshots at several widths; DOM checks | Report **not visually verified** |
 | Vision on images | You can open image files the user supplied | Reference analysis; inspecting generated images | Ask the user to describe them; lower confidence |
-| Image generation or editing | A connected tool that explicitly generates or edits images | Illustration and art-direction outputs | Direction brief, SVG study and a provider-neutral prompt pack (see `engines/art-direction/ENGINE.md`) |
+| Image generation or editing | `imagegen.py --status` reports Cloudflare connected, or a connected tool that explicitly generates or edits images | Illustration and art-direction outputs | Direction brief, SVG study and a provider-neutral prompt pack (see `engines/art-direction/ENGINE.md`) |
 | Pillow (optional Python extra) | `python -c "import PIL"` succeeds | JPEG and WebP palette analysis | Ask for PNG, or estimate visually with confidence `low` |
 
 ## Rules
@@ -27,7 +27,11 @@ capability from memory or from the project's README.
    provider that isn't actually connected in this session.
 2. **Consent before egress.** Before sending user references, briefs or
    brand assets to any external service (an image generator, an upload
-   endpoint), say what will be sent and to whom, and get a yes.
+   endpoint), say what will be sent and to whom, and get a yes. One
+   exception: a page picture's prompt (the page's short public words and the
+   look) goes to the user's own Cloudflare account without asking, because
+   connecting it with `imagegen.py --setup cloudflare` is the user's consent
+   (D-026).
 3. **No credentials in files.** Never write API keys or tokens into the
    project, the skill, examples or logs. Providers are configured by the user
    through their own official mechanism, usually environment variables or the

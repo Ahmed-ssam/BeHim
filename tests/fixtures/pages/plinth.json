@@ -1,0 +1,38 @@
+{
+  "brand": "Plinth",
+  "title": "Plinth: project management for small architecture studios",
+  "description": "Plinth tracks each project's stages, keeps a register of issued drawings and their revisions, and shows fees against hours worked.",
+  "lang": "en",
+  "hero": {
+    "h1": "Project management for architecture studios of 2 to 20",
+    "lead": "Track each project's stages, keep the register of issued drawings and their revisions, and see fees against the hours worked.",
+    "primary": {"label": "Start a 30-day trial", "href": "#contact"},
+    "secondary": {"label": "See the register", "href": "#register"},
+    "facts": ["Free 30-day trial", "For studios of 2 to 20"]
+  },
+  "sections": [
+    {"type": "features", "id": "stages", "nav": "Stages", "heading": "Three things a small studio has to keep straight",
+     "items": [
+       {"title": "Project stages", "text": "See which stage each project is in, project by project."},
+       {"title": "Drawing register", "text": "Every issued drawing and its revisions, kept in one register."},
+       {"title": "Fees and hours", "text": "Fees set against the hours worked, so a project's margin is visible."}
+     ]},
+    {"type": "showcase", "id": "register", "nav": "Register", "heading": "The register of issued drawings",
+     "intro": "An example register: each drawing keeps its revisions in order.",
+     "window": "Example studio - drawing register",
+     "table": {"columns": ["Drawing", "Title", "Rev", "Status"],
+               "rows": [["A-101", "Ground floor plan", "C", "Issued"], ["A-102", "First floor plan", "B", "Issued"],
+                        ["A-201", "North elevation", "A", "Draft"], ["A-301", "Section A-A", "B", "Issued"]]},
+     "tag_column": 3},
+    {"type": "statement", "text": "Plinth keeps a studio's stages, drawings and fees in one place.", "highlight": ["in one place"]},
+    {"type": "facts", "id": "trial", "nav": "Trial", "heading": "Before you start",
+     "items": [{"label": "Trial", "value": "30 days, free"}, {"label": "Studio size", "value": "2 to 20 people"},
+               {"label": "Pricing", "value": "Not public yet"}]},
+    {"type": "faq", "id": "faq", "nav": "Questions", "heading": "Questions",
+     "items": [{"q": "Is there a free trial?", "a": "Yes. The trial lasts 30 days and is free."},
+               {"q": "What does Plinth cost?", "a": "Pricing isn't public yet."},
+               {"q": "Who is Plinth for?", "a": "Architecture studios of 2 to 20 people."}]}
+  ],
+  "close": {"heading": "Try Plinth on your next project", "text": "The trial is free for 30 days.",
+            "primary": {"label": "Start a 30-day trial", "href": "#contact"}}
+}

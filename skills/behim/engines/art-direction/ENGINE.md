@@ -39,7 +39,7 @@ See `core/execution.md`. Check the tools available in this session:
 2. **References:** analyse them with `core/style-analysis.md`. Record
    provenance.
 3. **Direction:** create the Style DNA (curated, references, custom or
-   blend). Then the **approval gate**.
+   blend). Then state the direction (stage 5).
 4. **Concept:** write 2–3 one-line concepts. Each must name the visual idea
    (a metaphor, juxtaposition or situation) and how the DNA expresses it. The
    user picks one.

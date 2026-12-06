@@ -1,0 +1,136 @@
+{
+  "schema": "behim.web-style/1",
+  "id": "neobrutalism",
+  "name": "Neobrutalism",
+  "profile": "digital-styles/neobrutalism",
+  "basis": "Documented in the profile: very high saturation and contrast, heavy display, sans-serif and monospace type, high angularity, flat clean surfaces, hard cast shadows, high negative space. Interpreted for the web: every card and button outlined and shadowed, sticker artwork.",
+  "interpretation": "Palettes, fonts, shapes, CSS and the motif grammar are BeHim's interpretation of the documented traits in the linked profile, not research.",
+  "kinds": {
+    "software": 3,
+    "product": 3,
+    "service": 2,
+    "place": 2,
+    "culture": 2,
+    "community": 3
+  },
+  "palettes": [
+    {
+      "id": "lemon",
+      "name": "Lemon",
+      "dark": false,
+      "bg": "#fff3b0",
+      "surface": "#ffffff",
+      "ink": "#111111",
+      "muted": "#3f3f3f",
+      "accent": "#ff6b35",
+      "accent_ink": "#111111",
+      "motif": [
+        "#ff6b6b",
+        "#4dabf7",
+        "#69db7c",
+        "#b197fc"
+      ]
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "dark": false,
+      "bg": "#c9f5df",
+      "surface": "#ffffff",
+      "ink": "#111111",
+      "muted": "#3b3b3b",
+      "accent": "#ffd43b",
+      "accent_ink": "#111111",
+      "motif": [
+        "#ff8787",
+        "#74c0fc",
+        "#ffd43b",
+        "#ff922b"
+      ]
+    },
+    {
+      "id": "sky",
+      "name": "Sky",
+      "dark": false,
+      "bg": "#cfe8ff",
+      "surface": "#ffffff",
+      "ink": "#111111",
+      "muted": "#3b3b3b",
+      "accent": "#ff5c8a",
+      "accent_ink": "#111111",
+      "motif": [
+        "#ffd43b",
+        "#ff5c8a",
+        "#69db7c",
+        "#ff922b"
+      ]
+    }
+  ],
+  "type": [
+    {
+      "id": "black",
+      "display": "\"Arial Black\", \"Archivo Black\", \"Segoe UI Black\", Impact, sans-serif",
+      "text": "\"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 900,
+      "display_tracking": "-0.02em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 1.0,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Archivo Black\"",
+        "text": "\"Space Grotesk\"",
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Black:wght@400&family=Space+Grotesk:wght@400;500;700&display=swap"
+      },
+      "em": 0.72
+    },
+    {
+      "id": "grotesk-mono",
+      "display": "\"Arial Black\", \"Archivo Black\", \"Segoe UI Black\", Impact, sans-serif",
+      "text": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 900,
+      "display_tracking": "-0.02em",
+      "display_case": "none",
+      "display_style": "normal",
+      "display_leading": 1.0,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Archivo Black\"",
+        "text": "\"Space Mono\"",
+        "href": "https://fonts.googleapis.com/css2?family=Archivo+Black:wght@400&family=Space+Mono:wght@400;700&display=swap"
+      },
+      "em": 0.72
+    }
+  ],
+  "shape": {
+    "radius": "10px",
+    "border": "3px",
+    "shadow": "hard",
+    "rule": "3px"
+  },
+  "layout": {
+    "heroes": [
+      "split",
+      "poster"
+    ],
+    "nav": [
+      "left"
+    ],
+    "features": [
+      "grid"
+    ],
+    "steps": [
+      "numbered"
+    ],
+    "density": "medium",
+    "scale": 1.0
+  },
+  "css": [
+    ".card, .btn, .hero__art, .faq details, .facts, .showcase__frame { border: var(--bw) solid var(--ink); box-shadow: 6px 6px 0 var(--ink); }",
+    ".btn:active { transform: translate(4px, 4px); box-shadow: 2px 2px 0 var(--ink); }",
+    ".card:nth-child(4n+1) { background: var(--m1); } .card:nth-child(4n+2) { background: var(--m2); } .card:nth-child(4n+3) { background: var(--m3); } .card:nth-child(4n) { background: var(--m4); }",
+    ".card p { color: var(--ink); }"
+  ]
+}

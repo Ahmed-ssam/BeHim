@@ -1,0 +1,138 @@
+{
+  "schema": "behim.web-style/1",
+  "id": "art-deco",
+  "name": "Art Deco",
+  "profile": "graphic-movements/art-deco",
+  "basis": "Documented in the profile: symmetrical balance, geometric forms, a metallic, lustrous surface. Interpreted for the web: dark grounds with gold, sunburst and stepped-arch artwork, centred letterspaced capitals, double rules.",
+  "interpretation": "Palettes, fonts, shapes, CSS and the motif grammar are BeHim's interpretation of the documented traits in the linked profile, not research.",
+  "kinds": {
+    "software": 1,
+    "product": 3,
+    "service": 3,
+    "place": 3,
+    "culture": 3,
+    "community": 1
+  },
+  "palettes": [
+    {
+      "id": "onyx-gold",
+      "name": "Onyx and gold",
+      "dark": true,
+      "bg": "#111318",
+      "surface": "#1b1e26",
+      "ink": "#f1e9d8",
+      "muted": "#b8ad97",
+      "accent": "#c9a24a",
+      "accent_ink": "#111318",
+      "motif": [
+        "#c9a24a",
+        "#2f6b5e",
+        "#e7d7b1",
+        "#111318"
+      ]
+    },
+    {
+      "id": "emerald-gold",
+      "name": "Emerald and gold",
+      "dark": true,
+      "bg": "#0e2621",
+      "surface": "#16332c",
+      "ink": "#f1e9d8",
+      "muted": "#b4b39f",
+      "accent": "#d4ad5a",
+      "accent_ink": "#0e2621",
+      "motif": [
+        "#d4ad5a",
+        "#3f8f7a",
+        "#efe2c0",
+        "#0e2621"
+      ]
+    },
+    {
+      "id": "ivory-black",
+      "name": "Ivory and black",
+      "dark": false,
+      "bg": "#f4eedf",
+      "surface": "#e9e0ca",
+      "ink": "#15130f",
+      "muted": "#57513f",
+      "accent": "#7d5f1c",
+      "accent_ink": "#ffffff",
+      "motif": [
+        "#b08a3e",
+        "#15130f",
+        "#1f4f46",
+        "#f4eedf"
+      ]
+    }
+  ],
+  "type": [
+    {
+      "id": "didone-caps",
+      "display": "Didot, \"Bodoni 72\", \"Bodoni MT\", \"Playfair Display\", Georgia, serif",
+      "text": "\"Gill Sans\", \"Gill Sans MT\", \"Trebuchet MS\", \"Segoe UI\", sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 400,
+      "display_tracking": "0.12em",
+      "display_case": "uppercase",
+      "display_style": "normal",
+      "display_leading": 1.08,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Bodoni Moda\"",
+        "text": "\"Josefin Sans\"",
+        "href": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500&family=Josefin+Sans:wght@300;400;600&display=swap"
+      },
+      "em": 0.84
+    },
+    {
+      "id": "geometric-caps",
+      "display": "Futura, \"Futura PT\", \"Century Gothic\", \"Avenir Next\", \"Trebuchet MS\", sans-serif",
+      "text": "\"Gill Sans\", \"Gill Sans MT\", \"Trebuchet MS\", \"Segoe UI\", sans-serif",
+      "mono": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, \"Courier New\", monospace",
+      "display_weight": 400,
+      "display_tracking": "0.16em",
+      "display_case": "uppercase",
+      "display_style": "normal",
+      "display_leading": 1.1,
+      "text_weight": 400,
+      "web": {
+        "display": "\"Josefin Sans\"",
+        "text": "\"Josefin Sans\"",
+        "href": "https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300&display=swap"
+      },
+      "em": 0.9
+    }
+  ],
+  "shape": {
+    "radius": "0px",
+    "border": "1px",
+    "shadow": "none",
+    "rule": "1px"
+  },
+  "layout": {
+    "heroes": [
+      "centre",
+      "frame"
+    ],
+    "nav": [
+      "centre"
+    ],
+    "features": [
+      "grid",
+      "numbered"
+    ],
+    "steps": [
+      "numbered"
+    ],
+    "density": "medium",
+    "scale": 0.86,
+    "align": "centre"
+  },
+  "css": [
+    ".sec__head { text-align: center; margin-inline: auto; }",
+    ".sec__head .h2::after { content: \"\"; display: block; width: 5rem; height: 7px; margin: 1.1rem auto 0; border-top: 1px solid var(--accent); border-bottom: 1px solid var(--accent); }",
+    ".card { border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent); outline: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); outline-offset: -7px; }",
+    ".btn { letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.82rem; }"
+  ]
+}

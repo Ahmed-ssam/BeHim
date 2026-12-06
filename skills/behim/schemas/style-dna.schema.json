@@ -1432,7 +1432,7 @@
               },
               "review": {
                 "type": "string",
-                "description": "Set by blend_styles.py when the mechanical result may be incoherent; resolve it (and say how in 'explanation' or the DNA notes) before the approval gate."
+                "description": "Set by blend_styles.py when the mechanical result may be incoherent; resolve it (and say how in 'explanation' or the DNA notes) before the direction is stated (workflow stage 5)."
               }
             }
           }

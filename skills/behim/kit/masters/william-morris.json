@@ -1,0 +1,138 @@
+{
+  "schema": "behim.master/1",
+  "id": "william-morris",
+  "name": "William Morris",
+  "kind": "creator",
+  "years": "1834 to 1896; Kelmscott Press 1891 to 1898",
+  "mode": "homage_with_distance",
+  "library": "creators/william-morris",
+  "basis": "Documented (V&A and Wikipedia, read 2026-12-04 and 2026-12-05): wallpapers and textiles from English gardens and hedgerows, printed by hand from pear-wood blocks, one block per colour; his 1893 rule that a pattern needs clear form and firm structure with rich detail, a logical growth of form, and nothing the structure cannot explain; at the Kelmscott Press, three typefaces (the roman Golden Type and the semi-Gothic Troy and Chaucer), tight word and line spacing, a narrow inner margin and wide outer margins for shoulder-notes, red for titles and shoulder-notes, thick dark ink from a hand press, woodblock borders and initials whose motifs resemble his wallpapers. Interpreted for the web: a page set like a Kelmscott leaf inside a woodcut border, on a dense repeat.",
+  "architecture": "tapestry",
+  "kinds": {
+    "software": 1,
+    "product": 3,
+    "service": 2,
+    "place": 3,
+    "culture": 2,
+    "community": 3
+  },
+  "palettes": [
+    {
+      "id": "indigo",
+      "name": "Indigo and madder",
+      "colours": {
+        "ground": "#1f2f45",
+        "block": "#1c2430",
+        "paper": "#f1e8d6",
+        "ink": "#1d1a17",
+        "muted": "#4b4339",
+        "red": "#a3271c",
+        "outline": "#e9dcc0",
+        "leaf": "#5d7a4e",
+        "leaf2": "#3f5a3b",
+        "madder": "#b0473a",
+        "madder2": "#d27a5f",
+        "weld": "#d8b44a",
+        "accent": "#1d1a17",
+        "accent_ink": "#f1e8d6"
+      }
+    },
+    {
+      "id": "willow",
+      "name": "Green ground and weld",
+      "colours": {
+        "ground": "#2c4232",
+        "block": "#22281f",
+        "paper": "#f2ead8",
+        "ink": "#1e1c18",
+        "muted": "#4a4438",
+        "red": "#9e2b1f",
+        "outline": "#e6dcbf",
+        "leaf": "#8a9a5b",
+        "leaf2": "#5f7445",
+        "madder": "#b65a45",
+        "madder2": "#dd9a72",
+        "weld": "#dcc05a",
+        "accent": "#1e1c18",
+        "accent_ink": "#f2ead8"
+      }
+    }
+  ],
+  "type": [
+    {
+      "id": "texturina",
+      "display": {
+        "family": "Texturina",
+        "rank": 1446,
+        "role": "display: a gothic text letter softened toward roman",
+        "fallback": "Georgia, serif",
+        "weight": 500,
+        "tracking": "0",
+        "case": "none",
+        "leading": 1.08,
+        "em": 0.55
+      },
+      "text": {
+        "family": "Brawler",
+        "rank": 1032,
+        "role": "text: a sturdy, dark old-style serif",
+        "fallback": "Georgia, serif"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Texturina:ital,wght@0,400..700;1,400&family=Brawler:wght@400;700&display=swap"
+    },
+    {
+      "id": "grenze",
+      "display": {
+        "family": "Grenze Gotisch",
+        "rank": 796,
+        "role": "display: blackletter with roman proportions",
+        "fallback": "Georgia, serif",
+        "weight": 500,
+        "tracking": "0",
+        "case": "none",
+        "leading": 1.08,
+        "em": 0.5
+      },
+      "text": {
+        "family": "IM Fell DW Pica",
+        "rank": 993,
+        "role": "text: an old printing type with an uneven, inked edge",
+        "fallback": "Georgia, serif"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@400..700&family=IM+Fell+DW+Pica:ital@0;1&display=swap"
+    }
+  ],
+  "devices": [
+    "a dense all-over repeat of stems, ribbed leaves and flowers, with no empty ground",
+    "pale outlines on a dark ground",
+    "text set like a Kelmscott leaf: narrow inner margin, wide outer margin with red shoulder-notes",
+    "red for titles and notes, black for the text",
+    "woodcut borders, blocks and decorated initials",
+    "a turnover repeat with a firm, visible structure"
+  ],
+  "avoid": [
+    "copying a named Morris pattern, or a thrush with strawberries",
+    "pattern behind body text",
+    "a third ink colour in the text",
+    "loose, airy layouts: the page is dense"
+  ],
+  "motion": "None beyond a soft fade: a printed page does not move.",
+  "fonts_note": "Google Fonts popularity rank, read from fonts.google.com/metadata/fonts on 2026-12-04, out of 1,961 families. Each is marked open source in that metadata and served free by Google Fonts; check its own licence before shipping it outside the web.",
+  "paint": {
+    "named": true,
+    "named_as": "William Morris",
+    "manner": "an Arts and Crafts hand block-printed wallpaper of the 1880s",
+    "medium": "a hand block print on paper: one wooden block per colour, flat colour with slight misregistration and ink texture",
+    "hand": "a dense all-over repeat of stems, ribbed leaves and flowers with pale outlines on a dark ground; clear structure with rich detail; no empty ground",
+    "light": "none: flat pattern",
+    "composition": "an all-over mirrored repeat that fills the picture edge to edge; plants from the brief's own region or trade",
+    "zone": "panel",
+    "zone_tone": "dark",
+    "texture": "print",
+    "avoid": [
+      "birds stealing strawberries",
+      "copies of any named Morris pattern",
+      "any lettering"
+    ]
+  }
+}

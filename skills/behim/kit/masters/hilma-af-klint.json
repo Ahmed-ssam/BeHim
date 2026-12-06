@@ -1,0 +1,146 @@
+{
+  "schema": "behim.master/1",
+  "id": "hilma-af-klint",
+  "name": "Hilma af Klint",
+  "kind": "creator",
+  "years": "1862 to 1944; abstract series from 1906",
+  "mode": "homage_with_distance",
+  "library": "",
+  "basis": "Documented (Wikipedia, read 2026-12-04): first abstract series in 1906; The Paintings for the Temple (196 works) including The Ten Largest (1907, about 240 x 320 cm); symbols, letters and words, spirals and diagram-like forms; colour with meaning (blue female, yellow male, pink and red for love); linked to Theosophy and spiritism; died 1944. Interpreted for the web: strict mirror symmetry about a vertical axis, discs split into meaningful halves, spirals, petals, small letters, numbered series.",
+  "architecture": "temple",
+  "kinds": {
+    "software": 3,
+    "product": 2,
+    "service": 2,
+    "place": 1,
+    "culture": 3,
+    "community": 2
+  },
+  "palettes": [
+    {
+      "id": "lilac",
+      "name": "Lilac and saffron",
+      "colours": {
+        "ground": "#d3bfdc",
+        "ground2": "#e8dcea",
+        "deep": "#4e3566",
+        "yellow": "#eab54b",
+        "blue": "#7e9fc0",
+        "salmon": "#e8957f",
+        "cream": "#f5ecdb",
+        "green": "#9db07a",
+        "ink": "#2a2131",
+        "muted": "#4a3d54",
+        "accent": "#4e3566",
+        "accent_ink": "#f5ecdb"
+      }
+    },
+    {
+      "id": "salmon",
+      "name": "Salmon and blue",
+      "colours": {
+        "ground": "#efb29b",
+        "ground2": "#f6d3c2",
+        "deep": "#3f2a4f",
+        "yellow": "#f0c35a",
+        "blue": "#6f93b8",
+        "salmon": "#d9705c",
+        "cream": "#f8eedd",
+        "green": "#8fa66c",
+        "ink": "#2c1f2a",
+        "muted": "#4e3846",
+        "accent": "#3f2a4f",
+        "accent_ink": "#f8eedd"
+      }
+    }
+  ],
+  "type": [
+    {
+      "id": "ysabeau",
+      "display": {
+        "family": "Ysabeau SC",
+        "rank": 1141,
+        "role": "display: open small capitals, calm and spaced",
+        "fallback": "Optima, Candara, sans-serif",
+        "weight": 300,
+        "tracking": "0.16em",
+        "case": "none",
+        "leading": 1.12,
+        "em": 0.92
+      },
+      "text": {
+        "family": "Ysabeau",
+        "rank": 1324,
+        "role": "text: a humanist sans with Garamond's bones",
+        "fallback": "Optima, Candara, sans-serif"
+      },
+      "accent": {
+        "family": "Felipa",
+        "rank": 1547,
+        "role": "accent: hand-lettered words placed in the diagrams",
+        "fallback": "cursive"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Ysabeau+SC:wght@1..1000&family=Ysabeau:ital,wght@0,1..1000;1,1..1000&family=Felipa&display=swap"
+    },
+    {
+      "id": "sedan",
+      "display": {
+        "family": "Sedan SC",
+        "rank": 1605,
+        "role": "display: soft serifed small capitals",
+        "fallback": "Georgia, serif",
+        "weight": 400,
+        "tracking": "0.1em",
+        "case": "none",
+        "leading": 1.1,
+        "em": 0.8
+      },
+      "text": {
+        "family": "Sedan",
+        "rank": 1549,
+        "role": "text: the same family, with italic",
+        "fallback": "Georgia, serif"
+      },
+      "accent": {
+        "family": "Felipa",
+        "rank": 1547,
+        "role": "accent: hand-lettered words",
+        "fallback": "cursive"
+      },
+      "href": "https://fonts.googleapis.com/css2?family=Sedan+SC&family=Sedan:ital@0;1&family=Felipa&display=swap"
+    }
+  ],
+  "devices": [
+    "strict mirror symmetry about one vertical axis",
+    "discs split into halves of meaningful colour (yellow and blue)",
+    "spirals growing from the centre",
+    "petal rosettes and dotted rings",
+    "small hand-lettered words placed in the diagrams",
+    "numbered series ('No. 1', 'No. 2')",
+    "mirrored definition lists: term left of the axis, value right"
+  ],
+  "avoid": [
+    "copying any Temple painting's composition",
+    "spiritual or occult claims in the copy",
+    "pastel mush: keep one deep colour for ink"
+  ],
+  "motion": "Discs turn a few degrees into place and spirals draw outward, once.",
+  "fonts_note": "Google Fonts popularity rank, read from fonts.google.com/metadata/fonts on 2026-12-04, out of 1,961 families. Each is marked open source in that metadata and served free by Google Fonts; check its own licence before shipping it outside the web.",
+  "paint": {
+    "named": false,
+    "manner": "an early abstract painting of about 1907, diagrammatic and symmetrical",
+    "medium": "a large flat-colour painting on paper: even, soft-edged colour with no texture",
+    "hand": "exact concentric circles, spirals growing at a steady pitch, petal rosettes, dotted rings, discs split into yellow and blue halves; small marks like handwriting with no legible letters",
+    "light": "none: flat colour",
+    "composition": "strict mirror symmetry about one vertical axis; a large calm ground of lilac or salmon; diagrams floating at both sides, leaving a calm band in the middle",
+    "zone": "centre",
+    "zone_tone": "light",
+    "texture": "flat",
+    "avoid": [
+      "copies of any Temple painting or of The Ten Largest",
+      "legible letters or words",
+      "occult symbols",
+      "gradients"
+    ]
+  }
+}

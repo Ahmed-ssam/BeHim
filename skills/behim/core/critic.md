@@ -104,8 +104,9 @@ One round = critique → fix every **B**, then the **M**s → re-verify:
 5. **No progress:** a round fixed nothing, or created as many new B or M
    findings as it fixed. Stop, report, and ask the user how to proceed.
 
-Never change the approved direction to make a finding go away. If the DNA
-itself is the problem, go back to the approval gate (workflow stage 5).
+Never change the stated direction to make a finding go away. If the DNA
+itself is the problem, go back to the direction (workflow stage 5), say what
+you changed and why, and build again.
 
 ## 6. Claims discipline (the report)
 
