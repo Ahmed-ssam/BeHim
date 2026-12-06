@@ -1,9 +1,0 @@
-{
-  "id": "night-shift-light",
-  "name": "Night Shift: Lit Dark",
-  "sources": [
-    {"id": "chiaroscuro", "weight": 65},
-    {"id": "impressionism", "weight": 35}
-  ],
-  "avoid": ["teal-and-orange colour grading by default", "glossy over-rendered skin", "romanticised baker stereotypes"]
-}

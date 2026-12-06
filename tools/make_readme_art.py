@@ -2,8 +2,8 @@
 BeHim! logo, feature cards, a pipeline diagram and buttons, all as SVG.
 
 Maintainer tool. The artwork is drawn from code so the geometry stays exact,
-and the one fact it states (three medium engines) is checked against the
-repository. Colours are sampled from the logo
+and the one fact it states (one engine: web and UI only) is checked against
+the repository. Colours are sampled from the logo
 (assets/logo.webp), the project's visual identity.
 
 Usage:
@@ -65,7 +65,7 @@ def n(v: float) -> str:
 def facts() -> dict:
     index = json.loads((SKILL / "library" / "index.json").read_text(encoding="utf-8"))
     engines = sorted(p.name for p in (SKILL / "engines").iterdir() if p.is_dir())
-    return {"styles": index["count"], "engines": len(engines)}
+    return {"styles": index["count"], "engines": engines}
 
 
 def document(w: int, h: int, title: str, desc: str, css: str, body: str, defs: str = "") -> str:
@@ -189,13 +189,13 @@ def icon(kind: str) -> str:
 
 
 def features(fx: dict) -> str:
-    if fx["engines"] != 3:
-        raise SystemExit("make_readme_art: the feature card says 'Three medium engines'; update it first")
+    if fx["engines"] != ["digital-experience"]:
+        raise SystemExit("make_readme_art: the feature card says 'Web and UI only'; update it first")
     cards = [
         ("Principles, not copies", ["Learns why a style works,", "not how to copy it."], "orbit"),
         ("Evidence-backed DNA", ["Every trait records how it", "is known, and how sure."], "ladder"),
         ("Weighted blends", ["Mixes 2 to 5 styles, with", "weights and a conflict table."], "blend"),
-        ("Three medium engines", ["Web and UI, brand and", "graphic, art direction."], "bars"),
+        ("Web and UI only", ["Sites, apps and design", "systems, checked in a browser."], "bars"),
         ("Seven-pass critic", ["Mechanical to originality.", "Each finding names its method."], "ring"),
         ("Honest reports", ["A linter rejects claims", "that weren't checked."], "check"),
     ]

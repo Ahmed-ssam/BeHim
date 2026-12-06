@@ -45,7 +45,7 @@ Library profiles of living creators must use `originality.mode:
 | Mode | Meaning |
 |---|---|
 | `transformative` | Default. Principles are applied to a new subject, new structure and new composition |
-| `homage_with_distance` | The output may visibly reference a historical movement's look (e.g. an Art Nouveau-inspired poster), but every element is newly composed. No tracing, no copied motifs from specific works |
+| `homage_with_distance` | The output may visibly reference a historical movement's look (e.g. an Art Nouveau-inspired landing page), but every element is newly composed. No tracing, no copied motifs from specific works |
 | `principle_only` | Only abstract principles carry over. The output should not be recognizable as any specific person's work |
 
 ## Checks before delivery

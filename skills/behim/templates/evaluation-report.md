@@ -1,7 +1,7 @@
 # Evaluation Report: <project / piece>
 
 - **Date:** YYYY-MM-DD
-- **Engine:** digital-experience | brand-graphic | art-direction
+- **Engine:** digital-experience
 - **Style DNA:** <id> v<version> (<source: curated / references / custom / blend>)
 - **Inspection tools used:** <browser screenshots at …px / rendered SVG at …px / Python scripts / none>
 - **Visual verification:** yes (<what was inspected, at which sizes>) | **not visually verified** (<why>)

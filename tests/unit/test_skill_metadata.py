@@ -82,7 +82,7 @@ class SkillMetadataTests(unittest.TestCase):
 
     def test_engine_and_reference_cross_references_exist(self):
         files = sorted((SKILL / "engines").rglob("*.md")) + sorted((SKILL / "references").glob("*.md"))
-        self.assertEqual(len(list((SKILL / "engines").glob("*/ENGINE.md"))), 3)
+        self.assertEqual(len(list((SKILL / "engines").glob("*/ENGINE.md"))), 1)  # web and UI only (D-028)
         checked = 0
         for md in files:
             text = md.read_text(encoding="utf-8")
@@ -93,7 +93,8 @@ class SkillMetadataTests(unittest.TestCase):
         self.assertGreater(checked, 20, "regex matched too few references; the check may be broken")
 
     def test_engines_have_three_parts(self):
-        for engine in ("digital-experience", "brand-graphic", "art-direction"):
+        self.assertEqual(sorted(p.name for p in (SKILL / "engines").iterdir() if p.is_dir()), ["digital-experience"])
+        for engine in ("digital-experience",):
             for part in ("ENGINE.md", "translation.md", "checks.md"):
                 with self.subTest(engine=engine, part=part):
                     self.assertTrue((SKILL / "engines" / engine / part).is_file())

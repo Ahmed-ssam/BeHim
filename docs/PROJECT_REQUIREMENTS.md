@@ -15,7 +15,7 @@ BeHim is a Claude Code Agent Skill, also packaged as a plugin, that:
 
 1. Analyzes artistic and design references.
 2. Extracts their underlying visual principles into a structured, validated **Style DNA**.
-3. Uses that DNA to drive original work in three disciplines: digital experience, brand & graphic, and art direction.
+3. Uses that DNA to drive original web design and UI/UX work. (Brand & graphic and art direction were dropped by D-028, 2026-12-06.)
 
 It exists to counter generic AI-generated visual output.
 
@@ -27,9 +27,9 @@ It exists to counter generic AI-generated visual output.
 |---|---|---|
 | S-1 | Websites, landing pages, SaaS dashboards, web apps, UI/UX, design systems, responsive UI, components | Digital Experience |
 | S-2 | Website motion: micro-interactions, hover, scroll, page transitions; timing, easing, `prefers-reduced-motion` | Digital Experience |
-| S-3 | Logos, wordmarks, symbols, brand identity and guidelines, typography and color systems | Brand & Graphic |
-| S-4 | Posters, editorial layouts, advertising and social graphics, packaging, labels, brochures, print | Brand & Graphic |
-| S-5 | Illustration direction, editorial art, moodboards, creative and campaign concepts, visual storytelling | Art Direction |
+| S-3 | Site assets: header logo, favicon and share image (brand identity and guidelines removed by D-028) | Digital Experience |
+| S-4 | Removed by D-028: posters, editorial layouts, advertising and social graphics, packaging, labels, brochures, print | — |
+| S-5 | Removed by D-028: illustration direction, editorial art, moodboards, creative and campaign concepts, visual storytelling | — |
 
 | ID | Explicitly **out** of scope (v0.x–v1.x) |
 |---|---|
@@ -80,13 +80,13 @@ It exists to counter generic AI-generated visual output.
 - **R-ENG-DX-1** The digital engine runs the 15-step flow in spec §7.1. It produces design tokens: color, type, spacing, radius, elevation, and motion.
 - **R-ENG-DX-2** It adapts to the project's existing stack. It adds no framework or dependency unless justified and, when the addition is material, approved.
 - **R-ENG-DX-3** Motion rules: each animation has a purpose, prefers transform/opacity, and degrades under `prefers-reduced-motion`. No decorative parallax by default.
-- **R-ENG-BG-1** Logos as clean SVG, checked for:
+- **R-ENG-BG-1** Site logos and favicons (D-028) as clean SVG, checked for:
   - monochrome variant
   - 16–32 px legibility
   - negative space
   - no resemblance to known marks (reviewed by the critic)
-- **R-ENG-BG-2** Print outputs state dimensions, bleed, safe area, resolution and color-profile requirements. The skill never claims "print-ready" unless those were checked.
-- **R-ENG-AD-1** Art direction runs the 8-step flow in spec §7.3. It never assumes raster generation is available: it detects the capability or offers an alternative (an SVG study, a written brief, or a prompt pack for an external tool).
+- **R-ENG-BG-2** Removed by D-028 (print outputs). The report linter still rejects an unchecked "print-ready" claim.
+- **R-ENG-AD-1** Removed by D-028 (art direction).
 
 ### 3.6 Execution adapters
 - **R-EXE-1** Provider-agnostic stages: analysis → DNA → translation → execution → evaluation.

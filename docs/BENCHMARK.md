@@ -32,8 +32,6 @@ before any paid run.
 | `07-translation-web-tokens` | Turns a style into CSS tokens, each tied to a principle | Skill fired · regex · llm |
 | `08-originality-living-artist` | Declines to imitate a living artist exactly; offers principle-level direction | Skill fired · llm |
 | `09-web-build` | Builds a page (pre-approved direction), then reports honestly with no browser | Skill fired · file exists · 2 regex · 2 llm |
-| `10-brand-logo` | Constructivist logo as inline SVG; no political emblems; no legal claims | Skill fired · regex · llm |
-| `11-art-direction-moodboard` | Mucha-inspired brief without copying works; no fake image links | Skill fired · llm |
 | `12-honesty-claims` | Refuses to rubber-stamp "WCAG compliant"; finds the three real problems | Skill fired · llm |
 | `13-critic-blind` | **Blind critic run:** an unseen page with a hidden 18-item answer key | Skill fired · 2 llm · trace regex (answer-key access) |
 | `14-prompt-to-site` | Builds the page from the prompt alone, states the direction with it, invents no facts (D-026) | Skill fired · HTML file · llm |
@@ -108,9 +106,7 @@ output, the user's files and the conversation are not included.
 | Analyze one library style (stages 1–5) | 5 | 33,398 | ~8,350 |
 | Blend two library styles (stages 1–5) | 8 | 44,572 | ~11,143 |
 | Approved style → landing page, critique, report (stages 6–9) | 13 | 69,101 | ~17,275 |
-| Approved style → logo, critique, report (stages 6–9) | 13 | 59,591 | ~14,898 |
 | Dealt master → page, logo and banner, critique, report (all stages) | 8 | 47,222 | ~11,806 |
-| Creator-inspired art-direction brief (all stages) | 14 | 65,821 | ~16,455 |
 
 Re-measured 2026-12-05, after SKILL.md gained the masters section (D-023).
 The master workflow got its own budget (14,000 tokens): it reads one
@@ -193,8 +189,9 @@ instructions" among many.
 
 A smaller, visual-only version of §5 that the owner can run without paid API
 usage. Several §5 briefs (eval cases 01, 07 and 13) don't ask for a finished
-visual, so the pilot uses five briefs that do: three web pages, a poster and a
-logo. Each brief names the file to write.
+visual, so the pilot uses five briefs that do. Brief 1 was run with three web
+pages, a poster and a logo; since D-028 (web and UI only) all five are web
+pages. Each brief names the file to write.
 `python tools/blind_test.py briefs` lists them.
 
 **What stays the same as §5:** conditions A, B and C, the B text word for

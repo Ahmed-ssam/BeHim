@@ -3,13 +3,13 @@ name: behim
 description: >-
   BeHim! Universal Style Intelligence Engine. Analyzes visual references, art and
   design movements, and websites. Extracts a structured, evidence-backed Style DNA,
-  blends styles with controlled weights, and applies the result to original work:
-  websites, UI, design systems, web animation, logos, brand identity, posters,
-  editorial, packaging, print, illustration direction, and moodboards. Use when
-  the user wants a design to feel distinctive or "less generic", asks to analyze
-  references or a site's visual language, wants a style or movement applied or
-  combined (e.g. Bauhaus + Art Nouveau), wants reusable Style DNA, or asks why a
-  design looks generic.
+  blends styles with controlled weights, and applies the result to original web
+  work: websites, landing pages, web apps, dashboards, UI/UX, design systems and
+  web animation, with the logo, favicon and share image a site needs. Use when
+  the user wants a site or interface to feel distinctive or "less generic", asks
+  to analyze references or a site's visual language, wants a style or movement
+  applied or combined (e.g. Bauhaus + Art Nouveau), wants reusable Style DNA, or
+  asks why a design looks generic.
 license: Apache-2.0
 compatibility: Designed for Claude Code. Helper scripts need Python 3.10+ (standard library only).
 metadata:
@@ -48,11 +48,11 @@ into **principles**, encode them as **Style DNA**, and use that DNA to make
 5. **Privacy.** Keep the user's files, images and pages local; ask before
    sending them anywhere. Only a page picture's prompt (short public words and
    the look) goes, unasked, to the user's connected Cloudflare account.
-6. **Scope.** In scope: digital experience (web, UI, website motion), brand and
-   graphic (identity, logo, poster, editorial, packaging, print), and art
-   direction (illustration direction, moodboards, concepts). Out of scope: 3D,
-   character design, general motion graphics, animated ad campaigns and video.
-   Say so and offer the in-scope part, such as a style direction document.
+6. **Scope: web and UI only.** In scope: websites, landing pages, web apps,
+   dashboards, UI/UX, design systems and website motion, plus the logo, favicon
+   and share image a site needs. Out of scope: brand identity, print, posters,
+   packaging, illustration and art direction, 3D, character design, general
+   motion graphics and video. Say so and offer the web part, such as the site.
 
 ## Workflow
 
@@ -72,9 +72,8 @@ with their next prompt.
    the 3–6 key principles, palette, type and shape character, what it avoids,
    open uncertainties and blend weights. Stop to show it first only when the
    user asks to see it.
-6. **Execute.** Load the medium engine (see the table below) and follow its
-   workflow. Respect the existing architecture. Add no material dependencies
-   without approval.
+6. **Execute.** Load the web engine (below) and follow its workflow. Respect
+   the existing architecture. Add no material dependencies without approval.
 7. **Critique.** Follow `core/critic.md`: scripts first, then the render at
    the narrowest size, then fidelity to each DNA principle, genericness,
    function, honesty and originality. Every finding names its method.
@@ -117,24 +116,19 @@ designs the page as one picture, BeHim rebuilds it. Read `kit/MOCKUP.md` first.
 The manual route (`PROMPTS.md`) and paid APIs (`--provider openai|gemini`, after
 `--dry-run` and only with `--yes-charge` once the user agrees to pay) remain.
 
-## Medium engines (load exactly the one you need)
+## The web engine
 
-| Request | Engine |
-|---|---|
-| Website, landing page, dashboard, web app, UI/UX, design system, website animation | `engines/digital-experience/ENGINE.md` |
-| Logo, brand identity, guidelines, poster, editorial, social graphic, packaging, print | `engines/brand-graphic/ENGINE.md` |
-| Illustration direction, moodboard, creative or campaign concept, visual storytelling | `engines/art-direction/ENGINE.md` |
+For a website, landing page, dashboard, web app, UI/UX, design system or
+website animation, load `engines/digital-experience/ENGINE.md`. It points to
+its `translation.md` (DNA → web decisions) and `checks.md` (pre-delivery
+checks). Report results with `templates/evaluation-report.md`. Never claim
+visual verification you didn't perform.
 
-Each engine points to its own `translation.md` (DNA → medium decisions) and
-`checks.md` (pre-delivery checks). Report results with
-`templates/evaluation-report.md`. Never claim visual verification you didn't
-perform. If a request spans two media (e.g. a brand plus its website), do the
-brand engine first, then reuse its system in the digital engine.
+## Websites and their logo and banner: become a master
 
-## Websites, logos and banners: become a master
-
-For a website, landing page, logo or banner, work **as a master**: one artist's
-hand and page architecture, not a style's colours on a stock layout.
+For a website or landing page, and the logo and share banner it needs, work
+**as a master**: one artist's hand and page architecture, not a style's colours
+on a stock layout.
 
 1. **Deal or name.** `deal.py --kind KIND` deals a master suited to the client,
    away from the folder's recent deals. If the user names one of the masters,
@@ -195,7 +189,7 @@ reasoning, say that the script wasn't run, and lower your confidence.
 |---|---|
 | Validate a DNA | `validate_dna.py dna.json [--strict]` |
 | Blend styles | `blend_styles.py request.json --out blended.json` |
-| Search library | `search_library.py "query" [--medium web\|brand\|graphic\|print\|illustration]` · `--show ID` · `--related ID` |
+| Search library | `search_library.py "query" [--medium web]` · `--show ID` · `--related ID` |
 | Save / list / export custom profiles | `profile_tool.py save dna.json` · `list` · `export ID --format yaml` |
 | Check WCAG contrast | `contrast_check.py "#fg" "#bg"` · `--pairs pairs.json` |
 | Measure an image's palette | `analyze_palette.py image.png [--dna-block --source ref-01]` |
@@ -230,14 +224,13 @@ Custom profiles live **outside** the skill. By default they go in
 | `core/execution.md` | Before execution: detect which tools (browser, Python, image generation) actually exist |
 | `core/critic.md` | Critiquing and refining any output (stages 7–8) |
 | `references/color-harmony.md` | Building or critiquing a palette |
-| `references/visual-hierarchy.md` | Laying out or critiquing any page, poster or screen |
+| `references/visual-hierarchy.md` | Laying out or critiquing any page or screen |
 | `references/typography.md` | Building a type system |
 | `references/accessibility.md` | Any screen output: contrast, spacing, targets |
 | `references/motion.md` | Any website animation or interaction |
-| `references/print-production.md` | Anything that will be printed |
 | `schemas/style-dna.schema.json` | You need the exact allowed values for a trait |
 | `templates/custom-profile.json` | Starting a new custom profile |
-| `kit/masters/METHOD.md`, `kit/masters/<id>.md` | Before a website, logo or banner made as a master |
+| `kit/masters/METHOD.md`, `kit/masters/<id>.md` | Before a website (or its logo or banner) made as a master |
 | `kit/MOCKUP.md` | Before a page designed as a picture (prompts, pictures, layout, build) |
 
 ## How to talk about design

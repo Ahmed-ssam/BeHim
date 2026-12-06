@@ -19,9 +19,7 @@ BUDGET = {  # estimated tokens
     "analyze-one-style": 9000,
     "blend-two-styles": 12500,
     "web-build": 19500,
-    "brand-logo": 17000,
     "master-web": 14000,
-    "art-direction": 19000,
 }
 
 

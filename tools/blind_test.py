@@ -93,14 +93,13 @@ DEFAULT_BRIEFS = [
                  "drawing on a real architectural or graphic design tradition of your choice. " + DELIVERY_WEB),
     },
     {
-        "id": "02-kiln-yard-poster",
-        "title": "Kiln Yard: open-studio poster (Bauhaus 70 / Art Nouveau 30)",
-        "deliverable": "poster.svg",
-        "text": ("Kiln Yard is a fictional small ceramics studio. Design a poster for its open studio weekend, "
-                 "blending Bauhaus and Art Nouveau, roughly 70/30 in favour of Bauhaus. The facts: Open Studio "
-                 "Weekend, 14 and 15 March, 10:00 to 17:00, Kiln Yard, 3 Brook Street. Free entry. Wheel-throwing "
-                 "demonstrations every hour. Deliver it as `poster.svg` in the current folder: A3 portrait "
-                 "proportions (297 by 420), self-contained, with no external images or fonts."),
+        "id": "02-kiln-yard-weekend",
+        "title": "Kiln Yard: open-studio weekend page (Bauhaus 70 / Art Nouveau 30)",
+        "deliverable": "index.html",
+        "text": ("Kiln Yard is a fictional small ceramics studio. Design a one-page website for its open studio "
+                 "weekend, blending Bauhaus and Art Nouveau, roughly 70/30 in favour of Bauhaus. The facts: Open "
+                 "Studio Weekend, 14 and 15 March, 10:00 to 17:00, Kiln Yard, 3 Brook Street. Free entry. "
+                 "Wheel-throwing demonstrations every hour. " + DELIVERY_WEB),
     },
     {
         "id": "03-borrowed-ground-landing",
@@ -113,14 +112,13 @@ DEFAULT_BRIEFS = [
                  "neobrutalist style. " + DELIVERY_WEB),
     },
     {
-        "id": "04-spoke-wrench-logo",
-        "title": "Spoke & Wrench: logo (Russian Constructivism)",
-        "deliverable": "logo.svg",
-        "small_sizes": [16, 32, 64],
+        "id": "04-spoke-wrench-landing",
+        "title": "Spoke & Wrench: landing page (Russian Constructivism)",
+        "deliverable": "index.html",
         "text": ("Spoke & Wrench is a fictional bicycle-repair co-op where members fix their own bikes with "
-                 "shared tools and help from volunteer mechanics. Design its logo, based on the principles of "
-                 "Russian Constructivism. It should still read at small sizes and work in one colour. Deliver it "
-                 "as `logo.svg` in the current folder: self-contained, with no external images or fonts."),
+                 "shared tools and help from volunteer mechanics. Design its landing page, based on the "
+                 "principles of Russian Constructivism, with a small logo in the header that still reads at "
+                 "16 px. " + DELIVERY_WEB),
     },
     {
         "id": "05-open-plan-site",

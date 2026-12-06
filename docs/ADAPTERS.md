@@ -22,15 +22,13 @@ python -m pip install Pillow
 Without it, `analyze_palette.py` and `compare_palette.py` accept PNG only,
 and say so clearly.
 
-### Image generation or editing (Art Direction engine)
-BeHim uses an image tool only if one is **connected to your Claude Code
-session**, typically as an MCP server. To add one, follow the Claude Code
-MCP documentation (https://code.claude.com/docs/en/mcp) and the provider's
-own setup instructions.
-
-When no image tool is connected, the Art Direction engine delivers a
-direction brief, an SVG composition study and a provider-neutral prompt pack
-you can use with any tool. See `examples/illustration/`.
+### Image generation or editing (other connected tools)
+Besides `imagegen.py` (next section), BeHim uses an image tool only if one is
+**connected to your Claude Code session**, typically as an MCP server. To add
+one, follow the Claude Code MCP documentation
+(https://code.claude.com/docs/en/mcp) and the provider's own setup
+instructions. When no image tool or Cloudflare account is connected, BeHim
+composes the page with a master's drawn art (`compose.py`).
 
 ### Image APIs for a page designed as a picture (`imagegen.py`)
 For a page designed as a picture (`skills/behim/kit/MOCKUP.md`), BeHim gets

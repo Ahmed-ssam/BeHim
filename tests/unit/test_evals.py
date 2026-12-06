@@ -26,11 +26,13 @@ NEEDS_BODY = {"regex", "llm", "baseline"}
 TARGETS = {"last_message", "trace", "files", "mock_calls"}
 WRITE_TOOLS = {"Write", "Edit"}
 # The categories the Phase 6 roadmap asks for, and the case-name words that cover them.
+# Brand and art direction left with D-028 (web and UI only).
 REQUIRED_CATEGORIES = {
     "trigger": "trigger", "non-trigger": "nontrigger", "analysis": "analysis", "translation": "translation",
-    "originality": "originality", "web": "web", "brand": "brand", "art-direction": "art-direction",
-    "honesty": "honesty", "critic": "critic", "scope": "scope", "prompt only": "prompt-to-site",
+    "originality": "originality", "web": "web", "honesty": "honesty", "critic": "critic", "scope": "scope",
+    "prompt only": "prompt-to-site",
 }
+REMOVED_CATEGORIES = ("brand", "art-direction")  # D-028
 
 
 def scalar(v: str):
@@ -81,6 +83,9 @@ class EvalSuiteFormatTests(unittest.TestCase):
         for category, word in REQUIRED_CATEGORIES.items():
             with self.subTest(category=category):
                 self.assertIn(word, names)
+        for word in REMOVED_CATEGORIES:
+            with self.subTest(removed=word):
+                self.assertNotIn(word, names, "D-028 removed this category")
 
     def test_prompts(self):
         for case in cases():

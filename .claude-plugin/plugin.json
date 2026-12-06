@@ -1,10 +1,10 @@
 {
   "name": "behim",
   "version": "0.1.0",
-  "description": "BeHim! Universal Style Intelligence Engine. Analyzes visual references and art and design movements, extracts evidence-backed Style DNA, blends styles with controlled weights, and applies them to original web, brand and art-direction work with honest, checked results.",
+  "description": "BeHim! Universal Style Intelligence Engine. Analyzes visual references and art and design movements, extracts evidence-backed Style DNA, blends styles with controlled weights, and applies them to original websites, web apps and UI with honest, checked results.",
   "author": {
     "name": "Ahmed Elmasry Essam"
   },
   "license": "Apache-2.0",
-  "keywords": ["design", "style", "style-dna", "art-direction", "branding", "web-design", "accessibility", "art-movements"]
+  "keywords": ["design", "style", "style-dna", "web-design", "ui-design", "landing-page", "accessibility", "art-movements"]
 }

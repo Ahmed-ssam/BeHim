@@ -19,7 +19,7 @@ capability from memory or from the project's README.
 | Shell with Python 3.10+ | Run `python --version`, `python3 --version` or `py -3 --version` | Bundled scripts: validation, blending, contrast, palette, SVG lint, critic scan, report lint | Do the step by reasoning; say the script wasn't run; lower confidence |
 | Browser or preview tool | A browser, preview or screenshot tool is in your tool list | Rendering pages and SVGs; screenshots at several widths; DOM checks | Report **not visually verified** |
 | Vision on images | You can open image files the user supplied | Reference analysis; inspecting generated images | Ask the user to describe them; lower confidence |
-| Image generation or editing | `imagegen.py --status` reports Cloudflare connected, or a connected tool that explicitly generates or edits images | Illustration and art-direction outputs | Direction brief, SVG study and a provider-neutral prompt pack (see `engines/art-direction/ENGINE.md`) |
+| Image generation or editing | `imagegen.py --status` reports Cloudflare connected, or a connected tool that explicitly generates or edits images | A page designed as a picture (`kit/MOCKUP.md`) | Compose the page with the master's drawn art (`compose.py`) |
 | Pillow (optional Python extra) | `python -c "import PIL"` succeeds | JPEG and WebP palette analysis | Ask for PNG, or estimate visually with confidence `low` |
 
 ## Rules

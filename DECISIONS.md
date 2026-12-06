@@ -268,3 +268,16 @@ Status values: **Proposed** (needs owner approval), **Assumed** (non-blocking de
 - **Why:** the owner asked for the newer model. Making it the default would put a card and credits in front of every user's first page.
 - **Trade-offs:** only new pictures are made with it. Its edit mode takes reference pictures as links, and BeHim doesn't upload the user's pictures anywhere to make links. Its layout boxes could pin the menu bar, headline and cards in place, but that isn't used yet. The free `@cf/` FLUX.2 [klein] 9B (about 1,455 neurons a picture, so about 6 a day within 9,000) was not added.
 - **Tested:** against recorded answers only: the envelope, both answer shapes on the model page, base64, failures, the refusal without `--yes-charge`, the status and setup's free test picture. No live call: it would cost money, and this project never runs a paid generation.
+
+### D-028 · Web and UI only
+- **Date:** 2026-12-06 · **Status:** Accepted (owner: "i just want our tool to focus only on web designs and ui/ux"; the cut plan approved with "Yes, cut it")
+- **Context:** BeHim had three engines: Digital Experience (web and UI), Brand & Graphic (identity, logos, posters, editorial, packaging, print) and Art Direction (illustration direction, moodboards, concepts). Since D-022 to D-027, nearly all the work has gone into web pages: masters, painted heroes, pages designed as a picture and the prompt-to-site flow. The owner felt the project had sprawled and wanted one clear product.
+- **Decision:**
+  - BeHim does web design and UI/UX only: websites, landing pages, web apps, dashboards, design systems and web animation, plus the header logo, favicon and share image a site needs.
+  - Removed: the brand-graphic and art-direction engines, `references/print-production.md`, the branding and illustration examples, and evals 10 (brand logo) and 11 (art-direction moodboard). They stay in git history.
+  - Brand identity, print, posters, packaging, illustration and art direction are out of scope. BeHim says so and offers the web part.
+  - Evals 02, 05 and 08 now ask about a website instead of posters. The blind pilot's poster and logo briefs are now web pages.
+  - Kept: the library (its profiles still rate each style for brand, graphic, print and illustration, as facts about the style; the skill documents only `--medium web`), the masters and their hero layouts named after the art ("poster", "album", "print"), `svg_check.py --logo` for site logos, and the report linter's rule against an unchecked "print-ready" claim.
+  - The name and tagline ("Universal Style Intelligence Engine") are unchanged for now.
+- **Why:** one product that does one thing well is easier to explain, test and trust. The strongest work so far is all web.
+- **Trade-offs:** users who want a logo system, a poster or an illustration brief are turned away. "Universal" in the tagline now overstates the scope.

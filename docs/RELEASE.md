@@ -59,7 +59,7 @@ Commit, then run every check again.
 3. Description: *BeHim! Universal Style Intelligence Engine: a Claude Code skill
    and plugin for evidence-backed Style DNA and original design work.*
 4. Topics, for example: `claude-code`, `claude-skill`, `claude-plugin`,
-   `design`, `style-dna`, `art-direction`, `branding`, `web-design`.
+   `design`, `style-dna`, `web-design`, `ui-design`, `landing-page`.
 
 ## 4. Push (only with approval)
 

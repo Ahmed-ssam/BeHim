@@ -1,6 +1,6 @@
 # Visual Hierarchy: Reference
 
-Read this when laying out any page, poster or screen, and when critiquing one.
+Read this when laying out any page or screen, and when critiquing one.
 It informs the DNA traits `composition.hierarchy`, `composition.focal_points`
 and `typography.scale_contrast`. Sources were consulted on 2026-12-04.
 
@@ -32,7 +32,7 @@ attention (Wikipedia).
 Wikipedia lists four physical categories (colour, size, alignment,
 character). NN/g works with three tools (contrast, scale, grouping) and argues
 that colour works through contrast rather than hue. BeHim uses both lists:
-NN/g's for UI work, and Wikipedia's for posters and illustration.
+NN/g's for UI work, and Wikipedia's for pictures and painted heroes.
 
 ## Sources
 - Nielsen Norman Group, Kelley Gordon, "Visual Hierarchy in UX: Definition" (2021). https://www.nngroup.com/articles/visual-hierarchy-ux-definition/. Accessed 2026-12-04.

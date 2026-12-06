@@ -160,6 +160,13 @@ change formats.
   geometric patterns was attempted and left out: not enough readable sources.
 
 ### Changed
+- **Web and UI only** (D-028). BeHim now does web design and UI/UX:
+  websites, landing pages, web apps, dashboards, design systems and web
+  animation, plus the logo, favicon and share image a site needs. Brand
+  identity, print, posters, packaging, illustration and art direction are out
+  of scope; BeHim says so and offers the web part. Evals 02, 05 and 08 and
+  the blind pilot's poster and logo briefs now ask for websites. The README,
+  SKILL.md, the plugin listing and the docs say so.
 - **No approval stop** (D-026, replacing the approval half of D-020). BeHim
   builds from the prompt and states the direction with the result; the next
   prompt steers it. It stops first only when the user asks to see the
@@ -176,6 +183,12 @@ change formats.
   user's own key, after the user agrees to pay (`--yes-charge`).
 - `SECURITY.md` and `docs/ADAPTERS.md` now list the scripts that start a
   browser or reach the network, and exactly what each one sends.
+
+### Removed
+- The Brand & Graphic and Art Direction engines, `references/print-production.md`,
+  the `branding` and `illustration` examples, and evals 10 (brand logo) and 11
+  (art-direction moodboard), with their context-cost workflows (D-028). They
+  remain in git history.
 
 ### Fixed
 Found by CI on Windows (2026-12-06):

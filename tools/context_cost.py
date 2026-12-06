@@ -58,24 +58,10 @@ SCENARIOS: dict[str, dict] = {
            "engines/digital-experience/checks.md", "references/motion.md",
            "references/accessibility.md", "references/typography.md"] + CRITIC,
     },
-    "brand-logo": {
-        "what": "Approved style -> logo, with critique and report (stages 6-9)",
-        "files": SKILL_MD + ["core/style-dna.md"] + profile("movements/constructivism")
-        + ["engines/brand-graphic/ENGINE.md", "engines/brand-graphic/translation.md",
-           "engines/brand-graphic/checks.md", "references/typography.md",
-           "references/accessibility.md", "references/color-harmony.md"] + CRITIC,
-    },
     "master-web": {
         "what": "Dealt master -> page, logo and banner, with critique and report (all stages)",
         "files": SKILL_MD + ["core/originality-policy.md", "kit/masters/METHOD.md", "kit/masters/gustav-klimt.md"]
         + ["references/accessibility.md"] + CRITIC,
-    },
-    "art-direction": {
-        "what": "Creator-inspired art-direction brief (all stages; real artist, so originality policy)",
-        "files": SKILL_MD + ANALYSIS + ["core/originality-policy.md"] + profile("creators/alphonse-mucha")
-        + ["engines/art-direction/ENGINE.md", "engines/art-direction/translation.md",
-           "engines/art-direction/checks.md", "references/color-harmony.md",
-           "references/visual-hierarchy.md"] + CRITIC,
     },
 }
 

@@ -12,10 +12,10 @@ if you installed the plugin).
 | Find out why a design feels generic | "Our landing page looks like every startup site. Why, and what would make it distinctive?" |
 | Understand a style | "Analyze the Swiss International Style: principles, palette, type, and how sure you are about each." |
 | Capture your references | "Here are three screenshots of sites I like. Create a reusable Style DNA from them." |
-| Combine styles | "Blend Bauhaus and Art Nouveau, about 70/30, for a ceramics studio's posters." |
+| Combine styles | "Blend Bauhaus and Art Nouveau, about 70/30, for a ceramics studio's website." |
 | Apply a style to a website | "Restyle this project's landing page in a De Stijl direction." |
-| Create a brand mark | "Design a logo for a bike-repair co-op using Constructivist principles." |
-| Direct illustration | "Write an art-direction brief for a picture book about tide pools, inspired by Art Nouveau." |
+| Build from a prompt | "Make a landing page for a bike-repair co-op, using Constructivist principles." |
+| Design an interface | "Build a dashboard for a tide-pool survey team that feels like Art Nouveau." |
 | Review existing work | "Critique this page against our brand's Style DNA." |
 
 You don't need design vocabulary. BeHim explains decisions by what they do,

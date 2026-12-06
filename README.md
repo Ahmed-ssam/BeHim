@@ -12,12 +12,12 @@
 
 **BeHim** is an open-source **Agent Skill and plugin for Claude Code**. It turns
 visual inspiration into principles, encodes those principles as a structured
-**Style DNA**, and uses that DNA to create original websites, brand identities,
-posters and art direction that are coherent and deliberately designed, not
-generic.
+**Style DNA**, and uses that DNA to create original websites, web apps and
+interfaces that are coherent and deliberately designed, not generic. BeHim does
+web design and UI/UX only.
 
 <div align="center">
-<img src="assets/features.svg" alt="Principles, not copies. Evidence-backed DNA. Weighted blends of 2 to 5 styles. Three medium engines. A seven-pass critic. Honest reports." width="100%">
+<img src="assets/features.svg" alt="Principles, not copies. Evidence-backed DNA. Weighted blends of 2 to 5 styles. Web and UI only. A seven-pass critic. Honest reports." width="100%">
 </div>
 
 > [!NOTE]
@@ -56,15 +56,13 @@ BeHim attacks all three:
 
 ## What it covers
 
-| Engine | Medium |
-|---|---|
-| **Digital Experience** | Websites, landing pages, UI, design systems, web animation |
-| **Brand & Graphic** | Logos, brand identity, guidelines, posters, editorial, packaging, print |
-| **Art Direction** | Illustration direction, moodboards, creative concepts, visual storytelling |
+Web design and UI/UX: websites, landing pages, web apps, dashboards, design
+systems and web animation, plus the logo, favicon and share image a site needs.
+One engine, Digital Experience, does this work.
 
-**Out of scope:** 3D, character design, general motion graphics, animated ad
-campaigns and video. BeHim says so and offers the in-scope part instead, such
-as a style direction document.
+**Out of scope:** brand identity, print, posters, packaging, illustration and
+art direction, 3D, character design, general motion graphics and video. BeHim
+says so and offers the web part instead, such as the site itself.
 
 ## How it works
 
@@ -97,15 +95,15 @@ BeHim/
 ├── skills/behim/            the skill itself (this folder is what you install)
 │   ├── SKILL.md             entry point (≤ 250 lines)
 │   ├── core/                analysis, Style DNA, blending, originality, provenance, execution, critic
-│   ├── engines/             digital-experience/, brand-graphic/, art-direction/
-│   ├── kit/                 masters/ (six artists' profiles, page architectures and CSS), styles/ (movement web translations), base CSS and motion
+│   ├── engines/             digital-experience/ (the web engine)
+│   ├── kit/                 masters/ (nine masters' profiles, page architectures and CSS), styles/ (movement web translations), base CSS and motion
 │   ├── library/             37 researched style profiles (.json DNA + .md research), index.json, catalogue.json
-│   ├── references/          colour, hierarchy, typography, accessibility, motion, print
+│   ├── references/          colour, hierarchy, typography, accessibility, motion
 │   ├── schemas/             JSON Schemas for Style DNA, profiles and blend requests
 │   ├── scripts/             stdlib-only Python tools
 │   └── templates/           evaluation report, custom profile
 ├── evals/                   behaviour eval cases for `claude plugin eval`
-├── examples/                real worked examples, one per engine, plus the critic's test page
+├── examples/                worked examples: a website and the critic's test page
 ├── tests/                   unit, schema and integration tests
 ├── tools/                   maintainer tools (library generators, catalogue builder, context-cost estimate, README artwork, blind-test kit)
 └── docs/                    the guides listed below
@@ -152,8 +150,8 @@ More detail: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
   it fits free fonts to the lettering, samples the colours, places everything
   in the picture's own grid with a phone layout, corrects each line against
   the picture by screenshot, and runs `browser_check.py`.
-- **Three medium engines**, each with translation rules (DNA → medium decisions)
-  and pre-delivery checklists.
+- **One web engine** with translation rules (DNA → tokens, layout, type and
+  motion) and a pre-delivery checklist.
 - **Visual Critic** with seven passes, severities, three-round refinement and
   claims discipline.
 - **Helper scripts** (standard library only):
@@ -289,9 +287,9 @@ plugin):
 
 - "My landing page looks generic. Why, and what direction would make it distinctive?"
 - "Analyze these three screenshots and create a reusable Style DNA."
-- "Blend Bauhaus and Art Nouveau, about 70/30, for a ceramics studio's posters."
-- "Design a logo for a bike-repair co-op using Constructivist principles."
-- "Write an art-direction brief for a picture book, inspired by Art Nouveau."
+- "Blend Bauhaus and Art Nouveau, about 70/30, for a ceramics studio's website."
+- "Make a landing page for a bike-repair co-op, using Constructivist principles."
+- "Build a dashboard for a tide-pool survey team that feels like Art Nouveau."
 - "Review this page and tell me why it looks generic."
 
 You don't need design vocabulary. BeHim explains each decision by what it
@@ -309,7 +307,7 @@ BeHim needs no configuration. Optional settings:
 | Custom profiles | `<project>/.behim/styles/` | Your own Style DNAs, kept outside the skill so updates never overwrite them |
 | Personal profiles | `~/.behim/styles/`, or `$BEHIM_HOME/styles` when `BEHIM_HOME` is set | Profiles you want in every project |
 | Pillow (optional) | not installed | JPEG and WebP palette analysis (`pip install Pillow`). PNG works without it |
-| Image generation (optional) | none | The Art Direction engine produces a prompt pack and value studies when no image generator is connected |
+| Image generation (optional) | none | Connect your free Cloudflare account (`imagegen.py --setup cloudflare`) for painted pages. Without it, BeHim composes pages with a master's drawn art |
 
 Details: [docs/ADAPTERS.md](docs/ADAPTERS.md).
 
@@ -324,7 +322,7 @@ Details: [docs/ADAPTERS.md](docs/ADAPTERS.md).
 | [ARCHITECTURE](docs/ARCHITECTURE.md) | How the skill is built and why |
 | [STYLE_DNA_SPECIFICATION](docs/STYLE_DNA_SPECIFICATION.md) | The DNA format |
 | [STYLE_LIBRARY_GUIDE](docs/STYLE_LIBRARY_GUIDE.md) | Library quality gate and research rules |
-| [ENGINES](docs/ENGINES.md) | The three medium engines |
+| [ENGINES](docs/ENGINES.md) | The web engine |
 | [EVALUATION](docs/EVALUATION.md) | The Visual Critic, tests and evals |
 | [BENCHMARK](docs/BENCHMARK.md) | Eval suite, context cost, A/B/C protocol |
 | [BLIND_TEST](docs/BLIND_TEST.md) | Run the blind A/B/C comparison yourself |

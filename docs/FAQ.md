@@ -37,9 +37,11 @@ browser or screenshot tool in the session. BeHim doesn't claim checks it
 didn't do.
 
 **Can it generate images?**
-Not by itself. It writes code, SVG, direction documents and prompt packs. If
-an image generator is connected to Claude Code, the Art Direction engine can
-use it, after asking you.
+Not by itself. For a page designed as a picture, it gets the picture from
+your free Cloudflare account once you connect it (`imagegen.py --setup
+cloudflare`), and rebuilds it as a real page. Without it, BeHim composes the
+page with a master's drawn art. Paid image APIs run only after you agree to
+pay.
 
 **Can it do 3D, character design or video?**
 No, those are out of scope. It will offer the in-scope part, such as a style

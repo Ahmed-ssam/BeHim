@@ -62,8 +62,10 @@ class PluginPackagingTests(unittest.TestCase):
 
     def test_description_matches_skill_scope(self):
         desc = self.plugin["description"].lower()
-        for word in ("style dna", "web", "brand", "art-direction"):
+        for word in ("style dna", "web", "ui"):
             self.assertIn(word, desc)
+        for word in ("brand", "art-direction", "print", "poster"):
+            self.assertNotIn(word, desc)
 
 
 if __name__ == "__main__":

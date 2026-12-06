@@ -219,10 +219,10 @@ on Windows or `~/.claude/skills/behim` on macOS and Linux.
    session, ask:
 
    ```
-   /behim Which medium engines do you have, and which library styles are closest to "geometric, primary colours"?
+   /behim Which engine do you have, and which library styles are closest to "geometric, primary colours"?
    ```
 
-   BeHim should name its three engines (read from `engines/`) and run
+   BeHim should name its web engine (read from `engines/`) and run
    `search_library.py`. Claude Code may ask permission to run `python`; allow
    it. This uses your normal Claude usage, like any message.
 
