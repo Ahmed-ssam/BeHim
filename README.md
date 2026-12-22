@@ -60,9 +60,6 @@ Web design and UI/UX: websites, landing pages, web apps, dashboards, design
 systems and web animation, plus the logo, favicon and share image a site needs.
 One engine, Digital Experience, does this work.
 
-**Out of scope:** brand identity, print, posters, packaging, illustration and
-art direction, 3D, character design, general motion graphics and video. BeHim
-says so and offers the web part instead, such as the site itself.
 
 ## How it works
 
